@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "product-help-2026-09-23-v6",
+  "revision": "product-help-2026-11-28-v10",
   "articles": [
     {
       "id": "about-azure-mastery",
@@ -10,17 +10,17 @@
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "about-ask-aura",
       "title": "How Ask Aura works",
-      "text": "Ask Aura is Azure Mastery’s Pro study companion. It starts with reviewed material for your current exam, including study-guide sections, terminology, question explanations, and on-device Exam IQ insights. It can explain concepts, help you reason through reviewed questions, clarify terminology, and suggest a focused next study step. Generative explanations are not enabled in this preview. Ask Aura is in preview, so check the cited source when accuracy matters.",
+      "text": "Ask Aura is Azure Mastery’s Pro study companion. It starts with reviewed material for your current exam, including study-guide sections, terminology, question explanations, and on-device Exam IQ insights. Starting with Azure Mastery 2.2.0, eligible devices running iOS 26 or later can use Apple’s on-device Foundation Model to help select reviewed study material and handle short conversational replies. When the model is unavailable, Ask Aura can still use reviewed material and local study tools. Microsoft Learn lookups are separate and off until you enable them. Ask Aura is in preview, so check the cited source when accuracy matters.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
-      "reviewedOn": "2026-09-23",
+      "reviewedOn": "2026-11-28",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "exam-iq",
@@ -30,17 +30,17 @@
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "study-tools",
       "title": "Ways to study in Azure Mastery",
-      "text": "Azure Mastery includes reviewed study guides and terminology, exam-style practice questions, Daily Five and daily challenges, spaced-repetition review, personalised study plans, and a timed exam simulator. Available questions and Pro features depend on your exam access. Use the Study tab for learning and review, and the Exam tab for timed practice and Exam IQ insights.",
+      "text": "Azure Mastery includes reviewed study guides and terminology, exam-style practice questions, Daily Five and daily challenges, spaced-repetition review, personalised study plans, and a timed exam simulator. Available questions and Pro features depend on your exam access. Use the Study tab for learning and review, the Practice tab for timed practice, and the Insights tab for Exam IQ.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
-      "reviewedOn": "2026-09-20",
+      "reviewedOn": "2026-10-10",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "switch-active-exam",
@@ -50,7 +50,7 @@
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "aura-privacy",
@@ -60,7 +60,7 @@
       "reviewedOn": "2026-09-23",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "aura-voice-input",
@@ -70,7 +70,7 @@
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "restore-purchases",
@@ -80,7 +80,7 @@
       "reviewedOn": "2026-09-16",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "icloud-sync",
@@ -90,18 +90,18 @@
       "reviewedOn": "2026-09-16",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     },
     {
       "id": "aura-conversations",
       "title": "Ask Aura conversation history and temporary chat",
-      "text": "Saved Ask Aura conversations stay on this device and are excluded from app cloud sync and backups. You can delete saved conversations or use Start temporary chat from the conversation menu. Temporary chats are not saved. Reviewed-question practice uses temporary chat.",
+      "text": "Saved Ask Aura conversations stay on this device and are excluded from app cloud sync and backups. You can delete saved conversations or use Start temporary chat from the conversation menu. Temporary chats are not saved automatically. You can choose to keep an eligible conversation or save a takeaway separately. Private reviewed-question practice stays temporary.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
-      "reviewedOn": "2026-09-16",
+      "reviewedOn": "2026-11-28",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.0.999"
+      "maximumAppVersion": "2.2.0"
     }
   ],
-  "contentVersion": 5
+  "contentVersion": 9
 }

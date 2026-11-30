@@ -5,7 +5,7 @@
     "AB-620": 455,
     "AB-650": 510,
     "AB-731": 356,
-    "AB-900": 375,
+    "AB-900": 395,
     "AI-102": 334,
     "AI-103": 573,
     "AI-200": 540,
@@ -13,27 +13,27 @@
     "AI-500": 455,
     "AI-900": 340,
     "AI-901": 604,
-    "AZ-104": 731,
+    "AZ-104": 762,
     "AZ-204": 405,
     "AZ-305": 468,
     "AZ-400": 556,
     "AZ-500": 346,
-    "AZ-700": 679,
+    "AZ-700": 699,
     "AZ-900": 473,
     "DP-100": 350,
-    "DP-300": 438,
-    "DP-700": 385,
-    "DP-750": 449,
-    "DP-800": 419,
+    "DP-300": 458,
+    "DP-700": 407,
+    "DP-750": 472,
+    "DP-800": 444,
     "DP-900": 380,
     "GH-300": 367,
     "GH-900": 370,
     "PL-300": 450,
     "PL-900": 376,
     "SC-100": 478,
-    "SC-200": 379,
+    "SC-200": 399,
     "SC-300": 469,
-    "SC-500": 514,
+    "SC-500": 534,
     "SC-900": 409
   },
   "cert_path_count": 29,
@@ -64,9 +64,9 @@
       "ab731-value": 126
     },
     "AB-900": {
-      "ab900-admin": 83,
-      "ab900-core": 113,
-      "ab900-protect": 127
+      "ab900-admin": 91,
+      "ab900-core": 117,
+      "ab900-protect": 135
     },
     "AI-103": {
       "ai103-extraction": 64,
@@ -77,7 +77,7 @@
     },
     "AI-200": {
       "ai200-compute": 68,
-      "ai200-data": 96,
+      "ai200-data": 98,
       "ai200-integration": 69,
       "ai200-operations": 67
     },
@@ -99,11 +99,11 @@
       "ai901-implement": 320
     },
     "AZ-104": {
-      "az104-compute": 137,
-      "az104-identity": 125,
-      "az104-monitoring": 83,
-      "az104-networking": 104,
-      "az104-storage": 112
+      "az104-compute": 131,
+      "az104-identity": 135,
+      "az104-monitoring": 94,
+      "az104-networking": 99,
+      "az104-storage": 115
     },
     "AZ-305": {
       "az305-continuity": 85,
@@ -111,19 +111,12 @@
       "az305-infra": 157,
       "az305-storage": 100
     },
-    "AZ-400": {
-      "az400-monitoring": 45,
-      "az400-pipelines": 291,
-      "az400-processes": 76,
-      "az400-security": 68,
-      "az400-sourcecontrol": 67
-    },
     "AZ-700": {
       "az700-access": 75,
       "az700-connectivity": 166,
       "az700-core": 187,
       "az700-delivery": 125,
-      "az700-security": 116
+      "az700-security": 136
     },
     "AZ-900": {
       "az900-concepts": 118,
@@ -131,27 +124,27 @@
       "az900-services": 170
     },
     "DP-300": {
-      "dp300-automation": 72,
-      "dp300-hadr": 88,
-      "dp300-monitoring": 92,
-      "dp300-platform": 77,
-      "dp300-security": 99
+      "dp300-automation": 74,
+      "dp300-hadr": 92,
+      "dp300-monitoring": 97,
+      "dp300-platform": 82,
+      "dp300-security": 103
     },
     "DP-700": {
-      "dp700-implement": 108,
-      "dp700-ingest": 114,
-      "dp700-monitor": 118
+      "dp700-implement": 113,
+      "dp700-ingest": 119,
+      "dp700-monitor": 120
     },
     "DP-750": {
-      "dp750-environment": 79,
-      "dp750-governance": 80,
-      "dp750-pipelines": 147,
-      "dp750-process": 138
+      "dp750-environment": 83,
+      "dp750-governance": 82,
+      "dp750-pipelines": 154,
+      "dp750-process": 140
     },
     "DP-800": {
-      "dp800-ai": 113,
-      "dp800-design": 146,
-      "dp800-secure": 154
+      "dp800-ai": 110,
+      "dp800-design": 136,
+      "dp800-secure": 161
     },
     "DP-900": {
       "dp900-analytics": 109,
@@ -196,9 +189,9 @@
       "sc100-secops": 141
     },
     "SC-200": {
-      "sc200-hunt": 80,
-      "sc200-incident": 132,
-      "sc200-ops": 161
+      "sc200-hunt": 84,
+      "sc200-incident": 139,
+      "sc200-ops": 170
     },
     "SC-300": {
       "sc300-access": 128,
@@ -207,10 +200,10 @@
       "sc300-workload": 107
     },
     "SC-500": {
-      "sc500-compute": 118,
-      "sc500-datanet": 123,
-      "sc500-identity": 118,
-      "sc500-posture": 113
+      "sc500-compute": 123,
+      "sc500-datanet": 127,
+      "sc500-identity": 123,
+      "sc500-posture": 119
     },
     "SC-900": {
       "sc900-compliance": 84,
@@ -225,35 +218,35 @@
     "AB-620": 387,
     "AB-650": 506,
     "AB-731": 335,
-    "AB-900": 323,
+    "AB-900": 343,
     "AI-102": 334,
     "AI-103": 557,
-    "AI-200": 300,
+    "AI-200": 302,
     "AI-300": 382,
     "AI-500": 452,
     "AI-900": 340,
     "AI-901": 572,
-    "AZ-104": 561,
+    "AZ-104": 574,
     "AZ-204": 405,
     "AZ-305": 459,
-    "AZ-400": 547,
+    "AZ-400": 556,
     "AZ-500": 346,
-    "AZ-700": 669,
+    "AZ-700": 689,
     "AZ-900": 424,
     "DP-100": 350,
-    "DP-300": 428,
-    "DP-700": 340,
-    "DP-750": 444,
-    "DP-800": 413,
+    "DP-300": 448,
+    "DP-700": 352,
+    "DP-750": 459,
+    "DP-800": 407,
     "DP-900": 366,
     "GH-300": 356,
     "GH-900": 350,
     "PL-300": 438,
     "PL-900": 348,
     "SC-100": 472,
-    "SC-200": 373,
+    "SC-200": 393,
     "SC-300": 449,
-    "SC-500": 472,
+    "SC-500": 492,
     "SC-900": 393
   },
   "names": {
@@ -297,6 +290,7 @@
     "AI-102",
     "AI-900",
     "AZ-204",
+    "AZ-400",
     "AZ-500",
     "DP-100"
   ],
@@ -304,12 +298,13 @@
     "AI-102": "2026-06-30",
     "AI-900": "2026-06-30",
     "AZ-204": "2026-07-31",
+    "AZ-400": "2027-02-01",
     "AZ-500": "2026-08-31",
     "DP-100": "2026-06-01"
   },
   "totals": {
-    "examCount": 30,
-    "questionCount": 13003,
-    "questionCountLabel": "13,000+"
+    "examCount": 29,
+    "questionCount": 12592,
+    "questionCountLabel": "12,500+"
   }
 }

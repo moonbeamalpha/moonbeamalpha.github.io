@@ -41,42 +41,42 @@ SEO_UPDATED = "2026-08-09"
 SEO_UPDATED_OVERRIDES = {
     # Release catalogue search-index references (2026-10-05) touch every exam page. Keep sitemap
     # lastmod and JSON-LD dateModified aligned (validate_exam_dateModified_vs_sitemap).
-    "AB-100": "2026-10-20",
-    "AB-410": "2026-10-20",
-    "AB-620": "2026-10-20",
-    "AB-650": "2026-10-20",
-    "AB-731": "2026-10-20",
-    "AB-900": "2026-10-20",
-    "AI-103": "2026-10-20",
-    "AI-200": "2026-10-20",
-    "AI-300": "2026-10-20",
-    "AI-500": "2026-10-20",
-    "AI-901": "2026-10-20",
-    "AZ-104": "2026-10-20",
-    "AZ-305": "2026-10-20",
-    "AZ-400": "2026-10-20",
-    "AZ-700": "2026-10-20",
-    "AZ-900": "2026-10-20",
-    "DP-300": "2026-10-20",
-    "DP-700": "2026-10-20",
-    "DP-750": "2026-10-20",
-    "DP-800": "2026-10-20",
-    "DP-900": "2026-10-20",
-    "GH-300": "2026-10-20",
-    "GH-900": "2026-10-20",
-    "PL-300": "2026-10-20",
-    "PL-900": "2026-10-20",
-    "SC-100": "2026-10-20",
-    "SC-200": "2026-10-20",
-    "SC-300": "2026-10-20",
-    "SC-500": "2026-10-20",
-    "SC-900": "2026-10-20",
-    # Retired reference pages receive the same shared navigation change.
-    "AI-102": "2026-10-20",
-    "AI-900": "2026-10-20",
-    "AZ-204": "2026-10-20",
-    "AZ-500": "2026-10-20",
-    "DP-100": "2026-10-20",
+    "AB-100": "2026-11-29",
+    "AB-410": "2026-11-29",
+    "AB-620": "2026-11-29",
+    "AB-650": "2026-11-29",
+    "AB-731": "2026-11-29",
+    "AB-900": "2026-11-29",
+    "AI-103": "2026-11-29",
+    "AI-200": "2026-11-29",
+    "AI-300": "2026-11-29",
+    "AI-500": "2026-11-29",
+    "AI-901": "2026-11-29",
+    "AZ-104": "2026-11-29",
+    "AZ-305": "2026-11-29",
+    "AZ-400": "2026-11-29",
+    "AZ-700": "2026-11-29",
+    "AZ-900": "2026-11-29",
+    "DP-300": "2026-11-29",
+    "DP-700": "2026-11-29",
+    "DP-750": "2026-11-29",
+    "DP-800": "2026-11-29",
+    "DP-900": "2026-11-29",
+    "GH-300": "2026-11-29",
+    "GH-900": "2026-11-29",
+    "PL-300": "2026-11-29",
+    "PL-900": "2026-11-29",
+    "SC-100": "2026-11-29",
+    "SC-200": "2026-11-29",
+    "SC-300": "2026-11-29",
+    "SC-500": "2026-11-29",
+    "SC-900": "2026-11-29",
+    # Reference pages receive the build 55 catalogue and search update too.
+    "AI-102": "2026-11-29",
+    "AI-900": "2026-11-29",
+    "AZ-204": "2026-11-29",
+    "AZ-500": "2026-11-29",
+    "DP-100": "2026-11-29",
 }
 RETIRED_EXAMS = {
     "AI-900": {
@@ -105,7 +105,7 @@ RETIRED_EXAMS = {
         "replacement_label": "Microsoft's Cloud and AI Security Engineer successor",
     },
 }
-RETIRING_EXAMS = {}
+RETIRING_EXAMS = {"AZ-400": {"date": "1 February 2027"}}
 ACTIVE_SEO = {
     "AB-650": {
         "description": (
@@ -651,6 +651,15 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
             f"and compare {replacement}, {retired['replacement_label']}."
         )
         h1 = f"{code} Retired Exam Practice &amp; Next Steps"
+        feature_claim = f"{count} {code} reference practice questions mapped to the final Microsoft skills outline"
+    elif retiring and not retiring.get("replacement"):
+        title = f"{code} Retirement & Practice Reference | Azure Mastery"
+        description = (
+            f"{code} retires {retiring['date']}. Check Microsoft exam scheduling and review "
+            f"{count} reference practice questions available to existing pack owners."
+        )
+        social_description = description
+        h1 = f"{code} Practice Reference &amp; Retirement"
         feature_claim = f"{count} {code} reference practice questions mapped to the final Microsoft skills outline"
     elif retiring:
         replacement = retiring["replacement"]

@@ -74,6 +74,7 @@ import http.server
 import json
 import os
 import re
+from search_common import lifecycle_data
 import shutil
 import subprocess
 import sys
@@ -879,6 +880,7 @@ def render_exam_cards(chrome: str, port: int, data: dict, retired: set) -> None:
         return
     names = data.get("names") or {}
     counts = {k.upper(): v for k, v in data["exams"].items()}
+    retiring = lifecycle_data()["RETIRING_EXAMS"]
     template = open(OG_EXAM_HTML).read()
     os.makedirs(OG_DIR, exist_ok=True)
     try:
@@ -895,7 +897,11 @@ def render_exam_cards(chrome: str, port: int, data: dict, retired: set) -> None:
                 .replace("{{ACCENT2}}", accent2)
             )
             if code in retired:
-                page_html, k = PILL_COUNT_RE.subn(PILL_RETIRED, page_html)
+                status = PILL_RETIRED
+                if code in retiring:
+                    date = html.escape(retiring[code]["date"])
+                    status = f'<div class="pill pill--retired">Retires {date}</div>'
+                page_html, k = PILL_COUNT_RE.subn(status, page_html)
                 if not k:
                     print(f"  warning: {code} retired-pill swap matched 0 times "
                           f"-- og-exam.html's pill markup may have drifted")

@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
+import ast
 import re
 import xml.etree.ElementTree as ET
 
@@ -109,3 +110,10 @@ def content_root(document):
     return (document.find(lambda n: n.tag == 'main')
             or document.find(lambda n: 'container' in n.attrs.get('class', '').split())
             or document.find(lambda n: n.tag == 'body'))
+
+
+def lifecycle_data():
+    source = ast.parse((ROOT / 'Tools/optimise-marketing-seo.py').read_text())
+    return {target.id: ast.literal_eval(node.value) for node in source.body
+            if isinstance(node, ast.Assign) for target in node.targets
+            if isinstance(target, ast.Name) and target.id in {'RETIRED_EXAMS', 'RETIRING_EXAMS'}}

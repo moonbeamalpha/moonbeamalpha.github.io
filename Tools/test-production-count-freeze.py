@@ -21,11 +21,20 @@ class ProductionCountFreeze(unittest.TestCase):
         self.assertEqual(snapshot['exams'], BASELINE['examCounts'])
         self.assertEqual(snapshot['totals'], BASELINE['totals'])
         self.assertEqual(snapshot['cert_path_count'], BASELINE['certPathCount'])
+        retained = set(BASELINE.get('retainedAccessOnly', []))
+        self.assertLessEqual(retained, set(snapshot['retired']))
+        advertised_counts = {code: count for code, count in BASELINE['examCounts'].items()
+                             if code not in retained}
         for name in ['llms.txt', 'llms-full.txt']:
+            copy = (ROOT / name).read_text()
+            for code in retained:
+                row = re.search(rf'^- \[{re.escape(code)} [^\n]+', copy, re.MULTILINE)
+                self.assertIsNotNone(row, f'{name}: missing retained-access row for {code}')
+                self.assertIn(f'Previously purchased {code} packs remain accessible', row.group())
             counts = {code: int(n.replace(',', '')) for code, n in re.findall(
                 r'- \[([A-Z]+-\d+)[^\n]*?: ([\d,]+) in-app practice questions',
-                (ROOT / name).read_text())}
-            self.assertEqual(counts, BASELINE['examCounts'], name)
+                copy)}
+            self.assertEqual(counts, advertised_counts, name)
             self.assertIn(BASELINE['totals']['questionCountLabel'] + ' practice questions',
                           (ROOT / name).read_text())
 

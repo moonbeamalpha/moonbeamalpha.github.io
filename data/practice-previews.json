@@ -156,7 +156,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/ai-builder/use-in-powerapps-overview",
-      "text": "You are building a canvas app and want AI Builder controls from the Insert tab that work with no training round beforehand. Which two components are backed by ready-to-use models? Select two."
+      "text": "You are building a canvas app and want AI Builder controls from the Insert tab that work with no training round beforehand. Which two components are backed by ready-to-use models?"
     }
   ],
   "AB-620": [
@@ -612,30 +612,30 @@
       "id": "ai200-monitoring-010",
       "objectiveID": "ai200-operations.monitor-and-troubleshoot-azure-solutions.02",
       "optionRationales": {
-        "A": "The summarize operator groups rows and applies aggregation functions such as count(), avg(), or percentile(). It reduces the dataset to one row per group but does not filter rows by a condition.",
-        "B": "The project operator selects, renames, or reorders columns in the output. It shapes the schema of the result set but does not remove rows based on a predicate.",
-        "C": "The where operator evaluates a Boolean expression against every row and passes through only those for which the expression is true. Placing it early in the pipeline minimizes data flowing to downstream operators and improves query performance.",
-        "D": "The extend operator computes new columns and appends them to each row. It enriches the dataset with derived fields but keeps all rows intact without any row-level filtering."
+        "A": "`| summarize` groups and aggregates input rows; it does not select rows by a Boolean predicate.",
+        "B": "`| project` selects or renames output columns; it does not filter input rows by a predicate.",
+        "C": "`| where` keeps exactly the input rows for which its predicate evaluates to true.",
+        "D": "`| extend` adds computed columns to input rows; it does not select rows by a predicate."
       },
       "options": [
         {
           "id": "A",
-          "text": "Summarize"
+          "text": "`| summarize`"
         },
         {
           "id": "B",
-          "text": "Project"
+          "text": "`| project`"
         },
         {
           "id": "C",
-          "text": "Where"
+          "text": "`| where`"
         },
         {
           "id": "D",
-          "text": "Extend"
+          "text": "`| extend`"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview",
+      "resourceURL": "https://learn.microsoft.com/en-us/kusto/query/where-operator?view=microsoft-fabric",
       "text": "Which KQL operator is used to filter rows in a Log Analytics query based on a condition?"
     },
     {
@@ -648,11 +648,11 @@
       "id": "ai200-storage-043",
       "objectiveID": "",
       "optionRationales": {
-        "A": "Cosine is one of Cosmos DB's three supported distance functions — it scores similarity by the angle between vectors, making it robust to differences in embedding magnitude.",
-        "B": "Dot product is one of Cosmos DB's three supported distance functions — it sums element-wise products and is most accurate when embeddings have been normalized to unit length.",
-        "C": "Euclidean is one of Cosmos DB's three supported distance functions — it computes the straight-line (L2) distance between two vectors and is sensitive to magnitude differences.",
-        "D": "Jaccard similarity measures set overlap for binary or sparse vectors and is not available as a Cosmos DB vector distance function — it does not appear in the `distanceFunction` enum.",
-        "E": "Manhattan (L1) distance sums absolute dimension differences and is used in some vector databases, but it is not listed among Cosmos DB for NoSQL's supported distance functions."
+        "A": "`cosine` is supported and compares direction after magnitude normalization for nonzero vectors. It is a distinct formula from raw dot product.",
+        "B": "`dotproduct` is supported and sums pairwise element products. Normalizing input vectors is a workload choice, not a general performance or accuracy guarantee.",
+        "C": "`euclidean` is supported and measures L2 distance, with smaller values indicating closer vectors.",
+        "D": "Jaccard is a set-overlap metric, not a supported `distanceFunction` value for this policy.",
+        "E": "Manhattan is L1 distance and is not listed among the supported policy functions."
       },
       "options": [
         {
@@ -758,7 +758,7 @@
         "A"
       ],
       "id": "ai500-secure-077",
-      "objectiveID": "ai500-secure.design-and-implement-guardrails.02",
+      "objectiveID": "ai500-secure.design-and-implement-guardrails-for-multi-agent-solutions.02",
       "optionRationales": {
         "A": "`x-policy-id` names an existing guardrail on the resource and takes precedence over the deployment's assignment for the duration of that single request.",
         "B": "`x-ms-query-source-authorization` forwards a signed-in user's token to drive per-query permission trimming in retrieval, filtering search results rather than screening content for harm.",
@@ -793,7 +793,7 @@
         "C"
       ],
       "id": "ai500-evaluate-018",
-      "objectiveID": "ai500-evaluate.design-and-implement-evaluation-and-validation-strategies.02",
+      "objectiveID": "ai500-evaluate.design-and-implement-evaluation-and-validation-strategies-for-mu.02",
       "optionRationales": {
         "A": "Intent Resolution measures how accurately the agent identified and addressed the user's intent, making it the evaluator that surfaces a fluent but topically wrong answer as a failure.",
         "B": "Tool Call Success confirms each call executed without technical errors; the run's calls are already clean, so this evaluator adds no signal about wrong topics or missing disclaimers.",
@@ -987,36 +987,31 @@
     {
       "context": "",
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "id": "az104-mon-039",
-      "objectiveID": "az104-monitoring.monitor-resources-in-azure.03",
+      "id": "q067",
+      "objectiveID": "az104-compute.provision-and-manage-containers-in-the-azure-portal.01",
       "optionRationales": {
-        "A": "The `where` operator evaluates a Boolean predicate against each row and keeps only those that satisfy it, so `Level == \"Error\"` returns just the error records. It is the standard KQL row-level filter, equivalent to a SQL `WHERE` clause, and chains naturally into the rest of a pipeline.",
-        "B": "The `summarize` operator groups rows and computes aggregates such as `count()` or `avg()` per group; it reshapes a table into summary statistics rather than testing a per-row condition. Filtering for a specific `Level` value is not what aggregation does.",
-        "C": "The `render` operator takes an already-computed result set and draws it as a chart such as a `timechart` or `barchart`. It controls visualization at the end of a query and has no ability to evaluate a predicate like `Level == \"Error\"` to drop rows.",
-        "D": "The `join` operator merges two tables by matching rows on shared key columns, combining columns from both sides. It correlates datasets rather than filtering a single table on a field comparison, so it cannot perform the `Level == \"Error\"` restriction."
+        "A": "Basic can serve image pulls but lacks the required native geo-replication and private endpoint features.",
+        "B": "Standard increases included capacity over Basic but lacks the required native geo-replication and private endpoint features.",
+        "C": "Premium includes both requested features, subject to the actual replica and private network configuration."
       },
       "options": [
         {
           "id": "A",
-          "text": "Where"
+          "text": "Basic"
         },
         {
           "id": "B",
-          "text": "Summarize"
+          "text": "Standard"
         },
         {
           "id": "C",
-          "text": "Render"
-        },
-        {
-          "id": "D",
-          "text": "Join"
+          "text": "Premium"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/get-started-queries",
-      "text": "Which KQL operator filters rows based on a condition such as `Level == \"Error\"`?"
+      "resourceURL": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-geo-replication",
+      "text": "Which Azure Container Registry SKU supports native geo-replication and private endpoints?"
     },
     {
       "context": "",
@@ -1024,34 +1019,34 @@
         "A",
         "B"
       ],
-      "id": "q221",
-      "objectiveID": "az104-storage.configure-and-manage-storage-accounts.01",
+      "id": "az104-mon-019",
+      "objectiveID": "",
       "optionRationales": {
-        "A": "Standard general-purpose v2 (StorageV2) accounts host HDD-backed Azure file shares under pay-as-you-go or provisioned v2 billing and support SKUs such as Standard_LRS, Standard_ZRS, and Standard_GRS.",
-        "B": "FileStorage is the premium account kind dedicated to SSD-backed Azure file shares billed under the provisioned model, supporting Premium_LRS and Premium_ZRS for low-latency, high-IOPS workloads.",
-        "C": "BlobStorage is a legacy blob-only account kind that supports only block and append blobs; it cannot host the Files service.",
-        "D": "BlockBlobStorage is a premium account kind reserved for high-transaction block and append blob workloads and does not support the Files service."
+        "A": "Reliability is the Advisor category focused on continuity and resilience of business-critical applications.",
+        "B": "Performance is the Advisor category focused on application speed and responsiveness.",
+        "C": "Cost primarily targets spending efficiency; cross-category benefits do not make it the category named for either requested concern.",
+        "D": "Health advisories belong to Service Health communications, not the Advisor recommendation categories."
       },
       "options": [
         {
           "id": "A",
-          "text": "`StorageV2` (general purpose v2)"
+          "text": "Reliability"
         },
         {
           "id": "B",
-          "text": "`FileStorage`"
+          "text": "Performance"
         },
         {
           "id": "C",
-          "text": "`BlobStorage`"
+          "text": "Cost"
         },
         {
           "id": "D",
-          "text": "`BlockBlobStorage`"
+          "text": "Health advisories"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview",
-      "text": "Which two storage account kinds can host Azure file shares? Select two."
+      "resourceURL": "https://learn.microsoft.com/en-us/azure/advisor/advisor-overview",
+      "text": "Which two Azure Advisor categories primarily address workload continuity and application speed?"
     }
   ],
   "AZ-204": [
@@ -1100,7 +1095,7 @@
       "optionRationales": {
         "A": "`Manual` is not an ACI restart policy. The supported restart policies are `Always`, `Never`, and `OnFailure`.",
         "B": "`OnCrash` is not an ACI restart policy; the failure-only policy name is `OnFailure`.",
-        "C": "`Never` is a supported ACI restart policy for run-to-completion work; the container group runs at most once and remains stopped after the process exits.",
+        "C": "Never is a supported policy. It prevents restart after successful exit code zero, while recovery after a nonzero exit can still restart the container.",
         "D": "`Always` is a supported ACI restart policy and the default behavior; it continuously restarts the container after exit, which is useful for long-running services that should stay available.",
         "E": "`Scheduled` is not an ACI restart policy. Restart policy controls what happens after the container process exits, not when a container should run."
       },
@@ -1375,10 +1370,10 @@
       "id": "az700-003",
       "objectiveID": "az700-core.design-and-implement-ip-addressing-for-azure-resources.03",
       "optionRationales": {
-        "A": "This count leaves out two of the platform's reserved entries; Azure withholds the network identifier, the gateway, both DNS mapping addresses, and the broadcast address in every subnet.",
-        "B": "Four is one short of the true reservation, because Azure sets aside the `.0` network address, the `.1` gateway, the `.2` and `.3` DNS mapping addresses, plus the final broadcast address.",
-        "C": "Azure reserves five addresses per subnet: `x.x.x.0` as the network address, `x.x.x.1` as the default gateway, `x.x.x.2` and `x.x.x.3` for Azure DNS mapping, and the final address for broadcast, none of which can be assigned to resources.",
-        "D": "Only the network and broadcast addresses would be reserved under classic IP math, but Azure additionally withholds the gateway and two DNS mapping addresses, raising the total beyond this figure."
+        "A": "Three counts too few reservations. Azure withholds the first four addresses of the IPv4 subnet and its last address, for five in total.",
+        "B": "Four counts only the initial reserved block and omits the last address. Both ends of the subnet must be accounted for when calculating assignable capacity.",
+        "C": "Five is the total: the subnet network address, the next address for the gateway, the following two for Azure DNS mapping, and the last address. These positions apply at any IPv4 subnet boundary.",
+        "D": "Two counts only the network and final broadcast addresses. Azure additionally reserves the next three addresses after the network address for its gateway and DNS mapping."
       },
       "options": [
         {
@@ -1399,7 +1394,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-faq#are-there-any-restrictions-on-using-ip-addresses-within-these-subnets",
-      "text": "How many IP addresses does Azure reserve in each subnet?"
+      "text": "How many IP addresses does Azure reserve in a standard IPv4 subnet?"
     },
     {
       "context": "",
@@ -1666,36 +1661,36 @@
     {
       "context": "",
       "correctAnswers": [
-        "D"
+        "A"
       ],
-      "id": "dp700-implement-001",
-      "objectiveID": "dp700-implement.configure-security-and-governance.01",
+      "id": "dp700-implement-047",
+      "objectiveID": "dp700-implement.configure-security-and-governance.06",
       "optionRationales": {
-        "A": "This role can manage permissions, add other admins, and delete the workspace, making it the most privileged option and inappropriate for a read-only analyst.",
-        "B": "This role adds write and modify rights, letting the user edit notebooks, run pipelines, and change lakehouse data, which exceeds read-only access.",
-        "C": "This role includes everything a contributor can do plus sharing items and adding people at lower roles, far more than read-only access requires.",
-        "D": "Correct — this role grants view and read access to all items and data in the workspace while blocking any create, modify, write, or delete operation."
+        "A": "Master data specifically marks a data-containing item as a core organizational reference.",
+        "B": "A sensitivity label concerns information classification and applicable protection, not the core-reference endorsement.",
+        "C": "Certified indicates that an authorized reviewer has verified quality standards, not specifically that this is the common core dataset.",
+        "D": "Promoted conveys readiness for reuse based on the writer’s recommendation, rather than the core-reference designation."
       },
       "options": [
         {
           "id": "A",
-          "text": "Admin"
+          "text": "Master data"
         },
         {
           "id": "B",
-          "text": "Contributor"
+          "text": "Sensitivity label"
         },
         {
           "id": "C",
-          "text": "Member"
+          "text": "Certified"
         },
         {
           "id": "D",
-          "text": "Viewer"
+          "text": "Promoted"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/fabric/fundamentals/roles-workspaces",
-      "text": "A new analyst must be able to open every notebook, pipeline, and lakehouse in a workspace and read the data, but must not be allowed to edit any item or write data. Which single workspace role grants exactly this access?"
+      "resourceURL": "https://learn.microsoft.com/fabric/governance/endorsement-overview",
+      "text": "A company maintains a Lakehouse customer dataset as the common reference for consistent customer identifiers across departments. Which designation specifically marks that core organizational data role?"
     },
     {
       "context": "",
@@ -1706,8 +1701,8 @@
       "id": "dp700-monitor-121",
       "objectiveID": "dp700-monitor.optimize-performance.02",
       "optionRationales": {
-        "A": "Correct — this setting controls the serverless throughput resources available to the Copy activity, from automatic selection through higher resource levels.",
-        "B": "Correct — this setting caps the number of parallel threads reading from the source or writing to the destination during one copy run.",
+        "A": "This setting controls serverless resources for one Copy activity, with automatic or selected optimization levels.",
+        "B": "This setting caps read/write threads within one Copy activity; the actual count can be below the chosen bound.",
         "C": "Retries repeat a failed activity for resilience and do not increase the throughput of a successful copy attempt.",
         "D": "Consistency verification checks file or row-count integrity and can reduce performance; it is not a throughput-allocation control.",
         "E": "Secure output logging limits exposure of activity details and has no role in allocating copy compute or parallel threads."
@@ -1715,23 +1710,23 @@
       "options": [
         {
           "id": "A",
-          "text": "Intelligent throughput optimization"
+          "text": "Set Intelligent throughput optimization for this Copy activity."
         },
         {
           "id": "B",
-          "text": "Degree of copy parallelism"
+          "text": "Set Degree of copy parallelism for this Copy activity."
         },
         {
           "id": "C",
-          "text": "Activity retry count"
+          "text": "Set the activity retry count for transient Copy failures."
         },
         {
           "id": "D",
-          "text": "Data consistency verification"
+          "text": "Enable data consistency verification for copied rows."
         },
         {
           "id": "E",
-          "text": "Secure output logging"
+          "text": "Enable secure output to hide Copy activity details in logs."
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/fabric/data-factory/copy-activity-performance-and-scalability-guide",
@@ -1742,36 +1737,36 @@
     {
       "context": "",
       "correctAnswers": [
-        "B"
+        "D"
       ],
-      "id": "dp750-pipelines-014",
-      "objectiveID": "dp750-pipelines.implement-lakeflow-jobs.01",
+      "id": "dp750-process-031",
+      "objectiveID": "dp750-process.design-and-implement-data-modeling-in-unity-catalog.04",
       "optionRationales": {
-        "A": "A trigger only defines when a job starts, such as on a schedule or a file-arrival event; it does not own or coordinate the tasks themselves.",
-        "B": "A job owns and coordinates its tasks, trigger, parameters, and notifications, running them as one workflow that is shown as a DAG.",
-        "C": "A task is a single unit of work inside a job, like running a notebook, so it is orchestrated by the job rather than being the container.",
-        "D": "A Lakeflow Spark Declarative Pipeline processes data and can be invoked by a pipeline task, but it is not the resource that schedules multiple tasks."
+        "A": "Parquet, CSV, and JSON are permitted only for external tables; a managed table cannot be backed by these non-transactional formats.",
+        "B": "External tables accept a wider format list including CSV and ORC, but managed tables deliberately support only the transactional formats.",
+        "C": "ORC and plain Parquet are external-table formats and lack the transaction log a managed table requires.",
+        "D": "These are the supported transactional formats for Unity Catalog managed tables; individual automatic maintenance and external-client features still have configuration requirements."
       },
       "options": [
         {
           "id": "A",
-          "text": "A trigger"
+          "text": "Delta Lake, Parquet, CSV, or JSON"
         },
         {
           "id": "B",
-          "text": "A job"
+          "text": "Any format supported for external tables"
         },
         {
           "id": "C",
-          "text": "A task"
+          "text": "Parquet or ORC only"
         },
         {
           "id": "D",
-          "text": "A pipeline"
+          "text": "Delta Lake or Apache Iceberg"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/azure/databricks/jobs/",
-      "text": "In Lakeflow Jobs, which resource acts as the top-level container that coordinates, schedules, and runs one or more tasks as a single workflow?"
+      "resourceURL": "https://learn.microsoft.com/azure/databricks/tables/managed",
+      "text": "Which storage formats can back a Unity Catalog managed table?"
     },
     {
       "context": "",
@@ -1780,115 +1775,115 @@
         "B",
         "C"
       ],
-      "id": "dp750-pipelines-095",
-      "objectiveID": "dp750-pipelines.monitor-troubleshoot-and-optimize-workloads-in-azure-databricks.05",
+      "id": "dp750-pipelines-025",
+      "objectiveID": "dp750-pipelines.design-and-implement-data-pipelines.03",
       "optionRationales": {
-        "A": "Automatic file-layout compaction and incremental clustering are queued to keep query performance healthy without manual runs.",
-        "B": "Removing data files no longer referenced by the table is queued automatically to reduce cloud storage costs over time.",
-        "C": "Collecting table statistics for the cost-based optimizer is part of the automatic maintenance set, improving query planning.",
-        "D": "Z-ordering is never applied automatically; on Z-ordered tables the feature compacts but skips the already Z-ordered files.",
-        "E": "Rewriting soft-deleted data with a purge is an explicit manual operation, not something queued by the automatic maintenance feature."
+        "A": "The `If/else condition` task adds boolean branching so parts of the DAG run based on an expression.",
+        "B": "The `For each` task loops a nested task over an input array, adding iteration to a job.",
+        "C": "The `Run Job` task triggers another job in the workspace, enabling modular, nested orchestration.",
+        "D": "`OPTIMIZE` is a Delta table maintenance command you run inside a notebook or SQL task, not a job flow-control task type.",
+        "E": "Cloning a Delta table is a data operation performed in SQL or a notebook, not a task type for controlling job flow."
       },
       "options": [
         {
           "id": "A",
-          "text": "`OPTIMIZE`"
+          "text": "`If/else`"
         },
         {
           "id": "B",
-          "text": "`VACUUM`"
+          "text": "`For each`"
         },
         {
           "id": "C",
-          "text": "`ANALYZE`"
+          "text": "`Run Job`"
         },
         {
           "id": "D",
-          "text": "`ZORDER`"
+          "text": "`OPTIMIZE`"
         },
         {
           "id": "E",
-          "text": "`REORG TABLE`"
+          "text": "`CLONE`"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/azure/databricks/optimizations/predictive-optimization",
-      "text": "Which maintenance operations does predictive optimization run automatically on Unity Catalog managed tables? (Select three.)"
+      "resourceURL": "https://learn.microsoft.com/azure/databricks/jobs/control-flow",
+      "text": "Which task types can you add to a Lakeflow Job specifically to control the flow of tasks within the job? (Select three.)"
     }
   ],
   "DP-800": [
     {
       "context": "",
       "correctAnswers": [
-        "B"
+        "A"
       ],
-      "id": "dp800-ai-069",
-      "objectiveID": "dp800-ai.design-and-implement-retrieval-augmented-generation-rag.02",
+      "id": "dp800-design-012",
+      "objectiveID": "dp800-design.design-and-implement-database-objects.01",
       "optionRationales": {
-        "A": "`DELETE` is used to remove a resource, not to request a generated completion.",
-        "B": "Chat-completions endpoints accept a `POST` request carrying the prompt and parameters as a JSON body, which is how a RAG procedure submits its call.",
-        "C": "`PATCH` applies a partial update to an existing resource rather than invoking text generation.",
-        "D": "`GET` retrieves resources and carries no request body, so it cannot send the JSON payload a completions call requires."
+        "A": "`BIGINT` is an 8-byte signed integer whose maximum is 2^63 − 1 = 9,223,372,036,854,775,807, exactly the quoted quintillion-scale value.",
+        "B": "`TINYINT` is a 1-byte unsigned type limited to the 0–255 range, nowhere near the required magnitude.",
+        "C": "INT ranges from -2,147,483,648 to 2,147,483,647, so it cannot hold the required 9,223,372,036,854,775,807.",
+        "D": "`SMALLINT` is a 2-byte type whose maximum is only 32,767, far below the value being stored."
       },
       "options": [
         {
           "id": "A",
-          "text": "DELETE"
+          "text": "`BIGINT`"
         },
         {
           "id": "B",
-          "text": "POST"
+          "text": "`TINYINT`"
         },
         {
           "id": "C",
-          "text": "PATCH"
+          "text": "INT"
         },
         {
           "id": "D",
-          "text": "GET"
+          "text": "`SMALLINT`"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-invoke-external-rest-endpoint-transact-sql",
-      "text": "Which HTTP method does a RAG procedure use to invoke a chat-completions endpoint?"
+      "resourceURL": "https://learn.microsoft.com/en-us/sql/t-sql/data-types/int-bigint-smallint-and-tinyint-transact-sql?view=sql-server-ver17",
+      "text": "Which integer data type can store values up to 9,223,372,036,854,775,807?"
     },
     {
       "context": "",
       "correctAnswers": [
-        "B",
-        "A"
+        "A",
+        "C"
       ],
-      "id": "dp800-design-129",
-      "objectiveID": "dp800-design.design-and-implement-database-objects.02",
+      "id": "dp800-ai-086",
+      "objectiveID": "dp800-ai.design-and-implement-intelligent-search.07",
       "optionRationales": {
-        "A": "Change data capture records the inserts, updates, and deletes applied to a table so consumers can review or replay the change history.",
-        "B": "Temporal tables automatically retain prior row versions in a history table, enabling point-in-time and trend queries over changes.",
-        "C": "A check constraint validates that values meet a rule on write and does not track historical changes.",
-        "D": "A nonclustered index improves lookup and seek performance but stores no history of how rows changed.",
-        "E": "A computed column derives a value from other columns and keeps no record of past states."
+        "A": "Embeddings must be stored in a vector-typed column before any similarity search can read them, so this column is a prerequisite.",
+        "B": "A full-text catalog accelerates linguistic keyword search over text and plays no part in numeric vector similarity.",
+        "C": "A vector index over the embedding column provides the DiskANN graph that VECTOR_SEARCH traverses for fast approximate matches.",
+        "D": "A columnstore index on an unrelated fact table speeds analytic aggregation elsewhere and does nothing for this vector query.",
+        "E": "A spatial index optimizes geography and geometry queries, which are unrelated to embedding similarity."
       },
       "options": [
         {
           "id": "A",
-          "text": "Change data capture (CDC)"
+          "text": "A column of the vector data type holding the embeddings"
         },
         {
           "id": "B",
-          "text": "System-versioned temporal tables"
+          "text": "A full-text catalog on the source text"
         },
         {
           "id": "C",
-          "text": "A check constraint on a numeric range"
+          "text": "A vector index created on that vector column"
         },
         {
           "id": "D",
-          "text": "A nonclustered index on the primary key"
+          "text": "A columnstore index on an unrelated fact table"
         },
         {
           "id": "E",
-          "text": "A computed column that uppercases a name"
+          "text": "A spatial index on a geography column"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/sql/relational-databases/track-changes/about-change-data-capture-sql-server?view=sql-server-ver17",
-      "text": "Which two features help you retain and review historical changes to rows over time? (Select two.)"
+      "resourceURL": "https://learn.microsoft.com/sql/t-sql/functions/vector-search-transact-sql?view=sql-server-ver17",
+      "text": "Which two objects must exist to run an efficient approximate nearest-neighbor query with VECTOR_SEARCH? (Select two.)"
     }
   ],
   "DP-900": [
@@ -2041,7 +2036,7 @@
         "A"
       ],
       "id": "pl300-model-053",
-      "objectiveID": "pl300-model.create-model-calculations-using-dax.02",
+      "objectiveID": "pl300-model.create-model-calculations-by-using-dax.01",
       "optionRationales": {
         "A": "`SUMX` is a DAX iterator — it walks each row of the supplied table in row context and evaluates the expression per row. The expression reads column references against the current row.",
         "B": "`SUM` aggregates a single column without iterating. It doesn't evaluate an expression per row, so it doesn't introduce row context.",
@@ -2081,7 +2076,7 @@
         "B"
       ],
       "id": "pl300-model-026",
-      "objectiveID": "pl300-model.create-model-calculations-using-dax.04",
+      "objectiveID": "pl300-model.create-model-calculations-by-using-dax.04",
       "optionRationales": {
         "A": "`AVERAGE` returns the arithmetic mean of a column, a classic measure of central tendency that summarizes where values cluster.",
         "B": "`MEDIAN` returns the middle value of the sorted set, describing the center of the distribution and resisting the influence of outliers.",

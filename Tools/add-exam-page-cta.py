@@ -44,6 +44,7 @@ else), so the tool stays idempotent either way.
 """
 import json
 import re
+from search_common import lifecycle_data
 import sys
 from pathlib import Path
 
@@ -69,6 +70,7 @@ with open(SITE / "data" / "exam-counts.json") as _f:
     _EXAM_COUNTS = json.load(_f)
 EXAM_CODES = set(_EXAM_COUNTS["exams"].keys())
 RETIRED_CODES = set(_EXAM_COUNTS.get("retired", []))
+RETIRING_CODES = set(lifecycle_data()["RETIRING_EXAMS"])
 
 # Anchored on the id+class of the open tag rather than the trailing copy:
 # three non-current exam pages (AI-102, AI-900, DP-100) run "Review the
@@ -107,6 +109,11 @@ def cta_copy(code: str, retired: bool) -> str:
     """The <strong>…</strong> lead + follow-on sentence inside the mid-page
     CTA's <p>. Retired codes (data/exam-counts.json["retired"]) get copy
     that doesn't contradict the retirement banner already on that page."""
+    if retired and code in RETIRING_CODES:
+        return (
+            f'<strong>Already have the {code} pack?</strong> Find it in Azure Mastery '
+            'and continue from your saved progress.'
+        )
     if retired:
         return (
             f'<strong>Reviewing {code} as reference?</strong> The app keeps the retired '

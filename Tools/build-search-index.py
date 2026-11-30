@@ -3,12 +3,11 @@
 from __future__ import annotations
 
 import argparse
-import ast
 import gzip
 import json
 import re
 import sys
-from search_common import ROOT, Document, clean, content_root, excluded, published_pages
+from search_common import ROOT, lifecycle_data, Document, clean, content_root, excluded, published_pages
 
 OUTPUT = ROOT / 'data/search-index.json'
 FEATURES = {
@@ -17,7 +16,7 @@ FEATURES = {
     'features': 'Azure Mastery study features',
     'exam-simulator': 'Exam simulator and certification paths',
     'devices': 'Azure Mastery on iPhone, iPad, Mac and Apple Watch',
-    'release-210': 'What is new in Azure Mastery 2.1.0',
+    'release-220': 'What is new in Azure Mastery 2.2.0',
     'iphone-duo': 'Azure Mastery on iPhone Duo — side-by-side panes and tabletop flashcards',
     'screenshots': 'Azure Mastery screenshots',
     'faq': 'Azure Mastery frequently asked questions',
@@ -32,13 +31,6 @@ SUBJECTS = {
     'Machine learning': r'\b(?:machine learning|mlops)\b', 'DevOps': r'\bdevops\b',
     'Security': r'\bsecurity\b', 'AI & Agents': r'\b(?:artificial intelligence|agents|generative ai)\b',
 }
-
-
-def lifecycle_data():
-    source = ast.parse((ROOT / 'Tools/optimise-marketing-seo.py').read_text())
-    return {target.id: ast.literal_eval(node.value) for node in source.body
-            if isinstance(node, ast.Assign) for target in node.targets
-            if isinstance(target, ast.Name) and target.id in {'RETIRED_EXAMS', 'RETIRING_EXAMS'}}
 
 
 def build_index(root=ROOT):
@@ -75,7 +67,9 @@ def build_index(root=ROOT):
         if code:
             title = f'{code} — {snapshot["names"][code]}'
             if status != 'current':
-                summary = f'{code} is {status}. Use this reference page to compare the final outline and the current successor.'
+                summary = (f'{code} is {status}. Use this reference page to compare the final outline and the current successor.'
+                           if meta.get('replacement') else
+                           f'{code} retires {meta["date"]}. See scheduling and retained pack access.')
         entry = dict(url=url, title=title, kind=kind, summary=summary, text=text,
                      headings=' '.join(headings), examCodes=codes, subjects=subjects, status=status)
         if code in snapshot['retirement_dates']:

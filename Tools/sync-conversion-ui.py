@@ -6,10 +6,11 @@ import html
 import hashlib
 import json
 import re
-from search_common import ROOT, Document, Node, clean, published_pages
+from search_common import ROOT, Document, Node, clean, lifecycle_data, published_pages
 
 STORE = 'https://apps.apple.com/app/id6760594569'
 PROVIDER = '128558698'
+RETIRING_EXAMS = lifecycle_data()['RETIRING_EXAMS']
 LABELS = {'infra': 'Azure infrastructure', 'data-ai': 'Data & AI', 'devops': 'Apps & DevOps',
           'business': 'Business & Copilot', 'security': 'Security', 'github': 'GitHub'}
 SYMBOLS = {'all': 'squares-four', 'infra': 'cloud', 'data-ai': 'database',
@@ -81,7 +82,8 @@ def subject_filters(home=False):
 
 def exam_tier(code, snapshot, metadata):
     if code in snapshot['retired']:
-        return 'retired', 'Retired reference', 0
+        level = 'Retiring exam' if code in RETIRING_EXAMS else 'Retired reference'
+        return 'retired', level, 0
     name = snapshot['names'][code]
     level, category = metadata[code]
     if code == 'GH-300':
@@ -270,7 +272,7 @@ def access_faq(text, code, snapshot):
     def replace(match):
         nonlocal changed
         current = match[0]
-        if 'app is free to download' not in current and 'is a retired reference pack' not in current:
+        if 'app is free to download' not in current and 'is a retired reference pack' not in current and 'is a retiring exam' not in current:
             return current
         changed += 1
         paragraph = re.search(r'<div class="faq__answer">\s*<p>(.*?)</p>', current, re.S)
@@ -295,6 +297,10 @@ def access_faq(text, code, snapshot):
             answer = answer.replace(' Advanced study tools require Pro.', '') if code in ACCESS_TOOL_DISCLOSURES else answer
             if disclosure not in answer:
                 answer += ' ' + disclosure
+        elif code in RETIRING_EXAMS:
+            retirement = RETIRING_EXAMS[code]['date']
+            answer = (f'{code} is a retiring exam. Microsoft lists {retirement} as the retirement date. '
+                      'Previously purchased access stays available.')
         else:
             answer = (f'{code} is a retired reference pack. Previously purchased access stays available. '
                       'For new study, choose a current exam and start with 50+ free questions and written explanations. '

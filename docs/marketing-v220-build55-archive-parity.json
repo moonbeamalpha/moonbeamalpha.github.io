@@ -1,0 +1,166 @@
+{
+  "verifiedOn": "2026-11-30",
+  "appSourceCommit": "d65dac0a798852d809a257d67db4b10a3a9d9de8",
+  "version": "2.2.0",
+  "build": "55",
+  "appStoreCountriesVerified": [
+    "GB",
+    "US"
+  ],
+  "archiveName": "AzureMastery55.xcarchive",
+  "archiveResourceMatches": [
+    {
+      "source": "App/AzureMastery/Resources/exam-catalog.json",
+      "sha256": "032d1bba5c4c14940500e728f5c832e5a94b99ca23bc77a5a48df1f5d456b821"
+    },
+    {
+      "source": "App/AzureMastery/Resources/aura-product-help.json",
+      "sha256": "c5b75408affe4de07b72f252d186872d8c86a56a56e4be75a2e78a0ad24ae659"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ab100-questions.json",
+      "sha256": "4436cb5697f7ee0f4a553d6e75cba837e20788809565005afaed537b9e91b2cf"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ab410-questions.json",
+      "sha256": "300d4c477e87a32ad97f8f5da25c1c171846b60ab3b3d9875102b720463a3fd2"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ab620-questions.json",
+      "sha256": "4051a5d3f388194e4a39b196c0a3af85f4243de4f0c6051b90152553e6873aea"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ab650-questions.json",
+      "sha256": "b9f4e578f994b21bd76b6a248f90cde0acb991a26f91b1752ea60400943f143a"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ab731-questions.json",
+      "sha256": "774d919a72eb0ca66e6c48668602c63874f8a27bf0a09921fe6a01ef23852aba"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ab900-questions.json",
+      "sha256": "2cd6bd3d6835c9c7b9f1723b45a3feb2e74606465a76525dd9b24968066a96db"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai102-questions.json",
+      "sha256": "34b5026931f10ecc2e8647eb8133da8fa0a1083f8cd8faf4a4c3a25a3d239ac3"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai103-questions.json",
+      "sha256": "11ea704c42a707c4614badc09d68c3b8bbb7ed0a0bfb1dd46bfdc10eac4a70b5"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai200-questions.json",
+      "sha256": "adb9dfaf12a1f530fec92b2426e8c3d070f8765d383d39d9400ff56cd4206b88"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai300-questions.json",
+      "sha256": "e997267a49b34891f041116b54ffb59359423459c2f24837a1ede9ef392b2d01"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai500-questions.json",
+      "sha256": "bfc0d7fbeec5a50179ddaded10423941347845b0cdb7cc5b6c7ab3fb8042811f"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai900-questions.json",
+      "sha256": "44ef7a91acbbf09ba77e26715c7166aabd498fc2894d44da071a09ce64dcc240"
+    },
+    {
+      "source": "App/AzureMastery/Resources/ai901-questions.json",
+      "sha256": "8c721ce2117e176fd25e2003b7bf571bb5df2d8c641ae8ce51e211cecec9383f"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az104-questions.json",
+      "sha256": "f2f787e2f9a25922bf1e2e05a77f14e8a218be6b632d153248152a2872e5ae79"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az204-questions.json",
+      "sha256": "4881435169a3a11caa1471bfad464df13da7666981adf1f7a6ffdfd2aeebd746"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az305-questions.json",
+      "sha256": "4e8bf8cf393e2bb21fe961a0a52b41e99701d997fbeecf5c483372bdbe321f7e"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az400-questions.json",
+      "sha256": "c9f03e6f45a55a1c44cc1526e97cb295c1997fcd0ca372f8ee1c70313a2ba9ee"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az500-questions.json",
+      "sha256": "73e37305128f54594a39f8817187e7df1f4c534e5e198e16e2194c533522a2a3"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az700-questions.json",
+      "sha256": "f1e7dd061aeddc3a88a7505593138253f846b0ab15f838bf4d53b11d9b4aa0d9"
+    },
+    {
+      "source": "App/AzureMastery/Resources/az900-questions.json",
+      "sha256": "f1164201eb9e22a48440f3f05a035e1718056a2eef11e41611e6044c39b61fb2"
+    },
+    {
+      "source": "App/AzureMastery/Resources/dp100-questions.json",
+      "sha256": "357bdd7e19bc79916dd00f9541e5da26bdfe7aeda188ae58717d38f242bb7397"
+    },
+    {
+      "source": "App/AzureMastery/Resources/dp300-questions.json",
+      "sha256": "b709f5080eea1fb6c203ec13a48f6321ca20c9543bc7d1b13bc0a7208022eb58"
+    },
+    {
+      "source": "App/AzureMastery/Resources/dp700-questions.json",
+      "sha256": "a2139b591495627166a075cfc94e742f911b1441e5e987c67618cb83226c5f8d"
+    },
+    {
+      "source": "App/AzureMastery/Resources/dp750-questions.json",
+      "sha256": "89755dcad6857edf97c23b252aca53f2137bb115f6138cc24def5258614c9bdb"
+    },
+    {
+      "source": "App/AzureMastery/Resources/dp800-questions.json",
+      "sha256": "bf3a7f7657f90afd674fdf1788d540de86bf6e6fc27b1c6b8d0e99e2fbbfb096"
+    },
+    {
+      "source": "App/AzureMastery/Resources/dp900-questions.json",
+      "sha256": "70586e138ad0b7787a855d5ae907ab8ac3deb667d930d66a1f75c223b4552bdd"
+    },
+    {
+      "source": "App/AzureMastery/Resources/gh300-questions.json",
+      "sha256": "ba98e80c600e32be8b08951b2c94e725e6be7d183750489e460f1432ea0fbf94"
+    },
+    {
+      "source": "App/AzureMastery/Resources/gh900-questions.json",
+      "sha256": "6cf058b5705a723b86a2092338a07cf7ed7e74cfab12c5094996fe4f1753df85"
+    },
+    {
+      "source": "App/AzureMastery/Resources/pl300-questions.json",
+      "sha256": "f5b30e806ff660e082009816ef7a44971a3d6367be2c84051a854121d492694f"
+    },
+    {
+      "source": "App/AzureMastery/Resources/pl900-questions.json",
+      "sha256": "b6802bf739a746a126fb59b1756dab5d417e62a22e4fb5b09d80f481f0cd8c0d"
+    },
+    {
+      "source": "App/AzureMastery/Resources/sc100-questions.json",
+      "sha256": "434790425c10e70019f41d3d762d0bdc7d3b8f5a881d156316ac665dc63e5d66"
+    },
+    {
+      "source": "App/AzureMastery/Resources/sc200-questions.json",
+      "sha256": "1a6c638f33ace741d8136f44a7a36fc74207a449c10728dd8490c4e15ca15f85"
+    },
+    {
+      "source": "App/AzureMastery/Resources/sc300-questions.json",
+      "sha256": "98e63f0ae1e1f1034018d832eb6132ea6d3c25c33708b116b889c8f602bccedf"
+    },
+    {
+      "source": "App/AzureMastery/Resources/sc500-questions.json",
+      "sha256": "905775d3ea01f6bd1aac5391d63e2175a305cbc91fbec5c745ddd5a9f8994248"
+    },
+    {
+      "source": "App/AzureMastery/Resources/sc900-questions.json",
+      "sha256": "8eddf33e12e3bfda12697456a7eb34656680238d892685100eae2553937517ee"
+    }
+  ],
+  "generatedTotals": {
+    "examCount": 29,
+    "questionCount": 12592,
+    "questionCountLabel": "12,500+"
+  }
+}

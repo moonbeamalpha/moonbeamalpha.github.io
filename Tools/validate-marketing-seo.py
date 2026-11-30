@@ -49,14 +49,14 @@ NON_CURRENT = set(_COUNTS_DOC.get("retired") or ())
 SITABLE = {code for code in COUNTS if code not in NON_CURRENT}
 RETIRED = {"AI-900": "30 June 2026", "AI-102": "30 June 2026", "DP-100": "1 June 2026",
            "AZ-204": "31 July 2026", "AZ-500": "31 August 2026"}
-RETIRING = {}
+RETIRING = {"AZ-400": ("1 February 2027", None)}
 SUCCESSOR_ROUTES = {
     "AI-900": "AI-901",
     "AI-102": "AI-103",
     "DP-100": "AI-300",
     "AZ-204": "AI-200",
     "AZ-500": "SC-500",
-    **{code: successor for code, (_, successor) in RETIRING.items()},
+    **{code: successor for code, (_, successor) in RETIRING.items() if successor},
 }
 # Every non-current exam must carry retirement page metadata, and nothing else
 # may. RETIRED covers exams past their date, RETIRING those with one announced —
@@ -773,10 +773,10 @@ def main() -> None:
             errors.append(f"{page.relative_to(ROOT)}: title is {len(title)} characters")
         if len(description) > 160:
             errors.append(f"{page.relative_to(ROOT)}: description is {len(description)} characters")
-        for phrase in ACTIVE_SEO_REQUIREMENTS.get(code, ()):
+        for phrase in ACTIVE_SEO_REQUIREMENTS.get(code, ()) if code in SITABLE else ():
             if phrase not in description:
                 errors.append(f"{page.relative_to(ROOT)}: tailored description is missing {phrase!r}")
-        expected_title = ACTIVE_SEO_TITLES.get(code)
+        expected_title = ACTIVE_SEO_TITLES.get(code) if code in SITABLE else None
         if expected_title is not None and title != expected_title:
             errors.append(f"{page.relative_to(ROOT)}: tailored {code} title is missing")
         for phrase in TARGETED_STALE_PHRASES.get(code, ()):
@@ -818,7 +818,7 @@ def main() -> None:
             errors.append(f"{page.relative_to(ROOT)}: retired-exam metadata is missing")
         if code in RETIRING:
             retirement_date, successor = RETIRING[code]
-            if successor not in title or retirement_date not in description:
+            if (successor or "Retirement") not in title or retirement_date not in description:
                 errors.append(f"{page.relative_to(ROOT)}: retiring-exam metadata is missing")
         if code in SUCCESSOR_ROUTES:
             successor = SUCCESSOR_ROUTES[code]

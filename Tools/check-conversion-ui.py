@@ -42,7 +42,7 @@ class ConversionContracts(unittest.TestCase):
                     f'<span class="cert-path__chip-code">{code}</span></li>')
         def route(stations):
             return '<article class="cert-path"><ol class="cert-path__stations">' + stations + '</ol></article>'
-        original = route(station('AZ-204') + station('AZ-104', True) + station('AZ-400'))
+        original = route(station('AZ-204') + station('AZ-104', True) + station('AZ-305'))
         revised = conversion.current_pathways(original, snapshot)
         self.assertNotIn('AZ-204', revised)
         self.assertNotIn('cert-path__or', revised)
@@ -122,7 +122,7 @@ class ConversionContracts(unittest.TestCase):
             source = page.read_text()
             self.assertNotIn('try every feature', source, page)
             blocks = re.findall(r'<details class="faq">.*?</details>', source, re.S)
-            access = [b for b in blocks if 'app is free to download' in b or 'is a retired reference pack' in b]
+            access = [b for b in blocks if 'app is free to download' in b or 'is a retired reference pack' in b or 'is a retiring exam' in b]
             self.assertEqual(len(access), 1, page)
             if code in snapshot['retired']:
                 self.assertIn('Previously purchased access', access[0], page)

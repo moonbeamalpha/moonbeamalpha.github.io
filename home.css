@@ -1,10 +1,10 @@
-/* Azure Mastery homepage styles — extracted from the former ~80KB inline
+/* AuraCert Mastery homepage styles — extracted from the former ~80KB inline
    <style> block in index.html so the browser can cache it across visits.
    Cascade order matters: this file loads where the inline block sat, and
    theme-light.css still loads after it so light-theme overrides win. */
 
     /* ══════════════════════════════════════════════
-       AZURE MASTERY DESIGN SYSTEM TOKENS
+       AURACERT MASTERY DESIGN SYSTEM TOKENS
        ══════════════════════════════════════════════ */
     :root {
       --azure-cyan:      #50E6FF;

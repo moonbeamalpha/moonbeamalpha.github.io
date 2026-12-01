@@ -6,7 +6,7 @@
   button.hidden = false;
   button.addEventListener('click', () => {
     const player = document.createElement('iframe');
-    player.title = 'Azure Mastery — Ask Aura video advert';
+    player.title = 'AuraCert Mastery — Ask Aura video advert';
     player.src = 'https://www.youtube-nocookie.com/embed/rM3rIjQtx4Y?autoplay=1&playsinline=1&rel=0';
     player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     player.referrerPolicy = 'strict-origin-when-cross-origin';

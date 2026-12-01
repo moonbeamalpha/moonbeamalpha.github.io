@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
-  "revision": "product-help-2026-11-28-v10",
+  "revision": "product-help-2026-11-30-v12",
   "articles": [
     {
       "id": "about-azure-mastery",
-      "title": "About Azure Mastery",
-      "text": "**What it is**\n\nAzure Mastery is a privacy-first study app for current Microsoft certification exams across Azure, AI, security, data, Power Platform, GitHub, and Copilot.\n\n**What you can do**\n\nUse reviewed study guides and terminology, exam-style practice questions, timed tests, spaced-repetition review, study plans, and on-device Exam IQ readiness insights.\n\n**How Aura helps**\n\nAsk Aura can explain reviewed material, help you work through questions, and suggest a useful next study step.",
+      "title": "About AuraCert Mastery",
+      "text": "**What it is**\n\nAuraCert Mastery is a privacy-first study app for current Microsoft certification exams across Azure, AI, security, data, Power Platform, GitHub, and Copilot.\n\n**What you can do**\n\nUse reviewed study guides and terminology, exam-style practice questions, timed tests, spaced-repetition review, study plans, and on-device Exam IQ readiness insights.\n\n**How Aura helps**\n\nAsk Aura can explain reviewed material, help you work through questions, and suggest a useful next study step.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "about-ask-aura",
       "title": "How Ask Aura works",
-      "text": "Ask Aura is Azure Mastery’s Pro study companion. It starts with reviewed material for your current exam, including study-guide sections, terminology, question explanations, and on-device Exam IQ insights. Starting with Azure Mastery 2.2.0, eligible devices running iOS 26 or later can use Apple’s on-device Foundation Model to help select reviewed study material and handle short conversational replies. When the model is unavailable, Ask Aura can still use reviewed material and local study tools. Microsoft Learn lookups are separate and off until you enable them. Ask Aura is in preview, so check the cited source when accuracy matters.",
+      "text": "Ask Aura is AuraCert Mastery’s Pro study companion. It starts with reviewed material for your current exam, including study-guide sections, terminology, question explanations, and on-device Exam IQ insights. Starting with version 2.2.0, eligible devices running iOS 26 or later can use Apple’s on-device Foundation Model to help select reviewed study material and handle short conversational replies. When the model is unavailable, Ask Aura can still use reviewed material and local study tools. Microsoft Learn lookups are separate and off until you enable them. Ask Aura is in preview, so check the cited source when accuracy matters.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-11-28",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "exam-iq",
       "title": "How Exam IQ works",
-      "text": "Exam IQ is Azure Mastery’s private, on-device readiness system. It combines your scored practice, exam-blueprint coverage, retained knowledge, and practice-test consistency to estimate readiness when enough evidence is available. It highlights weak or fading topics and recommends what to study next. Its forecast is study guidance, not a guarantee of an exam result.",
+      "text": "Exam IQ is AuraCert Mastery’s private, on-device readiness system. It combines your scored practice, exam-blueprint coverage, retained knowledge, and practice-test consistency to estimate readiness when enough evidence is available. It highlights weak or fading topics and recommends what to study next. Its forecast is study guidance, not a guarantee of an exam result.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "study-tools",
-      "title": "Ways to study in Azure Mastery",
-      "text": "Azure Mastery includes reviewed study guides and terminology, exam-style practice questions, Daily Five and daily challenges, spaced-repetition review, personalised study plans, and a timed exam simulator. Available questions and Pro features depend on your exam access. Use the Study tab for learning and review, the Practice tab for timed practice, and the Insights tab for Exam IQ.",
+      "title": "Ways to study in AuraCert Mastery",
+      "text": "AuraCert Mastery includes reviewed study guides and terminology, exam-style practice questions, Daily Five and daily challenges, spaced-repetition review, personalised study plans, and a timed exam simulator. Available questions and Pro features depend on your exam access. Use the Study tab for learning and review, the Practice tab for timed practice, and the Insights tab for Exam IQ.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-10-10",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "switch-active-exam",
@@ -50,7 +50,7 @@
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "aura-privacy",
@@ -60,37 +60,37 @@
       "reviewedOn": "2026-09-23",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "aura-voice-input",
       "title": "Use voice input with Ask Aura",
-      "text": "On iOS 27, tap the microphone in Ask Aura’s message field to dictate with Apple’s on-device speech model. Your words remain an editable draft and are never sent automatically. Microphone audio is used only while dictation is active; Azure Mastery does not save it or include it with your message. If on-device dictation is unavailable for your language, use keyboard dictation or type instead.",
+      "text": "On iOS 27, tap the microphone in Ask Aura’s message field to dictate with Apple’s on-device speech model. Your words remain an editable draft and are never sent automatically. Microphone audio is used only while dictation is active; AuraCert Mastery does not save it or include it with your message. If on-device dictation is unavailable for your language, use keyboard dictation or type instead.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-09-20",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "restore-purchases",
-      "title": "Restore purchases in Azure Mastery",
+      "title": "Restore purchases in AuraCert Mastery",
       "text": "Open Settings and choose Restore Purchases. Check the purchase summary after restoration. I can explain the steps, but this help article does not tell me which purchases your Apple Account owns.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-09-16",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "icloud-sync",
       "title": "Sync study progress with iCloud",
-      "text": "In Settings, check iCloud Sync. Use the same Apple Account on each device and enable iCloud Drive in system settings. After changing the app’s iCloud setting, close Azure Mastery completely and reopen it. Check your connection and available iCloud storage, then keep the app open for the first sync. Study schedules and display preferences stay on this device.",
+      "text": "In Settings, check iCloud Sync. Use the same Apple Account on each device and enable iCloud Drive in system settings. After changing the app’s iCloud setting, close AuraCert Mastery completely and reopen it. Check your connection and available iCloud storage, then keep the app open for the first sync. Study schedules and display preferences stay on this device.",
       "sourceURL": "https://azuremastery.app/apps/AzureMastery/support.html",
       "reviewedOn": "2026-09-16",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     },
     {
       "id": "aura-conversations",
@@ -100,8 +100,8 @@
       "reviewedOn": "2026-11-28",
       "expiresOn": "2026-12-15",
       "minimumAppVersion": "1.13.0",
-      "maximumAppVersion": "2.2.0"
+      "maximumAppVersion": "2.3.0"
     }
   ],
-  "contentVersion": 9
+  "contentVersion": 10
 }

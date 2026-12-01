@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync marketing-site question/exam/path counts from the app's source of truth.
 
-The Azure Mastery marketing site hard-codes per-exam question counts and a few
+The AuraCert Mastery marketing site hard-codes per-exam question counts and a few
 aggregate totals (total questions, exam count, certification-path count) in
 ~30 static HTML files, repeated ~10x per page across <title>, meta, OpenGraph,
 Twitter, JSON-LD, body copy, hero stats and cross-referencing "related" cards.
@@ -90,9 +90,11 @@ LLMS_TXT = os.path.join(ROOT, "llms.txt")
 # Standalone social images: hand-built HTML rendered to PNG (the aggregates are
 # baked into pixels, so these must be re-rendered, not just text-patched).
 BANNER_HTML = os.path.join(ROOT, "apps", "AzureMastery", "linkedin-banner.html")
-BANNER_PNG = os.path.join(ROOT, "images", "linkedin-banner.png")
+BANNER_PNG = os.path.join(ROOT, "images", "auracert-linkedin-banner.png")
 OG_HTML = os.path.join(ROOT, "apps", "AzureMastery", "og-image.html")
-OG_PNG = os.path.join(ROOT, "images", "og-image.png")
+OG_PNG = os.path.join(ROOT, "images", "auracert-og-image.png")
+ASK_AURA_HTML = os.path.join(ROOT, "apps", "AzureMastery", "ask-aura-og.html")
+ASK_AURA_JPG = os.path.join(ROOT, "images", "ask-aura-auracert-og.jpg")
 # Codes shown as styled exam pills in each image (e.g. "AZ-104"). Hand-coloured,
 # so we only warn on drift rather than regenerate them.
 PILL_RE = re.compile(r'class="(?:exam-tag exam-tag--|pill pill-)[a-z]+">([A-Z]{2}-\d{3})<')
@@ -105,7 +107,7 @@ PILL_RE = re.compile(r'class="(?:exam-tag exam-tag--|pill pill-)[a-z]+">([A-Z]{2
 # embedded photos compresses far better as quality-82 JPEG than as a palette PNG.
 OG_EXAM_HTML = os.path.join(ROOT, "apps", "AzureMastery", "og-exam.html")
 OG_EXAM_TMP = os.path.join(ROOT, "apps", "AzureMastery", "_og-exam-render-tmp.html")
-OG_DIR = os.path.join(ROOT, "images", "og")
+OG_DIR = os.path.join(ROOT, "images", "og-auracert")
 # The pill text as it reads once {{COUNT}} has been filled in; swapped for the
 # retired variant by exact match rather than re-deriving it, so a change to the
 # template's pill copy can't silently desync the two.
@@ -573,7 +575,7 @@ def patch_llms_section_counts(text: str, retired: set):
 def patch_exam_code_lists(text: str, retired: set):
     """Drop retired codes from the homepage's spelled-out exam lists.
 
-    The meta description, og:image:alt, JSON-LD keywords and the two "Azure Mastery
+    The meta description, og:image:alt, JSON-LD keywords and the two "AuraCert Mastery
     covers N exams: ..." FAQ answers each enumerate every code. Leaving a retired
     code in a list introduced by a sit-able count reads as a miscount, so the list
     and the number have to move together. Rejoins in the list's own style — Oxford
@@ -787,8 +789,9 @@ def html_dimensions(path: str) -> tuple[int, int] | None:
     return (int(m.group(1)), int(m.group(2))) if m else None
 
 
-def render_png(chrome: str, port: int, html_path: str, png_path: str) -> bool:
-    """Screenshot html_path -> png_path via headless Chrome at 2x device scale.
+def render_png(chrome: str, port: int, html_path: str, png_path: str,
+               scale: int = 2) -> bool:
+    """Screenshot html_path -> png_path via headless Chrome at the requested device scale.
     Served over HTTP (not file://) so the banner's root-absolute /images/ paths
     and the Google Fonts both resolve. Writes atomically; keeps the old PNG on
     failure."""
@@ -800,7 +803,7 @@ def render_png(chrome: str, port: int, html_path: str, png_path: str) -> bool:
     url = f"http://127.0.0.1:{port}/{os.path.relpath(html_path, ROOT)}"
     tmp = png_path + ".tmp.png"
     cmd = [chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars",
-           "--force-device-scale-factor=2", f"--window-size={w},{h}",
+           f"--force-device-scale-factor={scale}", f"--window-size={w},{h}",
            "--default-background-color=00000000", "--virtual-time-budget=10000",
            f"--screenshot={tmp}", url]
     try:
@@ -812,39 +815,26 @@ def render_png(chrome: str, port: int, html_path: str, png_path: str) -> bool:
         print(f"  render FAIL {os.path.relpath(png_path, ROOT)}: {exc}")
         return False
     os.replace(tmp, png_path)
-    print(f"  rendered    {os.path.relpath(png_path, ROOT)} ({w * 2}x{h * 2})")
+    print(f"  rendered    {os.path.relpath(png_path, ROOT)} ({w * scale}x{h * scale})")
     return True
 
 
 def optimise_png(path: str) -> None:
-    """Quantise a freshly-rendered social PNG to a 256-colour palette in place.
-    Chrome's screenshots are full 24-bit RGB/RGBA PNGs; these are mostly a flat
-    gradient plus a few embedded phone screenshots, so a 256-colour palette
-    loses nothing visible while cutting the file to a third of its size or
-    better. No new dependency: Pillow is already a soft requirement of the
-    render path, guarded here exactly like it is everywhere else -- if it is
-    missing, warn and leave the (larger) true-colour PNG in place rather than
-    fail the run."""
+    """Compress a social PNG without changing its rendered colours."""
     try:
         from PIL import Image
     except ImportError:
-        print(f"  warning: Pillow not installed, cannot optimise "
-              f"{os.path.relpath(path, ROOT)} (pip install pillow)")
         return
-    before = os.path.getsize(path)
-    im = Image.open(path)
-    if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
-        # MEDIANCUT/MAXCOVERAGE cannot quantize RGBA; FASTOCTREE is the only
-        # alpha-safe method Pillow ships without libimagequant (not installed
-        # on this machine -- see Tooling facts).
-        quantized = im.convert("RGBA").quantize(colors=256, method=Image.Quantize.FASTOCTREE)
-    else:
-        quantized = im.convert("RGB").quantize(
-            colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG)
-    quantized.save(path, optimize=True)
-    after = os.path.getsize(path)
-    print(f"  optimised   {os.path.relpath(path, ROOT)}: {before:,} -> {after:,} bytes "
-          f"({100 * (1 - after / before):.0f}% smaller)")
+
+    compressed = path + ".tmp.png"
+    try:
+        with Image.open(path) as image:
+            image.save(compressed, optimize=True)
+        if os.path.getsize(compressed) < os.path.getsize(path):
+            os.replace(compressed, path)
+    finally:
+        if os.path.exists(compressed):
+            os.remove(compressed)
 
 
 def convert_to_jpeg(png_path: str, jpg_path: str) -> None:
@@ -910,7 +900,7 @@ def render_exam_cards(chrome: str, port: int, data: dict, retired: set) -> None:
             dir_ = code_to_dir(code)
             png_path = os.path.join(OG_DIR, f"{dir_}.png")
             jpg_path = os.path.join(OG_DIR, f"{dir_}.jpg")
-            if render_png(chrome, port, OG_EXAM_TMP, png_path):
+            if render_png(chrome, port, OG_EXAM_TMP, png_path, scale=1):
                 convert_to_jpeg(png_path, jpg_path)
     finally:
         if os.path.exists(OG_EXAM_TMP):
@@ -948,8 +938,11 @@ def sync_social_images(p: "Patcher", counts: dict, total_label: str,
     try:
         if render_png(chrome, port, BANNER_HTML, BANNER_PNG):
             optimise_png(BANNER_PNG)
-        if render_png(chrome, port, OG_HTML, OG_PNG):
+        if render_png(chrome, port, OG_HTML, OG_PNG, scale=1):
             optimise_png(OG_PNG)
+        ask_aura_png = ASK_AURA_JPG + ".tmp.png"
+        if render_png(chrome, port, ASK_AURA_HTML, ask_aura_png, scale=1):
+            convert_to_jpeg(ask_aura_png, ASK_AURA_JPG)
         print("exam OG cards:")
         render_exam_cards(chrome, port, data, retired)
     finally:

@@ -66,10 +66,10 @@ def render_page(path, text):
                   else '    <a class="site-nav__cta"')
         text = replace_block(text, 'trigger', TRIGGER, anchor)
     else:
-        text = replace_block(text, 'trigger', '<header class="am-search-legacy-nav"><a href="/">Azure Mastery</a>' + TRIGGER + '</header>', '<div class="container">')
+        text = replace_block(text, 'trigger', '<header class="am-search-legacy-nav"><a href="/">AuraCert Mastery</a>' + TRIGGER + '</header>', '<div class="container">')
     # Give icon-only mobile branding an accessible name independent of hidden text.
     text = re.sub(r'(<a\b(?=[^>]*class="(?:nav-brand|site-nav__brand)")(?=[^>]*href=)[^>]*)(>)',
-                  lambda m: m[0] if 'aria-label=' in m[1] else m[1] + ' aria-label="Azure Mastery home"' + m[2], text)
+                  lambda m: m[0] if 'aria-label=' in m[1] else m[1] + ' aria-label="AuraCert Mastery home"' + m[2], text)
     assets = ('<link rel="stylesheet" href="/search.css">\n'
               '<script src="/search.js" data-search-index="/data/search-index.json" defer></script>')
     # Keep existing content-hash versions when checking/re-syncing component markup.
@@ -81,7 +81,7 @@ def render_page(path, text):
                 assets = assets.replace('"' + plain + '"', '"' + versioned[0] + '"')
     text = replace_block(text, 'assets', assets, '</head>')
     dialog = ('<dialog class="am-search-dialog" id="am-search-dialog" aria-labelledby="am-search-title">\n'
-              '  <div class="am-search-dialog__header"><h2 id="am-search-title">Search Azure Mastery</h2>'
+              '  <div class="am-search-dialog__header"><h2 id="am-search-title">Search AuraCert Mastery</h2>'
               '<button class="am-search-close" type="button" data-search-close aria-label="Close search">×</button></div>\n'
               + widget('am-site-search') + '\n</dialog>')
     text = replace_block(text, 'dialog', dialog, '</body>')

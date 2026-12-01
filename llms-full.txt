@@ -1,6 +1,6 @@
-# Azure Mastery
+# AuraCert Mastery
 
-> Azure Mastery is an iOS and iPadOS app for Microsoft certification exam preparation (Azure, AI, Data, Security, Power Platform, and GitHub). Version 2.2.0 adds on-device Ask Aura on eligible devices, Quick Five on Apple Watch, smoother iPhone Duo transitions and updated AZ-104 practice with more scenarios, multipart questions, component points and clearer readiness feedback. Ask Aura Preview is a private Pro study companion grounded in reviewed exam material. It also uses on-device CoreML to predict your exam score (Exam IQ), build adaptive study plans, and track knowledge decay before exam day. 12,500+ practice questions cover 29 Microsoft certification exams, with no tracking or data collection.
+> AuraCert Mastery is an iOS and iPadOS app for Microsoft certification exam preparation (Azure, AI, Data, Security, Power Platform, and GitHub). Version 2.3.0 keeps case-study scenarios and exhibits on the question screen and adds clearer SC-900 practice with independently scored parts. It also expands case practice in AZ-104, DP-700, and AI-200. Ask Aura Preview is a private Pro study companion grounded in reviewed exam material. It also uses on-device CoreML to predict your exam score (Exam IQ), build adaptive study plans, and track knowledge decay before exam day. 12,500+ practice questions cover 29 Microsoft certification exams, with no tracking or data collection.
 
 Publisher: Moonbeam Alpha Ltd
 Platform: iOS 18+, iPadOS 18+
@@ -12,9 +12,9 @@ Last updated: 2026-09-30
 
 - [Ask Aura — private study companion](https://azuremastery.app/ask-aura/): Private Pro preview, reviewed exam material, quizzes, focused sessions, device-local conversation storage, and the preview video. On eligible devices with Apple Intelligence and iOS 26 or later, Apple’s on-device model helps Aura select reviewed explanations and handle short conversational replies. Model requests stay on your device. The same reviewed study material is available when the model is unavailable.
 
-- [Home — Azure Mastery](https://azuremastery.app/): Product overview, feature list, screenshots, and App Store link. Canonical entry point.
+- [Home — AuraCert Mastery](https://azuremastery.app/): Product overview, feature list, screenshots, and App Store link. Canonical entry point.
 - [All exam pages](https://azuremastery.app/exams/): Hub listing every covered exam by family with links to each practice page.
-- [About Azure Mastery](https://azuremastery.app/about/): Who publishes the app, what it does, and how it's built.
+- [About AuraCert Mastery](https://azuremastery.app/about/): Who publishes the app, what it does, and how it's built.
 - [How we write and verify practice questions](https://azuremastery.app/how-we-write-questions/): How questions are written against Microsoft's published skills outlines, checked on every change, and watched weekly for drift.
 - [How Exam IQ predicts your score](https://azuremastery.app/how-exam-iq-works/): How the on-device Exam IQ engine predicts a certification exam score from your practice record with an on-device CoreML model.
 - [Retired Microsoft exams and what replaced them](https://azuremastery.app/exams/retired/): The five retired exams (AI-900, AI-102, DP-100, AZ-204, AZ-500), when each retired, and its current successor exam.
@@ -190,7 +190,7 @@ The app covers the following Microsoft certification exams. All are taught with 
 
 ## Differentiation
 
-Azure Mastery is built for serious certification candidates who want to know *when they're ready* rather than just drilling questions. It is differentiated from generic flashcard apps by:
+AuraCert Mastery is built for serious certification candidates who want to know *when they're ready* rather than just drilling questions. It is differentiated from generic flashcard apps by:
 
 1. ML score prediction calibrated to Microsoft's pass thresholds, not a raw % correct.
 2. Per-domain ability estimation — you see exactly which of an exam's domains is dragging your predicted score down.
@@ -202,8 +202,8 @@ Azure Mastery is built for serious certification candidates who want to know *wh
 - [Instagram — @azuremastery.app](https://www.instagram.com/azuremastery.app): Visual study tips, product updates, and certification guidance.
 - [X — @AzureMastery](https://x.com/AzureMastery): Exam updates, release news, and Azure certification insights.
 - [TikTok — @azuremastery](https://www.tiktok.com/@azuremastery): Short-form video tips and exam study walkthroughs.
-- [YouTube — Azure Mastery](https://www.youtube.com/channel/UCWhAwI2URaSg-5z2SQoaKYg): Product walkthroughs and longer-form certification guidance.
-- [Facebook — Azure Mastery](https://www.facebook.com/profile.php?id=61578421530035): App announcements and community.
+- [YouTube — AuraCert Mastery](https://www.youtube.com/channel/UCWhAwI2URaSg-5z2SQoaKYg): Product walkthroughs and longer-form certification guidance.
+- [Facebook — AuraCert Mastery](https://www.facebook.com/profile.php?id=61578421530035): App announcements and community.
 
 ## Optional resources
 
@@ -218,7 +218,7 @@ Azure Mastery is built for serious certification candidates who want to know *wh
 Everything below is extracted from each page's own structured data (FAQPage, EducationalOccupationalCredential, WebPage) and regenerated whenever a page changes, so it always matches the live site.
 
 ## /exams/ab-100/ — AB-100 Practice Questions — 443 Qs for AI Architect (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Plan AI-powered business solutions (25–30%)
   - Design AI-powered business solutions (25–30%)
@@ -230,7 +230,7 @@ A: Yes. Like Microsoft's other role-based certifications, AB-100 expires annuall
 Q: What is the AB-100 retake policy if I fail?
 A: Given how broad AB-100's syllabus is, treat a fail as a signal to target the weakest domain rather than rebook immediately. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt, each needing a fresh voucher.
 Q: What does the AB-100 exam format look like?
-A: AB-100 runs as a 100-minute session (120 minutes with seat time) of 40–60 questions, online or at a test centre, scored out of 1000 with a 700 pass mark. Azure Mastery's bank leans heavier on multi-paragraph scenarios than the associate-level agent exams, so you read a business constraint before picking the architecture that fits it.
+A: AB-100 runs as a 100-minute session (120 minutes with seat time) of 40–60 questions, online or at a test centre, scored out of 1000 with a 700 pass mark. AuraCert Mastery's bank leans heavier on multi-paragraph scenarios than the associate-level agent exams, so you read a business constraint before picking the architecture that fits it.
 Q: How long should I study for AB-100?
 A: Eight to twelve weeks if you already have hands-on time with at least one of Copilot Studio, Microsoft Foundry, or Dynamics 365 Copilot. Give it three to four months if multi-agent orchestration is genuinely new — AB-100 expects you to design end-to-end solutions rather than describe the individual pieces.
 Q: AB-100 vs AB-620 — which agent cert should I take?
@@ -239,13 +239,13 @@ Q: AB-100 vs AI-103 vs AB-620 — how do the roles differ?
 A: AI-103 is the code-first developer path (Python, Foundry). AB-620 is the Copilot Studio builder path (low-code agents). AB-100 sits above both as the architecture credential spanning every Microsoft AI surface. Get comfortable with an implementation credential before attempting the architecture-level exam.
 Q: Do I need prerequisites before attempting AB-100?
 A: Preparation can begin before the credential requirements are complete; passing AB-100 alone does not earn the Expert credential. Microsoft requires at least one qualifying Associate certification. For an agent builder that could be AI Agent Builder Associate; application builders can use Intelligent Applications Builder Associate. The full official list also includes AI-103, AI-300, Power Platform Developer, and several Dynamics 365 credentials. Match the prerequisite to the systems you implement before planning architecture study.
-Q: Is Azure Mastery free for AB-100 prep?
+Q: Is AuraCert Mastery free for AB-100 prep?
 A: The app is free to download with 50+ free AB-100 questions and written explanations. The full 443-question AB-100 bank unlocks with a one-time exam-pack purchase, or a subscription or lifetime upgrade unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Does AB-100 practice work offline?
 A: Question practice, scoring, and the readiness prediction all run on-device, so a flight or offline commute won't interrupt your study streak. No account is required, and your data stays on-device unless you turn on optional private iCloud sync.
 
 ## /exams/ab-410/ — AB-410 Practice Questions — 444 Qs & Exam Prep (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Create a foundation for intelligent applications (25–30%)
   - Create intelligent applications (25–30%)
@@ -253,7 +253,7 @@ Exam domains:
 Q: Is there a formal prerequisite for AB-410?
 A: No exam gates AB-410 directly. Microsoft treats it as the successor to PL-200, and the PL-200T00 course has been replaced by AB-410T00, but you can book AB-410 without sitting anything first. If Power Platform concepts are new to you, PL-900 is a sensible primer.
 Q: What does the AB-410 exam format actually look like?
-A: AB-410 sits in Microsoft's general 40–60 question range, with exact formats varying by sitting. Azure Mastery's bank leans on single-answer and scenario items, with multi-select, drag-to-match, dropdown, hot-area, and case-study questions rounding things out — all original practice content.
+A: AB-410 sits in Microsoft's general 40–60 question range, with exact formats varying by sitting. AuraCert Mastery's bank leans on single-answer and scenario items, with multi-select, drag-to-match, dropdown, hot-area, and case-study questions rounding things out — all original practice content.
 Q: AB-410 vs AB-620 — which Power Platform builder credential fits?
 A: Both sit on opposite sides of one solution. AB-410 builds the application — Dataverse tables, the app itself, the cloud flow — that consumes an agent. AB-620 builds that agent inside Copilot Studio: its topics, knowledge sources, and extensions.
 Q: Does AB-410 expect me to build the Copilot Studio agent itself?
@@ -266,13 +266,13 @@ Q: Is the AB-410 credential still valid after a year?
 A: Associate certifications including AB-410 expire annually. Microsoft renews them through a short, unproctored assessment on Microsoft Learn, open during the six-month window before expiry — shorter than the original exam, not a repeat of it. Fundamentals certs such as AZ-900 don't expire at all.
 Q: How long should I spend preparing for AB-410?
 A: Four to eight weeks is typical if you already build apps, flows, and Dataverse tables day to day. Give yourself the longer end if Power Fx, prompt columns, or AI Hub are unfamiliar — the logic domain alone carries close to half the exam.
-Q: Can I try Azure Mastery's AB-410 content before paying?
+Q: Can I try AuraCert Mastery's AB-410 content before paying?
 A: The app is free to download, with 50+ free AB-410 questions and written explanations. The full bank of 444 AB-410 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Does AB-410 practice hold up on a train with no signal?
 A: Yes — question practice, scoring, and the readiness prediction run entirely on-device, so a dead connection costs you nothing. Starting needs no account, and your study data stays on your phone unless you switch on optional iCloud sync.
 
 ## /exams/ab-620/ — AB-620 Practice Questions — 387 Qs & Exam Prep (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Plan and configure agent solutions (30–35%)
   - Integrate and extend agents in Copilot Studio (40–45%)
@@ -284,7 +284,7 @@ A: Yes — AB-620 expires annually like every Microsoft Associate certification.
 Q: What is the AB-620 retake policy if I fail?
 A: Retake timing scales up with each failed attempt, and every attempt needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: What does the AB-620 exam format look like?
-A: Microsoft allocates 120 minutes to the AB-620 assessment. Check the appointment for total seat time and accommodations; the number and types of items can vary. Copilot Studio preparation should practise deciding how topics, knowledge sources, tools, integration, and agent testing fit a business requirement. Azure Mastery provides original single-answer, multi-select, yes/no, and matching exercises for that practice.
+A: Microsoft allocates 120 minutes to the AB-620 assessment. Check the appointment for total seat time and accommodations; the number and types of items can vary. Copilot Studio preparation should practise deciding how topics, knowledge sources, tools, integration, and agent testing fit a business requirement. AuraCert Mastery provides original single-answer, multi-select, yes/no, and matching exercises for that practice.
 Q: How long should I study for AB-620?
 A: Four to eight weeks if you already build with Copilot Studio or the wider Power Platform; longer if Power Fx, Dataverse, MCP, or agent lifecycle management are unfamiliar. The exam leans heavily on the Integrate and extend domain (40–45%), so prioritise hands-on time there.
 Q: AB-620 vs AI-103 — different agent roles?
@@ -292,14 +292,14 @@ A: Different platforms for different builders. AB-620 covers Microsoft Copilot S
 Q: AB-620 vs AI-901 — which should I take first?
 A: Take AI-901 first if AI concepts are genuinely new to you — it's the Fundamentals exam and assumes no build experience. AB-620 is role-based and assumes you can already navigate Copilot Studio, Dataverse, and Power Platform environments.
 Q: Do I need a Copilot Studio licence to prepare for AB-620?
-A: Not to use Azure Mastery, but hands-on practice matters more for AB-620 than for most exams. Microsoft offers trial access to Copilot Studio — check the current terms on Microsoft Learn — and building topics, agent flows, and knowledge-source connections there pairs well with Azure Mastery's scenario questions, rather than relying on question practice alone.
-Q: Is Azure Mastery free for AB-620 prep?
+A: Not to use AuraCert Mastery, but hands-on practice matters more for AB-620 than for most exams. Microsoft offers trial access to Copilot Studio — check the current terms on Microsoft Learn — and building topics, agent flows, and knowledge-source connections there pairs well with AuraCert Mastery's scenario questions, rather than relying on question practice alone.
+Q: Is AuraCert Mastery free for AB-620 prep?
 A: The app is free to download with 50+ free AB-620 questions and written explanations. The full 387-question AB-620 bank unlocks with a one-time exam-pack purchase, or a subscription or lifetime upgrade unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Does AB-620 practice work offline?
 A: Yes. The whole study loop, from answering questions to the readiness prediction, runs on the phone, so a flight or a signal-free commute is still study time. There is no account to create, and your progress stays on the device unless you switch on private iCloud sync.
 
 ## /exams/ab-650/ — AB-650 Practice Questions — 506 Qs & Exam Prep (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Configure and manage Microsoft 365 tenants and workloads (20–25%)
   - Govern and secure Microsoft 365 tenants and workloads (40–45%)
@@ -311,7 +311,7 @@ A: Yes. Associate certifications including AB-650 expire annually, renewed free 
 Q: What is the AB-650 retake policy if I fail?
 A: Microsoft applies its certification exam retake policy to AB-650. After a first failed attempt, wait 24 hours before retaking the exam. Wait 14 days between subsequent attempts, up to five attempts in 12 months. Read the current Microsoft retake policy for details and exceptions.
 Q: How long should I study for AB-650?
-A: Four to eight weeks is typical if you already administer Microsoft 365 tenants and Microsoft Entra ID. Spend longer if Purview, Conditional Access, Agent 365, or Microsoft Entra Agent ID are unfamiliar. Azure Mastery's readiness gauge is the better signal for when to book.
+A: Four to eight weeks is typical if you already administer Microsoft 365 tenants and Microsoft Entra ID. Spend longer if Purview, Conditional Access, Agent 365, or Microsoft Entra Agent ID are unfamiliar. AuraCert Mastery's readiness gauge is the better signal for when to book.
 Q: AB-650 vs AB-620 — administer or build?
 A: Different roles over the same agent estate. AB-620 is the maker-role exam for designing agents inside Copilot Studio. AB-650 is the administrator-role exam: governing whatever agents your organisation ends up with — licensing, identity, Defender, Purview, and Agent 365 monitoring.
 Q: AB-650 vs AB-900 — do I need the fundamentals exam first?
@@ -319,14 +319,14 @@ A: AB-900 stays conceptual — what Copilot and agent administration are for. AB
 Q: AB-650 vs SC-300 — how much identity overlap is there?
 A: SC-300 goes far deeper into Microsoft Entra identity architecture — hybrid identity, application integration, identity governance. AB-650 covers the identity surface an administrator actually touches day to day, plus the newer agent identity model that SC-300 doesn't cover.
 Q: What does the AB-650 exam format actually look like?
-A: AB-650 follows Microsoft's general 40–60 question range, varying by sitting. Azure Mastery's bank weights single-answer and scenario items most heavily, with multi-select, drag-to-match, dropdown, hot-area, and case-study questions layered in — all original practice content.
-Q: Can I try Azure Mastery's AB-650 content before paying?
+A: AB-650 follows Microsoft's general 40–60 question range, varying by sitting. AuraCert Mastery's bank weights single-answer and scenario items most heavily, with multi-select, drag-to-match, dropdown, hot-area, and case-study questions layered in — all original practice content.
+Q: Can I try AuraCert Mastery's AB-650 content before paying?
 A: The app is free to download, with 50+ free AB-650 questions and written explanations. The full bank unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. For broader Microsoft 365 and Copilot revision, Pro adds readiness guidance and coaching alongside the question banks.
 Q: Does AB-650 practice work without a connection?
 A: Yes — practice, scoring, and the Exam IQ prediction happen entirely on-device, so a commute with no signal works the same as being online. Nothing to sign up for; iCloud sync is available if you want it.
 
 ## /exams/ab-731/ — AB-731 Practice Questions — 335 Qs for AI Leadership (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Identify the business value of generative AI solutions (35–40%)
   - Identify benefits, capabilities, and opportunities for Microsoft's AI apps and services (35–40%)
@@ -347,13 +347,13 @@ Q: What is the AB-731 retake policy if I fail?
 A: Each retake needs its own voucher, and the wait depends on your attempt number. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: How long should I study for AB-731?
 A: Most decision-makers pass after three to five weeks of focused study, assuming familiarity with Microsoft 365 and basic generative-AI concepts. You don't need to build agents, but you do need to articulate ROI, licensing, and adoption frameworks. Don't book until the readiness gauge shows 720 or higher.
-Q: Can I try Azure Mastery's AB-731 content before paying?
+Q: Can I try AuraCert Mastery's AB-731 content before paying?
 A: The app is free to download, with 50+ free AB-731 questions and written explanations. The full bank of 335 AB-731 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Does AB-731 practice work offline?
-A: Yes. Download the app before travel and you can work through leadership practice without a network connection. Answers, explanations, scoring, and the readiness estimate are processed on your device. Study history stays local; private iCloud synchronization is an optional setting. Reviewing AI adoption decisions this way does not require signing into a Microsoft tenant or creating an Azure Mastery account.
+A: Yes. Download the app before travel and you can work through leadership practice without a network connection. Answers, explanations, scoring, and the readiness estimate are processed on your device. Study history stays local; private iCloud synchronization is an optional setting. Reviewing AI adoption decisions this way does not require signing into a Microsoft tenant or creating an AuraCert Mastery account.
 
 ## /exams/ab-900/ — AB-900 Practice Questions — 343 Qs for Copilot Admin (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Identify the core features and objects of Microsoft 365 services (30–35%)
   - Understand data protection and governance tasks for Microsoft 365 and Copilot (35–40%)
@@ -363,7 +363,7 @@ A: Yes. AB-900 often gives an object, a mailbox setting, a Teams policy, a Share
 Q: AB-900 vs SC-900 — which should I take first?
 A: Different scopes. SC-900 is the broad Microsoft security overview: Entra, Defender, Purview, identity. AB-900 is narrower and practical, focused on M365 Copilot administration, with Purview coverage scoped to the Copilot threat surface. Passed SC-900 already? AB-900 feels like an extension. New to both? Start with AB-900 if your role is Copilot-focused.
 Q: What question formats should I expect on AB-900?
-A: Microsoft lists a 45-minute assessment for Copilot and Agent Administration Fundamentals. Fundamentals sittings commonly contain 35–50 questions, but the booking can vary. Study tenant objects and roles, protection responsibilities, and routine Copilot administration. Azure Mastery uses original exercises to practise those decisions; its interactive formats do not promise a particular mix in your live exam.
+A: Microsoft lists a 45-minute assessment for Copilot and Agent Administration Fundamentals. Fundamentals sittings commonly contain 35–50 questions, but the booking can vary. Study tenant objects and roles, protection responsibilities, and routine Copilot administration. AuraCert Mastery uses original exercises to practise those decisions; its interactive formats do not promise a particular mix in your live exam.
 Q: What's the AB-900 exam fee, and does it vary by region?
 A: The appointment provider calculates your fee using the country or region where you take the assessment. Read that quote before paying, rather than assuming a universal dollar price. Microsoft's Copilot and Agent Administration Fundamentals page links the booking service. The earned Fundamentals credential has no annual renewal charge.
 Q: Once earned, does an AB-900 credential ever lapse?
@@ -374,13 +374,13 @@ Q: I failed AB-900 — how soon can I book a retake?
 A: The wait before your first retake is 24 hours. First retake: 24-hour wait. All subsequent retakes: 14-day wait each. Microsoft caps you at five attempts within any rolling 12-month period, a voucher required each time.
 Q: AB-900 vs AB-620 — what's the difference?
 A: Different jobs. AB-900 is the Fundamentals-tier admin cert: identifying M365 admin-centre objects, Purview surfaces, and Copilot administration controls. AB-620 (AI Agent Builder) is the Associate-tier maker cert: building agents in Copilot Studio with topics and knowledge sources. AB-900 administers; AB-620 builds. Many admins take both.
-Q: Can I try Azure Mastery's AB-900 bank before paying?
+Q: Can I try AuraCert Mastery's AB-900 bank before paying?
 A: Yes. The app is free to download with 50+ free AB-900 questions and written explanations. The full 343-question bank unlocks with a one-time exam-pack purchase, or a subscription unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Can I revise AB-900 offline?
 A: Yes. Nothing in the study loop needs a connection: practice, scoring, and the readiness prediction all happen on-device. No account is needed, and your data only leaves the device if you opt into private iCloud sync.
 
-## /exams/ai-102/ — AI-102 Retired Exam & AI-103 Next Step | Azure Mastery
-Page last modified: 2026-11-29
+## /exams/ai-102/ — AI-102 Retired Exam & AI-103 Next Step | AuraCert Mastery
+Page last modified: 2026-12-01
 Exam domains:
   - Plan and manage an Azure AI solution (20–25%)
   - Implement generative AI solutions (15–20%)
@@ -400,7 +400,7 @@ Q: What is the current path after AI-102 retirement?
 A: AI-901 is the current Azure AI Fundamentals exam, and AI-103 is the current role-based route for developing AI apps and agents on Azure. AI-102 content remains useful as historical reference, but new candidates should use the AI-901 and AI-103 outlines rather than planning an AI-102 certification path.
 Q: What replaced the retired AI-102 and DP-100 routes?
 A: Microsoft replaced the retired AI-102 route with AI-103 for Azure AI apps and agents, and identifies AI-300 as the replacement for the retired DP-100 data-science route. AI-103 focuses on application and agent development; AI-300 focuses on operationalizing machine learning and generative AI systems.
-Q: Is Azure Mastery free for AI-102 prep?
+Q: Is AuraCert Mastery free for AI-102 prep?
 A: AI-102 is a retired reference pack. Previously purchased access stays available. For new study, choose a current exam and start with 50+ free questions and written explanations. Pro adds full Exam IQ insights, Answer Coach, the simulator and Ask Aura Preview for supported current exams.
 Q: Does AI-102 practice work offline?
 A: Yes. Question practice, scoring, and the readiness prediction all run on-device, so you can study on a flight or a commute with no connection. No account is required, and your study data stays on your device with optional private iCloud sync.
@@ -408,7 +408,7 @@ Q: Is there an AI-102 practice test mode?
 A: Yes — timed practice sessions use original, blueprint-aligned questions, published timing guidance, and supported interactive item types. Adaptive study sessions and Focus Weak Spots then target the domains where your accuracy is lowest.
 
 ## /exams/ai-103/ — AI-103 Practice Questions — 557 Qs & Exam Prep (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Plan and manage an Azure AI solution (25–30%)
   - Implement generative AI and agentic solutions (30–35%)
@@ -422,22 +422,22 @@ A: Yes — like every Microsoft Associate certification, AI-103 expires annually
 Q: What is the AI-103 retake policy if I fail?
 A: How much time you need before retaking AI-103 depends on your attempt number; every attempt needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: What does the AI-103 exam format look like?
-A: AI-103 has a published 120-minute assessment; total seat time and question count are confirmed at booking. It is taken online with a proctor or at a test centre, and scored out of 1000 with a 700 pass mark. Azure Mastery's bank practises the same formats: multiple choice, multi-select, ordering, matching, and case studies.
+A: AI-103 has a published 120-minute assessment; total seat time and question count are confirmed at booking. It is taken online with a proctor or at a test centre, and scored out of 1000 with a 700 pass mark. AuraCert Mastery's bank practises the same formats: multiple choice, multi-select, ordering, matching, and case studies.
 Q: How long should I study for AI-103?
-A: Plan for several weeks of focused study if you already write Python and know Azure AI services; extend that if Foundry, agents, or multimodal AI are new to you. The exam spans five distinct domains, so breadth matters as much as depth. Azure Mastery's readiness gauge shows when you've closed the gap.
+A: Plan for several weeks of focused study if you already write Python and know Azure AI services; extend that if Foundry, agents, or multimodal AI are new to you. The exam spans five distinct domains, so breadth matters as much as depth. AuraCert Mastery's readiness gauge shows when you've closed the gap.
 Q: AI-103 vs AI-102 — different roles?
 A: AI-102 retired on 30 June 2026. AI-103 replaced it as the current Azure AI Apps and Agents Developer Associate exam, a genuinely new outline that reflects how far the underlying platform has shifted toward Microsoft Foundry, agentic patterns, and multimodal content since AI-102.
 Q: AI-103 vs AI-901 — which should I take first?
 A: Take AI-901 first if generative AI and Microsoft Foundry are unfamiliar concepts — it's the Fundamentals exam and assumes no coding. AI-103 assumes you can already write Python and expects hands-on familiarity with Foundry projects, agent tools, retrieval, and evaluation. Candidates with existing development experience sometimes skip AI-901 and go straight to AI-103.
 Q: Do I need real Foundry or Python experience before I start?
-A: Not to begin studying, but AI-103 is written for candidates who already develop with Python and have touched Azure services — it isn't an intro-to-AI exam. If you're newer to development, working through Microsoft Foundry's own quickstarts alongside Azure Mastery's practice questions will close that gap faster than question practice alone.
-Q: Is Azure Mastery free for AI-103 prep?
+A: Not to begin studying, but AI-103 is written for candidates who already develop with Python and have touched Azure services — it isn't an intro-to-AI exam. If you're newer to development, working through Microsoft Foundry's own quickstarts alongside AuraCert Mastery's practice questions will close that gap faster than question practice alone.
+Q: Is AuraCert Mastery free for AI-103 prep?
 A: The app is free to download, with 50+ free AI-103 questions and written explanations. The full 557-question AI-103 bank unlocks with a one-time exam-pack purchase, or a subscription or lifetime upgrade unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Does AI-103 practice work offline?
 A: All of it — question practice, scoring, and the readiness prediction run on-device, so a flight or an offline commute doesn't interrupt your study streak. No account is required, and your data stays on your device unless you turn on optional private iCloud sync.
 
 ## /exams/ai-200/ — AI-200 Practice Questions — 302 Qs for AI Developer (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Develop containerized solutions on Azure (20–25%)
   - Develop AI solutions by using Azure data management services (30–35%)
@@ -450,14 +450,14 @@ A: Yes. The AI-200 Associate credential has one-year validity. During its final 
 Q: What is the AI-200 retake policy if I fail?
 A: Waiting times step up after each fail, and every attempt needs a fresh voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: How long should I study for AI-200?
-A: Allow four to eight weeks of focused study if you already develop on Azure. Spend longer if Python, Azure SDKs, containerized applications, Cosmos DB or PostgreSQL vector search, messaging, or KQL-based troubleshooting are new to you. Azure Mastery's readiness gauge helps you decide when to schedule the exam.
+A: Allow four to eight weeks of focused study if you already develop on Azure. Spend longer if Python, Azure SDKs, containerized applications, Cosmos DB or PostgreSQL vector search, messaging, or KQL-based troubleshooting are new to you. AuraCert Mastery's readiness gauge helps you decide when to schedule the exam.
 Q: What prior experience does AI-200 assume?
 A: AI-200 assumes you already work across the AI-solution lifecycle on Azure — implementation, deployment, security, monitoring — with practical Python, SDK, and container experience. It expects you to already know your way around Azure data services, not learn them from the guide alone. Budget extra time if containers or vector databases are new.
 Q: AI-200 vs AI-103 — different roles?
 A: Different emphases. AI-200 validates back-end Azure development for AI solutions, including containers, data services, messaging, security, monitoring, and troubleshooting. AI-103 focuses on developing AI apps and agents with Python and Microsoft Foundry. AI-200 is cloud-platform and service integration; AI-103 is model, agent, retrieval, and AI-application implementation.
 Q: AI-200 vs AI-300 — which next?
 A: AI-200 first. It's the AI Cloud Developer cert, building the platform AI workloads run on. AI-300 is the ML Operations Engineer cert, running ML and generative-AI systems in production. AI-200 sits upstream of AI-300 in most roles.
-Q: Is Azure Mastery free for AI-200 prep?
+Q: Is AuraCert Mastery free for AI-200 prep?
 A: The app is free to download and includes 50+ free AI-200 questions and written explanations. The full bank of 302 AI-200 practice questions unlocks with a one-time exam-pack purchase, or you can unlock every exam in the catalogue with a subscription or a one-time lifetime upgrade. Advanced study tools require Pro.
 Q: Does AI-200 practice work offline?
 A: Yes. Everything AI-200 practice needs, from scoring to the readiness prediction, lives on the phone, so a flight or a dead spot changes nothing. There is no account to make, and your history only leaves the device if you turn on private iCloud sync.
@@ -465,7 +465,7 @@ Q: Is there an AI-200 practice test mode?
 A: Yes. Exam Simulator runs a timed, blueprint-weighted AI-200 session built from the app's own questions, with the clock running; app navigation settings may differ from Microsoft's exam review controls. It is original practice content, so treat it as rehearsal for the pressure rather than a copy of Microsoft's paper.
 
 ## /exams/ai-300/ — AI-300 Practice Questions — 382 Qs for ML Ops Engineer (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Design and implement an MLOps infrastructure (15–20%)
   - Implement machine learning model lifecycle and operations (25–30%)
@@ -479,7 +479,7 @@ A: Not a formal prerequisite, but it helps. AI-200 (Azure AI Cloud Developer Ass
 Q: Are there prerequisites for AI-300?
 A: Microsoft sets no mandatory prerequisite exam for AI-300. Its published audience profile expects MLOps and GenAIOps subject-matter expertise, a data-science background with Python, and entry-level DevOps familiarity such as GitHub Actions. Without hands-on Azure Machine Learning or Foundry experience, preparation typically takes longer.
 Q: What format is the AI-300 exam?
-A: Like most Associate exams, AI-300 runs a general 40–60 question format that Microsoft varies by sitting. Azure Mastery's bank leans on single-answer and scenario-based items for most of its weight, then rounds out with drag-to-match, dropdown-select, and hot-area questions plus linked case studies.
+A: Like most Associate exams, AI-300 runs a general 40–60 question format that Microsoft varies by sitting. AuraCert Mastery's bank leans on single-answer and scenario-based items for most of its weight, then rounds out with drag-to-match, dropdown-select, and hot-area questions plus linked case studies.
 Q: Is AI-300 a permanent credential, or does it need renewing?
 A: It needs renewing. Microsoft Associate certifications including AI-300 expire annually. Renewal is a free, short online assessment on Microsoft Learn within the six months before expiry. Fundamentals certifications such as AZ-900 don't expire.
 Q: What does the AI-300 exam voucher cost?
@@ -488,11 +488,11 @@ Q: How soon can I resit AI-300 after a fail?
 A: The wait depends on your attempt number, and every attempt needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: Can I revise for AI-300 without a connection?
 A: Yes — the whole loop stays on your device: answering questions, scoring them, and building the readiness prediction. There's no account to sign into, and your study history stays local unless you switch on private iCloud sync.
-Q: Is Azure Mastery free to try for AI-300?
+Q: Is AuraCert Mastery free to try for AI-300?
 A: Yes. The app is free to download. Use 50+ free AI-300 questions and written explanations as a small preview before paying. To own this exam's content, select the one-time exam-pack purchase for the full bank of 382 AI-300 practice questions. Pro unlocks all banks plus the readiness assessment and Answer Coach.
 
 ## /exams/ai-500/ — AI-500 Practice Questions — 452 Qs & Exam Prep (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Architect Multi-Agent Solutions (15–20%)
   - Develop Multi-Agent Solutions in Azure (30–35%)
@@ -505,7 +505,7 @@ A: Yes — AI-500 enforces a hard prerequisite gate. You must already hold the A
 Q: AI-500 vs AB-100 — architect or engineer?
 A: Different roles at a similar level. AB-100 (Agentic AI Business Solutions Architect) is the business-architecture view — ROI, build-vs-buy, governance. AI-500 is the hands-on engineering exam — designing, evaluating, and securing multi-agent systems with the Agent Framework. Pick AB-100 to decide patterns; AI-500 to build them.
 Q: What format is the AI-500 exam?
-A: AI-500, like most Expert exams, follows Microsoft's general 40–60 question format. Azure Mastery's bank leans on single-answer and scenario-based questions, with multi-select for evaluator selection and drag-and-match plus hot-area for orchestration ordering — original content throughout.
+A: AI-500, like most Expert exams, follows Microsoft's general 40–60 question format. AuraCert Mastery's bank leans on single-answer and scenario-based questions, with multi-select for evaluator selection and drag-and-match plus hot-area for orchestration ordering — original content throughout.
 Q: What happens if I don't pass AI-500 the first time?
 A: A 24-hour wait applies to your first retake, extending to 14 days for a second or third attempt. Five attempts is the ceiling Microsoft allows in a rolling 12-month window, and each one is booked and paid for separately.
 Q: Does the AI-500 credential need annual renewal?
@@ -514,11 +514,11 @@ Q: What's the AI-500 exam fee?
 A: Microsoft prices AI-500 by proctoring region — check the official exam page for your local price. Microsoft sometimes runs free-voucher promotions around events like Build or Ignite. Renewal is a free annual online assessment.
 Q: Will AI-500 revision work without Wi-Fi?
 A: Yes. Nothing about practising AI-500 needs a live connection — questions, scoring, and the Exam IQ readiness read all happen on-device. No sign-up, no account; your data sits on your device, and iCloud sync is opt-in.
-Q: Does Azure Mastery let me try AI-500 before paying?
+Q: Does AuraCert Mastery let me try AI-500 before paying?
 A: Yes. The app is free to download, with 50+ free AI-500 questions and written explanations. The full bank of 452 AI-500 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 
-## /exams/ai-900/ — AI-900 Retired Exam & AI-901 Next Step | Azure Mastery
-Page last modified: 2026-11-29
+## /exams/ai-900/ — AI-900 Retired Exam & AI-901 Next Step | AuraCert Mastery
+Page last modified: 2026-12-01
 Exam domains:
   - Describe Artificial Intelligence workloads and considerations (15–20%)
   - Describe fundamental principles of machine learning on Azure (15–20%)
@@ -537,7 +537,7 @@ Q: AI-900 vs AI-102 — which should I take first?
 A: AI-900 first, unless you already build AI applications professionally. AI-900 is the conceptual map: it teaches you the vocabulary (image classification vs object detection, key phrase extraction vs entity recognition, regression vs classification, the Foundry model catalog) without expecting you to write code. AI-102 is the role-based Associate exam — it expects hands-on Python, REST API calls against Azure AI services, and prompt-engineering against Azure OpenAI. Most candidates pass AI-900 in a few weeks, then spend two to three months on AI-102.
 Q: Is AI-900 worth taking if I'm not technical?
 A: Yes — that's a large part of the audience. Microsoft positions AI-900 for both technical and non-technical candidates: solution consultants, sales engineers, technical PMs, business stakeholders evaluating Azure AI procurement, and anyone wanting a credible answer to "which Azure AI service should we use for this?" The exam doesn't ask you to write Python. It asks you to recognise scenarios — "which Azure AI service is best suited for redacting PII from a document?" or "which guiding principle of responsible AI applies here?" — and pick the correct option.
-Q: Is Azure Mastery free for AI-900 prep?
+Q: Is AuraCert Mastery free for AI-900 prep?
 A: AI-900 is a retired reference pack. Previously purchased access stays available. For new study, choose a current exam and start with 50+ free questions and written explanations. Pro adds full Exam IQ insights, Answer Coach, the simulator and Ask Aura Preview for supported current exams.
 Q: Does AI-900 practice work offline?
 A: Yes. Question practice, scoring, and the readiness prediction all run on-device, so you can study on a flight or a commute with no connection. No account is required, and your study data stays on your device with optional private iCloud sync.
@@ -545,7 +545,7 @@ Q: Is there an AI-900 practice test mode?
 A: Yes — timed practice sessions use original, blueprint-aligned questions, published timing guidance, and supported interactive item types. Adaptive study sessions and Focus Weak Spots then target the domains where your accuracy is lowest.
 
 ## /exams/ai-901/ — AI-901 Practice Questions — 572 Qs for AI Fundamentals (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Identify AI concepts and capabilities (40–45%)
   - Implement AI solutions by using Microsoft Foundry (55–60%)
@@ -556,7 +556,7 @@ A: Yes. AI-901 replaced AI-900 on 1 July 2026, and AI-900 can no longer be sched
 Q: What should I take after AI-901?
 A: Choose the role-based exam that matches how you build agents. AI-103 covers code-first AI apps and agents with Python and Microsoft Foundry. AB-620 covers integrated agents built with Copilot Studio, Power Platform, and Microsoft 365.
 Q: What format is the AI-901 exam?
-A: Fundamentals exams follow Microsoft's general 40–60 question guidance, with formats varying by sitting. Azure Mastery's AI-901 bank weights single-answer questions heaviest, with multi-select, drag-and-match, and hot-area items alongside linked case studies for the Foundry-heavy topics.
+A: Fundamentals exams follow Microsoft's general 40–60 question guidance, with formats varying by sitting. AuraCert Mastery's AI-901 bank weights single-answer questions heaviest, with multi-select, drag-and-match, and hot-area items alongside linked case studies for the Foundry-heavy topics.
 Q: Does the free tier cover any of AI-901's question bank?
 A: Yes. The app is free to download and includes 50+ free AI-901 questions and written explanations. The full bank of 572 AI-901 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Start with the fundamentals preview to judge the explanation style. Choose Pro when you want readiness insights and coaching as well as AI practice.
 Q: Can I resit AI-901 immediately if I fail?
@@ -568,10 +568,10 @@ A: Yes. AI-901 practice, scoring, and your readiness prediction run entirely on-
 Q: Does an AI-901 pass ever expire?
 A: No. AI-901 earns the Microsoft Certified: Azure AI Fundamentals credential, and Microsoft Fundamentals certifications never expire.
 Q: How much revision time does AI-901 need?
-A: Allow several weeks for concepts plus hands-on practice. The outline expects core cloud knowledge, familiarity with Azure resources, and comfort reading Python syntax that calls AI models. Azure Mastery's readiness gauge helps you decide when to book.
+A: Allow several weeks for concepts plus hands-on practice. The outline expects core cloud knowledge, familiarity with Azure resources, and comfort reading Python syntax that calls AI models. AuraCert Mastery's readiness gauge helps you decide when to book.
 
 ## /exams/az-104/ — AZ-104 Practice Questions — 574 Qs for Azure Admin (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Manage Azure identities and governance (20–25%)
   - Implement and manage storage (15–20%)
@@ -585,22 +585,22 @@ A: Yes — Microsoft Associate certifications including AZ-104 expire annually. 
 Q: What is the AZ-104 retake policy if I fail?
 A: Retake timing depends on your attempt number, and each attempt needs a new voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: How long should I study for AZ-104?
-A: Most candidates with prior Azure experience plan four to eight weeks; longer if administration is new to you. Practise every domain hands-on — portal, Azure CLI, PowerShell, and Bicep — rather than reading alone. Azure Mastery's readiness gauge tells you when you're actually exam-ready.
+A: Most candidates with prior Azure experience plan four to eight weeks; longer if administration is new to you. Practise every domain hands-on — portal, Azure CLI, PowerShell, and Bicep — rather than reading alone. AuraCert Mastery's readiness gauge tells you when you're actually exam-ready.
 Q: What prior experience does AZ-104 assume?
 A: AZ-104 assumes you already know operating systems, networking, and virtualisation, plus hands-on PowerShell, Azure CLI, and Bicep. It's written for a working administrator, not someone learning what a virtual machine is. If that's genuinely new ground, start with AZ-900 or general IT experience first.
 Q: AZ-104 vs AZ-900 — which should I take first?
 A: Take AZ-900 (Microsoft Azure Fundamentals) first if you have under six months of hands-on Azure experience — it builds the conceptual map AZ-104 assumes. With a year or more of practical work, skip straight to AZ-104; most hiring managers care about it specifically, and AZ-900 often disappears from CVs once it's earned.
 Q: AZ-104 vs AZ-305 — which next?
 A: Pass AZ-104 first. It's the Associate operational cert; AZ-305 is the Expert architectural cert that assumes you already know AZ-104's material and adds requirements gathering, capacity planning, and governance design. Most architects hold both — one proves you've done the work, the other that you can design it.
-Q: Is Azure Mastery free for AZ-104 prep?
+Q: Is AuraCert Mastery free for AZ-104 prep?
 A: The app is free to download, with 50+ free AZ-104 questions and written explanations. The full bank of 574 AZ-104 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Does AZ-104 practice work offline?
 A: Yes — questions, scoring, and the readiness prediction all run on-device, so a commute or a flight with no signal doesn't stop your AZ-104 prep. There's no account requirement, and study data stays on your device unless you turn on private iCloud sync.
 Q: Is there an AZ-104 practice test mode?
 A: Yes. Timed sessions pull from the same blueprint-weighted question pool, follow Microsoft's published timing, and support every interactive item type AZ-104 uses. Between sessions, adaptive study and Focus Weak Spots keep steering you back to your lowest-accuracy domains.
 
-## /exams/az-204/ — AZ-204 Retired Exam & AI-200 Next Step | Azure Mastery
-Page last modified: 2026-11-29
+## /exams/az-204/ — AZ-204 Retired Exam & AI-200 Next Step | AuraCert Mastery
+Page last modified: 2026-12-01
 Exam domains:
   - Develop Azure compute solutions (25–30%)
   - Develop for Azure storage (15–20%)
@@ -616,10 +616,10 @@ A: The AZ-204 exam and Azure Developer Associate certification retired on 31 Jul
 Q: What is the AZ-204 retake policy if I fail?
 A: The first retake is allowed after 24 hours. All subsequent retakes each require a 14-day wait. Microsoft caps retakes at five total attempts within 12 months of the first attempt. Each attempt requires a new voucher purchase.
 Q: How long should I study for AZ-204?
-A: Most candidates pass AZ-204 after four to six weeks of focused study, assuming professional .NET, Python, or Node experience. If you're new to writing against Azure SDKs (Cosmos DB, Blob, Service Bus, Functions bindings), plan eight to ten weeks. Azure Mastery's readiness gauge tells you when you're at exam-ready; don't book until it shows roughly 720 or higher with reasonable confidence.
+A: Most candidates pass AZ-204 after four to six weeks of focused study, assuming professional .NET, Python, or Node experience. If you're new to writing against Azure SDKs (Cosmos DB, Blob, Service Bus, Functions bindings), plan eight to ten weeks. AuraCert Mastery's readiness gauge tells you when you're at exam-ready; don't book until it shows roughly 720 or higher with reasonable confidence.
 Q: AZ-204 vs AZ-104 — which should I take first?
 A: Take whichever matches your day job. AZ-104 (Microsoft Azure Administrator) is for sysadmins and platform engineers; AZ-204 was for application developers. They cover overlapping infrastructure (App Service, Functions, Storage, Key Vault) but from different angles — AZ-104 asks "how do I configure X in the portal"; AZ-204 asked "how do I call X from the C# / Python SDK". Since AZ-204 is now closed, new candidates should start with AZ-104 or go straight to AI-200 for the current developer route.
-Q: Is Azure Mastery free for AZ-204 prep?
+Q: Is AuraCert Mastery free for AZ-204 prep?
 A: AZ-204 is a retired reference pack. Previously purchased access stays available. For new study, choose a current exam and start with 50+ free questions and written explanations. Pro adds full Exam IQ insights, Answer Coach, the simulator and Ask Aura Preview for supported current exams.
 Q: Does AZ-204 practice work offline?
 A: Yes. Question practice, scoring, and the readiness prediction all run on-device, so you can study on a flight or a commute with no connection. No account is required, and your study data stays on your device with optional private iCloud sync.
@@ -627,7 +627,7 @@ Q: Is there an AZ-204 practice test mode?
 A: Yes — timed practice sessions use original, blueprint-aligned questions, published timing guidance, and supported interactive item types. Adaptive study sessions and Focus Weak Spots then target the domains where your accuracy is lowest.
 
 ## /exams/az-305/ — AZ-305 Practice Questions — 459 Qs for Azure Architect (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Design identity, governance, and monitoring solutions (25–30%)
   - Design data storage solutions (20–25%)
@@ -636,7 +636,7 @@ Exam domains:
 Q: Do I need AZ-104 before AZ-305?
 A: Not to book it — Microsoft lets anyone sit AZ-305 directly. But the Solutions Architect Expert credential is only awarded once you also hold Azure Administrator Associate, earned through AZ-104. Pass AZ-305 first and you're just waiting on AZ-104 to unlock it. AZ-204 isn't an accepted alternative.
 Q: What does the AZ-305 exam format actually look like?
-A: Microsoft's general guidance is typically 40–60 questions, possibly including case studies, with formats varying by sitting. Azure Mastery's bank weights single-answer, scenario-based, and multi-select items heaviest, then adds case-study sets, drag-and-drop, and hotspot questions — all original practice content, not a copy of Microsoft's live item mix.
+A: Microsoft's general guidance is typically 40–60 questions, possibly including case studies, with formats varying by sitting. AuraCert Mastery's bank weights single-answer, scenario-based, and multi-select items heaviest, then adds case-study sets, drag-and-drop, and hotspot questions — all original practice content, not a copy of Microsoft's live item mix.
 Q: Why does AZ-305 feel harder than AZ-104 even with the same pass mark?
 A: AZ-104 mostly checks whether you can configure a service; AZ-305 gives you a business constraint and asks which combination of services satisfies it, with rarely one "correct config" to recall. That judgement style takes longer to internalise, which is why AZ-305 has a higher first-attempt fail rate.
 Q: Which AZ-305 domain catches candidates most off guard?
@@ -649,11 +649,11 @@ Q: I didn't pass AZ-305 — how soon can I try again?
 A: Not immediately, and each sitting needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: Realistically, how many weeks does AZ-305 prep take?
 A: Plan eight to twelve weeks of focused study, even after passing AZ-104. AZ-305 tests judgement more than recall — you're given a scenario and asked which services satisfy it. Don't book until the readiness gauge holds around 730 or higher; AZ-305 is unforgiving of borderline scores.
-Q: Can I try Azure Mastery's AZ-305 content before paying?
+Q: Can I try AuraCert Mastery's AZ-305 content before paying?
 A: Yes. The app is free to download, with 50+ free AZ-305 questions and written explanations. The full bank of 459 AZ-305 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 
-## /exams/az-400/ — AZ-400 Retirement & Practice Reference | Azure Mastery
-Page last modified: 2026-11-29
+## /exams/az-400/ — AZ-400 Retirement & Practice Reference | AuraCert Mastery
+Page last modified: 2026-12-01
 Exam domains:
   - Design and implement processes and communications (10–15%)
   - Design and implement a source control strategy (10–15%)
@@ -675,12 +675,12 @@ A: Pick the one that matches your role. AZ-400 is for SREs, platform engineers, 
 Q: Does AZ-400 really test both Azure DevOps and GitHub equally?
 A: The published outline expects experience with both GitHub and Azure DevOps, but it does not assign an equal share of questions to each platform. Practise each named task in the relevant tools: connecting repositories, expressing pipeline rules and controlling deployment access.
 Q: What does the AZ-400 exam format actually look like?
-A: AZ-400 follows Microsoft's general 40–60 question format, with the mix varying by sitting. Azure Mastery's bank weights single-answer and scenario-based items heaviest, with multi-select, drag-and-drop, and linked case-study questions filling out the rest — all original practice content.
-Q: Can I try Azure Mastery's AZ-400 content before buying the full bank?
+A: AZ-400 follows Microsoft's general 40–60 question format, with the mix varying by sitting. AuraCert Mastery's bank weights single-answer and scenario-based items heaviest, with multi-select, drag-and-drop, and linked case-study questions filling out the rest — all original practice content.
+Q: Can I try AuraCert Mastery's AZ-400 content before buying the full bank?
 A: AZ-400 is a retiring exam. Microsoft lists 1 February 2027 as the retirement date. Previously purchased access stays available.
 
-## /exams/az-500/ — AZ-500 Retired Exam & SC-500 Next Step | Azure Mastery
-Page last modified: 2026-11-29
+## /exams/az-500/ — AZ-500 Retired Exam & SC-500 Next Step | AuraCert Mastery
+Page last modified: 2026-12-01
 Exam domains:
   - Secure identity and access (15–20%)
   - Secure networking (20–25%)
@@ -698,7 +698,7 @@ Q: AZ-500 vs AZ-104 — should I do AZ-104 first?
 A: Microsoft strongly recommends AZ-104 first, and it shows. AZ-500 assumes you already know how Azure compute, networking, and storage work day-to-day — it's the security overlay on top of that knowledge. If you've never deployed a VM or configured a VNet outside of fundamentals, take AZ-104 (Microsoft Azure Administrator) first; you'll save weeks on AZ-500 prep. If you have a year or more of hands-on Azure ops, you can skip AZ-104 and go straight in. Some employers want both anyway.
 Q: AZ-500 vs SC-200 — which next on the security track?
 A: Different roles. AZ-500 is the Azure Security Engineer cert — it's about hardening Azure resources end-to-end. SC-200 is the Security Operations Analyst cert — it's about running Microsoft Defender XDR and Sentinel as a SOC analyst, with much heavier focus on M365 and incident triage workflows. If your day job is securing Azure workloads, AZ-500. If it's running detection-and-response across the Microsoft estate, SC-200. Many Cybersecurity Architect Expert candidates hold both, with SC-900 as the connective fundamentals.
-Q: Is Azure Mastery free for AZ-500 prep?
+Q: Is AuraCert Mastery free for AZ-500 prep?
 A: AZ-500 is a retired reference pack. Previously purchased access stays available. For new study, choose a current exam and start with 50+ free questions and written explanations. Pro adds full Exam IQ insights, Answer Coach, the simulator and Ask Aura Preview for supported current exams.
 Q: Does AZ-500 practice work offline?
 A: Yes. Question practice, scoring, and the readiness prediction all run on-device, so you can study on a flight or a commute with no connection. No account is required, and your study data stays on your device with optional private iCloud sync.
@@ -706,7 +706,7 @@ Q: Is there an AZ-500 practice test mode?
 A: Yes — timed practice sessions use original, blueprint-aligned questions, published timing guidance, and supported interactive item types. Adaptive study sessions and Focus Weak Spots then target the domains where your accuracy is lowest.
 
 ## /exams/az-700/ — AZ-700 Practice Questions — 689 Qs for Network Engineer (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Design and implement core networking infrastructure (25–30%)
   - Design, implement, and manage connectivity services (20–25%)
@@ -714,7 +714,7 @@ Exam domains:
   - Design and implement private access to Azure services (10–15%)
   - Design and implement Azure network security services (15–20%)
 Q: What does the AZ-700 exam format actually look like?
-A: AZ-700 follows Microsoft's general 40–60 question guidance, with formats varying by sitting. Azure Mastery's bank weights single-answer and scenario-based items heaviest, then adds multi-select, hotspot, and linked case-study questions — every one original, never a copy of Microsoft's live item mix.
+A: AZ-700 follows Microsoft's general 40–60 question guidance, with formats varying by sitting. AuraCert Mastery's bank weights single-answer and scenario-based items heaviest, then adds multi-select, hotspot, and linked case-study questions — every one original, never a copy of Microsoft's live item mix.
 Q: AZ-700 vs AZ-104 — should I do AZ-104 first?
 A: Microsoft strongly recommends it, and it shows. AZ-700 assumes you already know how Azure compute, storage, and the basic VNet model work day-to-day. If you've never deployed a VM with a public IP or set up a basic NSG, take AZ-104 first. Working network engineers can often skip straight in.
 Q: What's the current AZ-700 voucher price?
@@ -724,16 +724,16 @@ A: A little, but the roles differ. AZ-700 treats network security (Firewall, NSG
 Q: Does the AZ-700 badge need renewing every year?
 A: Yes. Associate certifications including AZ-700 expire annually. Renewal is a free, short online assessment on Microsoft Learn within six months of your expiry date. Fundamentals certs like AZ-900 are different — those never expire.
 Q: Do I need a home lab to pass AZ-700?
-A: Hands-on time helps more here than on most Associate exams, since AZ-700 is a design-and-build exam, not pure recall. A free-tier subscription is enough to build a hub-and-spoke topology, a site-to-site VPN, and an Application Gateway deployment. Azure Mastery's scenarios cover the harder-to-lab decisions too.
+A: Hands-on time helps more here than on most Associate exams, since AZ-700 is a design-and-build exam, not pure recall. A free-tier subscription is enough to build a hub-and-spoke topology, a site-to-site VPN, and an Application Gateway deployment. AuraCert Mastery's scenarios cover the harder-to-lab decisions too.
 Q: If I don't pass AZ-700, when can I try again?
 A: Not immediately, and each attempt needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: How many weeks of AZ-700 prep is realistic?
-A: Most candidates plan four to eight weeks with prior Azure networking experience. Build and troubleshoot virtual networks, hybrid connectivity, routing, private access, application delivery, and network security in a lab. Azure Mastery's readiness gauge tells you when you're exam-ready.
-Q: Can I test-drive Azure Mastery's AZ-700 content for free?
+A: Most candidates plan four to eight weeks with prior Azure networking experience. Build and troubleshoot virtual networks, hybrid connectivity, routing, private access, application delivery, and network security in a lab. AuraCert Mastery's readiness gauge tells you when you're exam-ready.
+Q: Can I test-drive AuraCert Mastery's AZ-700 content for free?
 A: Yes. The app is free to download, with 50+ free AZ-700 questions and written explanations. The full bank of 689 AZ-700 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 
 ## /exams/az-900/ — AZ-900 Practice Questions — 424 Qs for Fundamentals (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Describe cloud concepts (25–30%)
   - Describe Azure architecture and services (35–40%)
@@ -745,22 +745,22 @@ A: No. Microsoft Fundamentals certifications — including AZ-900, DP-900, AI-90
 Q: What is the AZ-900 retake policy if I fail?
 A: Retake waits get longer the more times you've failed, and every attempt needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: How long should I study for AZ-900?
-A: Most candidates with prior IT experience pass after one to two weeks of focused revision. If cloud computing is genuinely new to you, plan for three to four weeks. Azure Mastery's readiness gauge will tell you when you're at exam-ready — don't book until it shows roughly 720 or higher predicted score with reasonable confidence.
+A: Most candidates with prior IT experience pass after one to two weeks of focused revision. If cloud computing is genuinely new to you, plan for three to four weeks. AuraCert Mastery's readiness gauge will tell you when you're at exam-ready — don't book until it shows roughly 720 or higher predicted score with reasonable confidence.
 Q: AZ-900 vs AZ-104 — which should I take first?
 A: AZ-900 first, almost always. AZ-900 is designed as the on-ramp to AZ-104 (Microsoft Azure Administrator). It takes a few weeks to prepare for and doesn't expire; AZ-104 takes two to three months and requires hands-on PowerShell and CLI knowledge. Most people pass AZ-900 to confirm cloud is the right direction, then commit to AZ-104.
 Q: Is AZ-900 worth taking if I'm not technical?
 A: Yes — that's exactly who it's designed for. Account managers, sales engineers, and finance partners sit AZ-900 to qualify for Microsoft Partner Network roles. It doesn't expect a PowerShell script, just an ability to explain region pairs, shared responsibility, and when hybrid cloud fits.
 Q: What prerequisites does AZ-900 assume?
 A: AZ-900 has no formal prerequisites — Microsoft designed it as the common entry point into Azure. Some IT background makes the material quicker to absorb, since you already have an environment to map its concepts onto. Coming from a fully non-technical background stretches the usual one-to-two-week estimate.
-Q: Is Azure Mastery free for AZ-900 prep?
+Q: Is AuraCert Mastery free for AZ-900 prep?
 A: The app is free to download and includes 50+ free AZ-900 questions and written explanations. The full bank of 424 AZ-900 practice questions unlocks with a one-time exam-pack purchase, or you can unlock every exam in the catalogue with a subscription or a one-time lifetime upgrade. Advanced study tools require Pro.
 Q: Does AZ-900 practice work offline?
 A: Yes. AZ-900 practice, scoring and the readiness prediction all happen on the device, so offline sessions count exactly like online ones. No account is needed, and nothing is uploaded unless you choose private iCloud sync.
 Q: Is there an AZ-900 practice test mode?
 A: Yes. The simulator gives you a 45-minute, three-domain AZ-900 run built from the app's own questions, weighted the way Microsoft publishes the outline. Use it to practise pacing; the live exam's interface and mix are Microsoft's.
 
-## /exams/dp-100/ — DP-100 Retired Exam & AI-300 Next Step | Azure Mastery
-Page last modified: 2026-11-29
+## /exams/dp-100/ — DP-100 Retired Exam & AI-300 Next Step | AuraCert Mastery
+Page last modified: 2026-12-01
 Exam domains:
   - Design and prepare a machine learning solution (20–25%)
   - Explore data, and run experiments (20–25%)
@@ -778,7 +778,7 @@ Q: What is the current fundamentals route after DP-100 retirement?
 A: AI-901 is the current Azure AI Fundamentals exam and DP-900 remains the current data-fundamentals option. DP-100 content is retained for reference, but new candidates should compare those fundamentals with the active AI-300 operations credential.
 Q: Which current credentials cover adjacent skills?
 A: AI-300 is Microsoft's replacement route for operationalizing machine learning and generative AI. AI-103 covers developing AI apps and agents with Python and Microsoft Foundry. Neither recreates the retired DP-100 data-scientist credential exactly, so choose based on whether your work centres on AI operations or application development.
-Q: Is Azure Mastery free for DP-100 prep?
+Q: Is AuraCert Mastery free for DP-100 prep?
 A: DP-100 is a retired reference pack. Previously purchased access stays available. For new study, choose a current exam and start with 50+ free questions and written explanations. Pro adds full Exam IQ insights, Answer Coach, the simulator and Ask Aura Preview for supported current exams.
 Q: Does DP-100 practice work offline?
 A: Yes. Question practice, scoring, and the readiness prediction all run on-device, so you can study on a flight or a commute with no connection. No account is required, and your study data stays on your device with optional private iCloud sync.
@@ -786,7 +786,7 @@ Q: Is there a DP-100 practice test mode?
 A: Yes — timed practice sessions use original, blueprint-aligned questions, published timing guidance, and supported interactive item types. Adaptive study sessions and Focus Weak Spots then target the domains where your accuracy is lowest.
 
 ## /exams/dp-300/ — DP-300 Practice Questions — 448 Qs for Database Admin (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Plan and implement data platform resources (15–20%)
   - Implement a secure environment (20–25%)
@@ -798,7 +798,7 @@ A: DP-900 first if databases aren't already your day job. DP-900 teaches the dat
 Q: Auto-failover group or active geo-replication — which does DP-300 want?
 A: Pick an auto-failover group when the requirement is automatic, transparent failover behind a stable listener endpoint. Pick active geo-replication when the requirement is manual control over failover timing, or more secondaries than a failover group allows. Naming the wrong one for a stated recovery-time requirement is one of the exam's most repeated misses.
 Q: What format does the DP-300 exam use?
-A: 40–60 questions, with formats that vary by sitting. Azure Mastery's bank runs a similar spread: mostly single-answer multiple choice, a real slice of scenario-based, drag-to-match, and multi-select questions, and a smaller mix of dropdown-select, yes/no, and hotspot items. T-SQL snippets and config JSON appear throughout.
+A: 40–60 questions, with formats that vary by sitting. AuraCert Mastery's bank runs a similar spread: mostly single-answer multiple choice, a real slice of scenario-based, drag-to-match, and multi-select questions, and a smaller mix of dropdown-select, yes/no, and hotspot items. T-SQL snippets and config JSON appear throughout.
 Q: What's the DP-300 exam fee, and does renewal cost extra?
 A: The voucher is USD $165 in the United States, or around £128 in the UK. Microsoft sometimes runs free-voucher promotions around events like Build or Ignite, so check your Learn profile before booking. Renewal itself is free, but it happens every year.
 Q: Is a DP-300 pass permanent, or does it lapse?
@@ -809,13 +809,13 @@ Q: DP-300 vs AI-300 — different data roles?
 A: They cover different parts of the data stack. DP-300 is for administering Azure SQL workloads in production. AI-300 is for MLOps and GenAIOps across Azure Machine Learning and Microsoft Foundry. Neither is a prerequisite for the other; choose based on the role you're in.
 Q: I need to resit DP-300 — how soon can I book again?
 A: Every attempt is a separate booking, and how long you wait depends on which attempt it is. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
-Q: Can I try Azure Mastery's DP-300 bank before paying?
+Q: Can I try AuraCert Mastery's DP-300 bank before paying?
 A: Yes — the app is free to download, with 50+ free DP-300 questions and written explanations. The full bank of 448 DP-300 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Does DP-300 revision still work with no connection?
 A: Yes. The whole loop stays on-device: practice, scoring, and the readiness read. A missing signal doesn't stop a session, and no account is required. Your study data stays local unless you switch on optional private iCloud sync.
 
 ## /exams/dp-700/ — DP-700 Practice Questions — 352 Qs for Fabric Engineer (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Implement and manage an analytics solution (30–35%)
   - Ingest and transform data (30–35%)
@@ -825,7 +825,7 @@ A: Both are Fabric associate certifications, and your role decides. DP-600 (Anal
 Q: OneLake shortcut or mirroring — how does DP-700 test the choice?
 A: A shortcut references data in place — no copy, no ongoing compute cost — for reading data another workspace already owns. Mirroring actually replicates the source into Fabric's Delta format, near-real time, for when engines need to query it directly. DP-700 names the access pattern, not the mechanism, so inferring it is the real skill.
 Q: What question formats appear on DP-700?
-A: Microsoft's own guidance states 40–60 questions with formats that vary by sitting. Azure Mastery's bank runs a similar mix: mostly single-answer multiple choice, a meaningful mix of scenario-based and multi-select questions, and a smaller set of yes/no, dropdown, hotspot, drag-to-match, and ordering items, plus a handful of case studies.
+A: Microsoft's own guidance states 40–60 questions with formats that vary by sitting. AuraCert Mastery's bank runs a similar mix: mostly single-answer multiple choice, a meaningful mix of scenario-based and multi-select questions, and a smaller set of yes/no, dropdown, hotspot, drag-to-match, and ordering items, plus a handful of case studies.
 Q: What's the DP-700 voucher price?
 A: The DP-700 voucher is USD $165 in the United States — associate-level pricing. Cost varies by region; in the UK it's typically around £113. Microsoft sometimes runs free-voucher promotions for events such as Microsoft Build or Microsoft Ignite, so check your Learn profile before booking.
 Q: Once earned, does DP-700 need renewing?
@@ -836,13 +836,13 @@ Q: Is DP-700 a technical, hands-on exam?
 A: Yes. DP-700 expects real data-engineering work in Fabric: writing T-SQL, PySpark, and KQL; designing load patterns; working with Delta tables, shortcuts, mirroring, and pipelines; and optimising Lakehouse and Spark performance. It's a working engineer's exam, not a conceptual overview. Try DP-900 first for a vocabulary-level on-ramp.
 Q: I failed DP-700 — how long until I can retake it?
 A: Each retake needs a fresh voucher, and the wait grows with every attempt. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
-Q: Can I try Azure Mastery's DP-700 bank before paying?
+Q: Can I try AuraCert Mastery's DP-700 bank before paying?
 A: Yes — the app is free to download, with 50+ free DP-700 questions and written explanations. The full bank of 352 DP-700 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Does DP-700 practice hold up without a connection?
 A: Yes. The app doesn't need a connection for question practice, scoring, or the readiness prediction — all of that runs on-device. No account is required, and your data stays on your device unless you switch on optional iCloud sync.
 
 ## /exams/dp-750/ — DP-750 Practice Questions — 459 Qs for Databricks (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Set up and configure an Azure Databricks environment (15–20%)
   - Secure and govern Unity Catalog objects (15–20%)
@@ -855,7 +855,7 @@ A: Liquid clustering is the current recommendation when query patterns change ov
 Q: DP-750 vs DP-800 — different data engineering roles?
 A: Both are Microsoft associate certs for hands-on data work, but the platform differs. DP-750 (Databricks Data Engineer) builds production pipelines on Azure Databricks — Unity Catalog, Lakeflow, Delta tables, Spark tuning. DP-800 (SQL AI Developer) builds AI-enabled database solutions — T-SQL, embeddings, vector search, RAG. Choose by platform and role.
 Q: What question formats does DP-750 use?
-A: Microsoft's own guidance states 40–60 questions with formats that vary by sitting. Azure Mastery's bank runs a similar mix: mostly single-answer multiple choice, a real share of scenario-based questions, and a smaller mix of drag-to-match, yes/no, dropdown-select, and drag-and-drop items — Unity Catalog grants and pipeline YAML appear throughout.
+A: Microsoft's own guidance states 40–60 questions with formats that vary by sitting. AuraCert Mastery's bank runs a similar mix: mostly single-answer multiple choice, a real share of scenario-based questions, and a smaller mix of drag-to-match, yes/no, dropdown-select, and drag-and-drop items — Unity Catalog grants and pipeline YAML appear throughout.
 Q: What's the DP-750 voucher price?
 A: The DP-750 voucher is USD $165 in the United States — associate-level pricing. Cost varies by region; in the UK it's typically around £113. Microsoft sometimes runs free-voucher promotions for events such as Microsoft Build or Microsoft Ignite, so check your Learn profile before booking.
 Q: Does a DP-750 pass need annual renewal?
@@ -864,13 +864,13 @@ Q: Lakeflow Job or Declarative Pipeline — how does DP-750 tell them apart?
 A: A Lakeflow Job orchestrates arbitrary tasks, notebooks, SQL, other jobs, on a schedule or trigger, useful when the work isn't purely a transform flow. A Declarative Pipeline expresses a transform graph with dependency management and data-quality expectations built in. Confusing the two is a recurring DP-750 miss.
 Q: I need to resit DP-750 — what's the wait?
 A: How long you wait scales with your attempt count, and each one needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
-Q: Can I try Azure Mastery's DP-750 bank before paying?
+Q: Can I try AuraCert Mastery's DP-750 bank before paying?
 A: Yes — the app is free to download, with 50+ free DP-750 questions and written explanations. The full bank of 459 DP-750 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Does DP-750 revision work without a connection?
 A: Yes. Question practice, scoring, and the readiness prediction all run locally on your device, so studying with no signal works the same as with a full connection. No account is needed, and sync via iCloud stays optional and private.
 
 ## /exams/dp-800/ — DP-800 Practice Questions — 407 Qs for SQL AI Developer (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Design and develop database solutions (35–40%)
   - Secure, optimize, and deploy database solutions (35–40%)
@@ -880,7 +880,7 @@ A: Different jobs. DP-300 (Database Administrator Associate) runs, secures, tune
 Q: Dynamic Data Masking or Always Encrypted — which does DP-800 want for a given scenario?
 A: Dynamic Data Masking hides column values from ordinary users at query time, but a DBA can still see plaintext. Always Encrypted keeps data encrypted client-side, so even a DBA with full access cannot read it. Masking suits ordinary users; Always Encrypted suits protecting data from privileged insiders.
 Q: What question formats appear on DP-800?
-A: Microsoft's own guidance states 40–60 questions with formats that vary by sitting. Azure Mastery's bank runs a similar mix: mostly single-answer multiple choice, a real slice of drag-to-match and dropdown-select items, and a smaller mix of yes/no, drag-and-drop, and hotspot questions.
+A: Microsoft's own guidance states 40–60 questions with formats that vary by sitting. AuraCert Mastery's bank runs a similar mix: mostly single-answer multiple choice, a real slice of drag-to-match and dropdown-select items, and a smaller mix of yes/no, drag-and-drop, and hotspot questions.
 Q: What's the DP-800 exam fee, and is renewal extra?
 A: The DP-800 voucher is USD $165 in the United States, or around £128 in the UK. Microsoft sometimes runs free-voucher promotions around events like Build or Ignite, so check your Learn profile before booking. Renewal itself is free, but it happens every year.
 Q: Does a DP-800 pass need renewing, or is it permanent?
@@ -891,13 +891,13 @@ Q: DP-800 vs PL-300 — different data roles?
 A: They sit on opposite ends of the data stack. DP-800 brings AI primitives, embeddings, vector search, RAG, into the data tier through T-SQL. PL-300 (Power BI Data Analyst) models and publishes data with Power BI and DAX. Choose based on whether your role writes the data layer or reports on it.
 Q: I failed DP-800 — how soon can I book a retake?
 A: Every attempt needs its own voucher, and the wait grows the more times you've sat it. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
-Q: Can I try Azure Mastery's DP-800 bank before paying?
+Q: Can I try AuraCert Mastery's DP-800 bank before paying?
 A: Yes — the app is free to download, with 50+ free DP-800 questions and written explanations. The full bank of 407 DP-800 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Can I revise DP-800 with no data connection?
 A: Yes. Practice, scoring, and the readiness prediction all run on-device rather than depending on a connection, so travel or dead zones aren't a problem. No account is required, and your study data stays local unless you turn on private iCloud sync.
 
 ## /exams/dp-900/ — DP-900 Practice Questions — 366 Qs for Data Basics (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Describe core data concepts (25–30%)
   - Identify considerations for relational data on Azure (20–25%)
@@ -919,13 +919,13 @@ Q: I failed DP-900 once — what's the wait before I can resit?
 A: Each DP-900 retake needs its own voucher, and the wait time depends on your attempt number. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: Is DP-900 worth sitting if I'm not a developer or DBA?
 A: Yes. Microsoft designed DP-900 for technical and non-technical candidates alike — data analysts moving into Power BI, engineers crossing into a data role, product managers who need the vocabulary. Nobody writes a SQL query; you just pick the right service for a described scenario.
-Q: Can I try Azure Mastery's DP-900 bank before paying?
+Q: Can I try AuraCert Mastery's DP-900 bank before paying?
 A: Yes — the app is free to download, with 50+ free DP-900 questions and written explanations. The full bank of 366 DP-900 practice questions unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Advanced study tools require Pro.
 Q: Can I revise for DP-900 with no internet connection?
 A: Yes. Question practice, scoring, and the readiness prediction all run on-device, so a flight or a commute with no signal is no obstacle. No account is required, and your study data stays on your device with optional private iCloud sync.
 
 ## /exams/gh-300/ — GH-300 Practice Questions — 356 Qs for GitHub Copilot (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Use GitHub Copilot Responsibly (15–20%)
   - Use GitHub Copilot Features (25–30%)
@@ -946,14 +946,14 @@ A: Some, but different layers. AZ-400 covers pipelines, releases, and security a
 Q: I didn't pass GH-300 — how soon can I try again?
 A: GH-300 follows Microsoft's standard retake policy even though GitHub owns the credential. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Microsoft caps attempts at five total within 12 months of the first attempt, each needing its own voucher.
 Q: What should I expect from GH-300's exam format?
-A: Neither Microsoft nor GitHub publishes a fixed question count — it varies by sitting, and so do the formats. Azure Mastery's bank weights single-answer and scenario items most heavily, with multi-select, drag-to-match, and hotspot questions layered in as original practice content.
-Q: Can I try Azure Mastery's GH-300 content before paying?
+A: Neither Microsoft nor GitHub publishes a fixed question count — it varies by sitting, and so do the formats. AuraCert Mastery's bank weights single-answer and scenario items most heavily, with multi-select, drag-to-match, and hotspot questions layered in as original practice content.
+Q: Can I try AuraCert Mastery's GH-300 content before paying?
 A: Yes. The app is free to download, with 50+ free GH-300 questions and written explanations. The full bank unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. Pro adds coaching and a readiness forecast while you work towards the GitHub Copilot certification.
 Q: Does GH-300 practice work offline?
 A: Yes — practice, scoring, and the readiness prediction all happen on-device, so you can keep going on a plane or through a tunnel with zero signal. No account is required, and your study history stays local unless you switch on iCloud sync.
 
 ## /exams/gh-900/ — GH-900 Practice Questions — 350 Qs for GitHub Basics (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Understand Git and GitHub Basics (25–30%)
   - Work with GitHub Repositories (10–15%)
@@ -976,13 +976,13 @@ Q: Is GH-900 worth taking if I'm not a developer?
 A: Yes — GH-900 is explicitly designed for non-developers as well as developers. Project managers, technical writers, and product owners all sit it to prove they can collaborate effectively on GitHub. It doesn't ask you to write code, just to explain how the platform's features fit together.
 Q: GH-900 vs GH-300 — foundations or the Copilot-specific exam?
 A: GH-300 narrows in on one tool: using Copilot responsibly, prompting it well, and administering it at scale. GH-900 is the broad on-ramp with no assumed Copilot depth. Non-developers usually stop at GH-900; developers proving Copilot fluency move on to GH-300.
-Q: Can I try Azure Mastery's GH-900 content before paying?
+Q: Can I try AuraCert Mastery's GH-900 content before paying?
 A: Yes. The app is free to download, with 50+ free GH-900 questions and written explanations. The full bank unlocks with a one-time exam-pack purchase, or unlock every exam with a subscription or lifetime upgrade. A Foundations bank suits one certification. Pro is the option for guided revision and readiness tools across GitHub and the other supported exams.
 Q: Does GH-900 practice work offline?
 A: Yes — GH-900 practice runs its questions, scoring, and readiness prediction entirely on-device, so a commute or flight with no connection doesn't interrupt your revision. No account is needed, and data stays on your device unless you enable iCloud sync.
 
 ## /exams/pl-300/ — PL-300 Practice Questions — 438 Qs for Power BI Analyst (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Prepare the data (25–30%)
   - Model the data (25–30%)
@@ -995,10 +995,10 @@ A: Different angles on the data stack. PL-300 is the analyst-side cert: Power Qu
 Q: Are there formal prerequisites for PL-300?
 A: No mandatory prior exam, but Microsoft's audience profile expects proficiency with Power Query and DAX, plus comfort working with stakeholders on requirements and with data engineers on sourcing. Candidates without hands-on Power BI experience usually need a longer run-up, even though nothing blocks booking directly.
 Q: What's the PL-300 exam format like?
-A: PL-300 sits in Microsoft's 40–60 question Associate band, with formats varying by sitting. Azure Mastery's bank weights single-answer and dropdown-select items heaviest, reflecting how often the exam asks you to predict a DAX result or Power Query step, alongside multi-select, drag-to-match, and case-study questions.
+A: PL-300 sits in Microsoft's 40–60 question Associate band, with formats varying by sitting. AuraCert Mastery's bank weights single-answer and dropdown-select items heaviest, reflecting how often the exam asks you to predict a DAX result or Power Query step, alongside multi-select, drag-to-match, and case-study questions.
 Q: Does PL-300 prep need a live internet connection?
 A: No. Every part of PL-300 practice, including the Exam IQ prediction, runs on your device rather than a server, so full sessions work on a delayed train or a long-haul flight. No account is needed, and data stays put unless you opt into private iCloud sync.
-Q: Can I test-drive Azure Mastery's PL-300 content for free?
+Q: Can I test-drive AuraCert Mastery's PL-300 content for free?
 A: The app is free to download. Start with 50+ free PL-300 questions and written explanations to see how the revision flow feels. A one-time exam-pack purchase opens the full 438-question bank for Power BI practice, or you can choose Pro with a subscription or lifetime access. Exam IQ and Answer Coach are Pro benefits, separate from the Power BI bank purchase.
 Q: If I don't pass PL-300, when can I try again?
 A: Not immediately, and each attempt needs its own voucher. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
@@ -1008,7 +1008,7 @@ Q: What's the going rate for a PL-300 exam attempt?
 A: The PL-300 voucher is USD $165 in the US, or around £128 in the UK — pricing varies by region. Microsoft occasionally runs free-voucher promotions around events like Build or Ignite, so check your Learn profile first.
 
 ## /exams/pl-900/ — PL-900 Practice Questions — 348 Qs for Power Platform (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Describe the business value of Microsoft Power Platform (5–10%)
   - Manage the Microsoft Power Platform environment (20–25%)
@@ -1016,7 +1016,7 @@ Exam domains:
   - Demonstrate the capabilities of Power Automate (20–25%)
   - Describe features and capabilities of agents in Microsoft Copilot Studio (20–25%)
 Q: Does PL-900 cover the Copilot Studio agent additions?
-A: Yes. The July 2026 refresh folded Copilot Studio agents into the Agents domain, one of four areas weighted 20–25%; business value is weighted 5–10%. Expect questions on topics versus knowledge sources versus tools, and when a low-code agent fits better than a Power Automate flow. Azure Mastery's bank is written against that current outline.
+A: Yes. The July 2026 refresh folded Copilot Studio agents into the Agents domain, one of four areas weighted 20–25%; business value is weighted 5–10%. Expect questions on topics versus knowledge sources versus tools, and when a low-code agent fits better than a Power Automate flow. AuraCert Mastery's bank is written against that current outline.
 Q: PL-900 vs PL-300 — which should I take first?
 A: Take PL-900 first if Power Platform is new to you: it teaches the vocabulary — Power Apps vs Power Automate, Dataverse, cloud vs desktop flows, Copilot Studio agents — without expecting production work. PL-300 is the role-based Power BI Data Analyst exam, testing hands-on Power Query, DAX, and report design.
 Q: What format does the PL-900 exam use?
@@ -1031,12 +1031,12 @@ Q: I didn't pass first time — when can I book a PL-900 resit?
 A: You can book your first retake after 24 hours. First retake: 24-hour wait. All subsequent retakes: 14-day wait each. Five total attempts maximum within 12 months of the first attempt, each needing a fresh voucher.
 Q: Is PL-900 worth taking if I'm not a developer?
 A: Yes. PL-900 is built for a mixed audience: business analysts, citizen developers, project managers, and IT pros sizing up low-code all sit it. You're not asked to write code, just to pick the right app or flow type for a scenario, a sensible first stop before building for real.
-Q: Can I try Azure Mastery's PL-900 bank before paying?
+Q: Can I try AuraCert Mastery's PL-900 bank before paying?
 A: Yes. The app is free to download with 50+ free PL-900 questions and written explanations. The full 348-question bank unlocks with a one-time exam-pack purchase, or a subscription unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Can I revise for PL-900 without a data connection?
 A: Yes. Practice, scoring, and the PL-900 readiness prediction all run on-device, with nothing sent anywhere while you study. No account is needed, and everything stays local unless you switch on optional private iCloud sync.
 
-## /exams/retired/ — Retired Microsoft Exams & Successors | Azure Mastery
+## /exams/retired/ — Retired Microsoft Exams & Successors | AuraCert Mastery
 Page last modified: 2026-10-20
 Q: Can I still book a retired exam?
 A: No. Once Microsoft retires an exam, Pearson VUE stops scheduling new sittings for it — that now includes AZ-500, the last of the five on this page to close, on 31 August 2026.
@@ -1045,12 +1045,12 @@ A: No. A credential you earned by passing a Microsoft exam stays valid and stays
 Q: Can I renew a credential from a retired exam?
 A: No. When Microsoft retires an exam, its renewal assessment retires with it, so the credential cannot be renewed after the retirement date. It stays on your transcript as earned. To hold a current credential in that area, sit the successor exam listed above.
 Q: Do retired questions still count in the app?
-A: Azure Mastery keeps each retired exam's question bank in the app as reference material for anyone who bought it, or passed the exam before it retired. It isn't counted in the app's advertised exam or question totals.
+A: AuraCert Mastery keeps each retired exam's question bank in the app as reference material for anyone who bought it, or passed the exam before it retired. It isn't counted in the app's advertised exam or question totals.
 Q: Which retired exam maps to which successor?
 A: AI-900 to AI-901, AI-102 to AI-103, DP-100 to AI-300, AZ-204 to AI-200, and AZ-500 to SC-500. The table above lists each one with its retirement date.
 
 ## /exams/sc-100/ — SC-100 Practice Questions — 472 Qs for Cyber Architect (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Design solutions that align with security best practices and priorities (20–25%)
   - Design security operations, identity, and compliance capabilities (25–30%)
@@ -1061,7 +1061,7 @@ A: MCRA shows how security capabilities fit together, while MCSB provides prescr
 Q: What's the SC-100 prerequisite?
 A: An active Associate credential is required to earn Cybersecurity Architect Expert, alongside the SC-100 exam pass. Microsoft currently accepts Cloud and AI Security Engineer Associate, Security Operations Analyst Associate, or Identity and Access Administrator Associate. Choose one of those routes; they are alternatives. AZ-500 is absent from the current list. You can take SC-100 before finishing the qualifying credential, but an earlier Associate exam pass by itself is insufficient.
 Q: What format does the SC-100 exam use?
-A: 40–60 questions, with formats that vary by sitting. Azure Mastery's bank runs a similar spread: mostly single-answer, a meaningful share of scenario questions, yes/no and multi-select in roughly equal measure, plus a smaller mix of drag-to-match, dropdown, hotspot, ordering, and case-study items.
+A: 40–60 questions, with formats that vary by sitting. AuraCert Mastery's bank runs a similar spread: mostly single-answer, a meaningful share of scenario questions, yes/no and multi-select in roughly equal measure, plus a smaller mix of drag-to-match, dropdown, hotspot, ordering, and case-study items.
 Q: What's the SC-100 exam fee, and does renewal add to the cost?
 A: The voucher costs USD $165 in the United States, around £128 in the UK. Microsoft occasionally runs free-voucher promotions around events like Build or Ignite. Renewal itself is free, a short annual online assessment, so factor only the original voucher into long-term cost.
 Q: Is SC-100 a lifetime certification, or does it need renewing?
@@ -1072,13 +1072,13 @@ Q: How soon can I resit SC-100 after a fail?
 A: A first retake is available after 24 hours. First retake: 24-hour wait. All subsequent retakes: 14-day wait each. Five total attempts maximum within 12 months of the first attempt, a fresh voucher required each sitting.
 Q: How is SC-100 different from an Associate-level security exam?
 A: Associate exams like SC-200 and SC-300 test configuring a named product correctly. SC-100 tests designing the strategy those products serve, choosing between Sentinel automation and Defender XDR-native response for stated constraints. Multiple options can be valid; only one best satisfies the scenario.
-Q: Can I try Azure Mastery's SC-100 bank before paying?
+Q: Can I try AuraCert Mastery's SC-100 bank before paying?
 A: Yes. The app is free to download with 50+ free SC-100 questions and written explanations. The full 472-question bank unlocks with a one-time exam-pack purchase, or a subscription unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Can I rehearse SC-100 scenarios with no internet connection?
 A: Yes. Practice, scoring, and the readiness prediction all run on-device, working with no connection at all. No account is required, and iCloud sync stays optional and private if you want it.
 
 ## /exams/sc-200/ — SC-200 Practice Questions — 393 Qs for SOC Analyst (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Manage a security operations environment (40–45%)
   - Respond to security incidents (35–40%)
@@ -1088,7 +1088,7 @@ A: Not on day one, but learn it early: threat hunting is 20–25% of the exam an
 Q: SC-200 vs SC-900 — which should I take first?
 A: SC-900 first if security concepts are new to you: it builds the cross-cutting vocabulary without expecting hands-on triage. SC-200 is the role-based Associate exam, investigating incidents in Defender XDR and writing KQL hunting queries. Most candidates pass SC-900 in weeks, then spend two to three months on SC-200.
 Q: What question formats show up on SC-200?
-A: 40–60 questions, with formats that vary by sitting. Azure Mastery's bank mirrors that mix: mostly single-answer, a meaningful share of scenario and multi-select questions in roughly equal measure, a smaller set of yes/no, dropdown, hotspot, and drag-to-match items, and a handful of case studies.
+A: 40–60 questions, with formats that vary by sitting. AuraCert Mastery's bank mirrors that mix: mostly single-answer, a meaningful share of scenario and multi-select questions in roughly equal measure, a smaller set of yes/no, dropdown, hotspot, and drag-to-match items, and a handful of case studies.
 Q: What's the SC-200 voucher price, and is renewal extra?
 A: SC-200's voucher runs USD $165 in the United States, roughly £128 in the UK, with Microsoft occasionally offering free vouchers around Build or Ignite. Renewal itself costs nothing beyond a short annual assessment, so the voucher is the only real ongoing expense.
 Q: Does an SC-200 pass last forever, or do I need to renew?
@@ -1097,13 +1097,13 @@ Q: Sentinel automation or Defender XDR native response — how does SC-200 test 
 A: SC-200 scenarios give you an incident that could plausibly be handled either way, and expect you to pick based on where the signal originates and how broad the response needs to be, not personal preference. Answer Coach spells out which property of the scenario should have driven the call.
 Q: I need to retake SC-200 — what's the wait?
 A: 24 hours covers the wait before your first retake. First retake: 24-hour wait. All subsequent retakes: 14-day wait each. Microsoft limits you to five attempts in any rolling 12-month window, a new voucher required each time.
-Q: Can I try Azure Mastery's SC-200 bank before paying?
+Q: Can I try AuraCert Mastery's SC-200 bank before paying?
 A: Yes. The app is free to download with 50+ free SC-200 questions and written explanations. The full 393-question bank unlocks with a one-time exam-pack purchase, or a subscription unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Can I hunt through SC-200 practice scenarios with no connection?
 A: Yes. Practice sessions, scoring, and the readiness prediction all run on-device, so they work with no connection at all. There's no account to sign into, and data stays local unless you turn on optional, private iCloud sync.
 
 ## /exams/sc-300/ — SC-300 Practice Questions — 449 Qs for Identity Admin (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Implement and manage user identities (20–25%)
   - Implement authentication and access management (25–30%)
@@ -1114,7 +1114,7 @@ A: Scenarios describe a user needing a privileged role only occasionally, then a
 Q: SC-300 vs SC-100 — which next for an identity specialist?
 A: Pass SC-300 first. SC-300 is Associate-level and operational: configure and run Entra ID, Conditional Access, and identity governance day-to-day. SC-100 is Expert-level and architectural, designing the Zero Trust strategy those controls implement. SC-300 is also one of three accepted routes to the SC-100 credential.
 Q: What format does the SC-300 exam use?
-A: 40–60 questions, with formats that vary by sitting. Azure Mastery's bank runs a similar spread: mostly single-answer, a substantial share of yes/no and multi-select questions, a meaningful set of scenario items, and a smaller mix of dropdown, drag-to-match, hotspot, ordering, and case-study formats.
+A: 40–60 questions, with formats that vary by sitting. AuraCert Mastery's bank runs a similar spread: mostly single-answer, a substantial share of yes/no and multi-select questions, a meaningful set of scenario items, and a smaller mix of dropdown, drag-to-match, hotspot, ordering, and case-study formats.
 Q: What's the SC-300 exam fee, and is renewal on top?
 A: The SC-300 voucher is USD $165 in the United States, roughly £128 in the UK. Microsoft occasionally offers free vouchers around events like Build or Ignite. Renewal is free too, a short annual assessment, so budget for the voucher only, not a recurring fee.
 Q: Does an SC-300 pass need renewing each year?
@@ -1125,13 +1125,13 @@ Q: I need to resit SC-300 — how long before I can rebook?
 A: Retake number one is available 24 hours after a fail. First retake: 24-hour wait. All subsequent retakes: 14-day wait each. Five attempts is the ceiling per rolling 12 months, each needing its own voucher.
 Q: SC-300 vs SC-900 — which should I take first?
 A: SC-900 first if security and identity concepts are new to you: it builds the cross-cutting vocabulary without expecting hands-on Conditional Access or PIM work. SC-300 is the role-based Associate exam, operating Entra ID at scale day-to-day. Most candidates pass SC-900 in weeks, then spend months on SC-300.
-Q: Can I try Azure Mastery's SC-300 bank before paying?
+Q: Can I try AuraCert Mastery's SC-300 bank before paying?
 A: Yes. The app is free to download with 50+ free SC-300 questions and written explanations. The full 449-question bank unlocks with a one-time exam-pack purchase, or a subscription unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Can I revise SC-300 with no data connection?
 A: Yes, no connection needed. Practice, scoring, and the readiness prediction are all on-device, so a commute or a flight works fine for study. No account is required, and iCloud sync stays optional and private.
 
 ## /exams/sc-500/ — SC-500 Practice Questions — 492 Qs for Cloud Security (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Manage identity, access, and governance (20–25%)
   - Secure storage, databases, and networking (25–30%)
@@ -1146,12 +1146,12 @@ A: Yes. Microsoft Associate certifications including SC-500 expire annually. Ren
 Q: What is the SC-500 retake policy if I fail?
 A: Each retake takes longer than the last, and every attempt requires its own voucher purchase. First retake: after 24 hours. All subsequent retakes: a 14-day wait each. Cap: five total attempts within 12 months of the first attempt.
 Q: How long should I study for SC-500?
-A: Most candidates pass after four to eight weeks with some prior Azure and Entra experience; plan two to three months if cloud security is genuinely new. The exam expects hands-on knowledge of Defender for Cloud, Sentinel, Entra ID, and Key Vault. Azure Mastery's readiness gauge tells you when you're actually ready.
+A: Most candidates pass after four to eight weeks with some prior Azure and Entra experience; plan two to three months if cloud security is genuinely new. The exam expects hands-on knowledge of Defender for Cloud, Sentinel, Entra ID, and Key Vault. AuraCert Mastery's readiness gauge tells you when you're actually ready.
 Q: What prior experience does SC-500 assume?
 A: SC-500 assumes hands-on Azure and hybrid administration — compute, network, storage — plus strong Entra ID familiarity. It isn't a from-scratch security course: you're expected to already operate the infrastructure you're securing. New to Azure administration? Work through AZ-104 or the free AZ-900 first.
 Q: SC-500 vs SC-200 — which next on the security track?
 A: Different roles. SC-500 covers implementing security controls across identity, storage, networking, compute, and AI workloads. SC-200 covers running Defender XDR and Sentinel as a SOC analyst, focused on detection and incident response. Many Cybersecurity Architect candidates hold both.
-Q: Is Azure Mastery free for SC-500 prep?
+Q: Is AuraCert Mastery free for SC-500 prep?
 A: The app is free to download and includes 50+ free SC-500 questions and written explanations. The full bank of 492 SC-500 practice questions unlocks with a one-time exam-pack purchase, or you can unlock every exam in the catalogue with a subscription or a one-time lifetime upgrade. Advanced study tools require Pro.
 Q: Does SC-500 practice work offline?
 A: Yes — every question, score, and readiness read happens on-device, so SC-500 prep keeps going without a connection. No account is needed, and nothing leaves your device unless you switch on private iCloud sync.
@@ -1159,7 +1159,7 @@ Q: Is there an SC-500 practice test mode?
 A: Yes. Timed practice sessions draw on original, blueprint-weighted SC-500 questions with published timing and the interactive formats this exam uses. Adaptive study and Focus Weak Spots then push you back toward the domains dragging your accuracy down.
 
 ## /exams/sc-900/ — SC-900 Practice Questions — 393 Qs for Security Basics (2026)
-Page last modified: 2026-11-29
+Page last modified: 2026-12-01
 Exam domains:
   - Describe the concepts of security, compliance, and identity (10–15%)
   - Describe the capabilities of Microsoft Entra (25–30%)
@@ -1181,7 +1181,7 @@ Q: I need to resit SC-900 — how long is the wait?
 A: The wait before your first retake is 24 hours. First retake: 24-hour wait. All subsequent retakes: 14-day wait each. Five total attempts maximum within 12 months of the first attempt, each needing a new voucher.
 Q: Is SC-900 worth taking if I'm not technical?
 A: Yes. SC-900 targets a broad audience on purpose: business stakeholders weighing security procurement, IT generalists working near security, and students entering the field all sit it. You won't configure Conditional Access or write KQL, just pick which Defender product covers a described surface.
-Q: Can I try Azure Mastery's SC-900 bank before paying?
+Q: Can I try AuraCert Mastery's SC-900 bank before paying?
 A: Yes. The app is free to download with 50+ free SC-900 questions and written explanations. The full 393-question bank unlocks with a one-time exam-pack purchase, or a subscription unlocks every exam in the catalogue. Advanced study tools require Pro.
 Q: Does SC-900 revision work with no signal?
 A: Yes. Practice, scoring, and the readiness prediction all run on-device rather than through a server, so a train tunnel or aeroplane mode works fine. No account is needed, and iCloud sync stays optional and private.

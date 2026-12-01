@@ -74,7 +74,7 @@ def clean(value):
 
 
 def published_pages(root=ROOT):
-    """Use canonical sitemap paths, scoped to the Azure Mastery site."""
+    """Use canonical sitemap paths, scoped to the AuraCert Mastery site."""
     pages = []
     for node in ET.parse(root / 'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'):
         url = urlsplit(node.text)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the static SEO contract for every Azure Mastery exam and guide page."""
+"""Validate the static SEO contract for every AuraCert Mastery exam and guide page."""
 
 from __future__ import annotations
 
@@ -308,7 +308,7 @@ def validate_social_follow(errors: list[str]) -> None:
         if normalised_block != partial:
             errors.append(f"{page.relative_to(ROOT)}: social-follow block has drifted from the shared partial")
 
-        if 'aria-label="Follow Azure Mastery on social media"' not in block:
+        if 'aria-label="Follow AuraCert Mastery on social media"' not in block:
             errors.append(f"{page.relative_to(ROOT)}: social navigation label is missing")
         for platform, label, url in SOCIAL_PROFILES:
             if block.count(url) != 1:
@@ -318,7 +318,7 @@ def validate_social_follow(errors: list[str]) -> None:
             for marker in (
                 f'data-social-platform="{platform}"',
                 'data-social-placement="footer"',
-                f'aria-label="Azure Mastery on {label}"',
+                f'aria-label="AuraCert Mastery on {label}"',
                 f"<span>{label}</span>",
             ):
                 if marker not in block:
@@ -669,8 +669,8 @@ def validate_static_content_pages(errors: list[str], llms: str) -> list[Path]:
 
         if len(title) > 62:
             errors.append(f"{page.relative_to(ROOT)}: title is {len(title)} characters")
-        if not title.endswith(" | Azure Mastery"):
-            errors.append(f"{page.relative_to(ROOT)}: title does not end with ' | Azure Mastery'")
+        if not title.endswith(" | AuraCert Mastery"):
+            errors.append(f"{page.relative_to(ROOT)}: title does not end with ' | AuraCert Mastery'")
         if len(description) > 160:
             errors.append(f"{page.relative_to(ROOT)}: description is {len(description)} characters")
         if canonical and canonical != canonical_url:

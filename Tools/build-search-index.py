@@ -13,13 +13,13 @@ OUTPUT = ROOT / 'data/search-index.json'
 FEATURES = {
     'ask-aura': 'Ask Aura — private study companion',
     'exam-iq': 'Exam IQ — predicted exam score',
-    'features': 'Azure Mastery study features',
+    'features': 'AuraCert Mastery study features',
     'exam-simulator': 'Exam simulator and certification paths',
-    'devices': 'Azure Mastery on iPhone, iPad, Mac and Apple Watch',
-    'release-220': 'What is new in Azure Mastery 2.2.0',
-    'iphone-duo': 'Azure Mastery on iPhone Duo — side-by-side panes and tabletop flashcards',
-    'screenshots': 'Azure Mastery screenshots',
-    'faq': 'Azure Mastery frequently asked questions',
+    'devices': 'AuraCert Mastery on iPhone, iPad, Mac and Apple Watch',
+    'release-230': 'What is new in AuraCert Mastery 2.3.0',
+    'iphone-duo': 'AuraCert Mastery on iPhone Duo — side-by-side panes and tabletop flashcards',
+    'screenshots': 'AuraCert Mastery screenshots',
+    'faq': 'AuraCert Mastery frequently asked questions',
 }
 FAMILIES = {'AZ': 'Azure', 'AI': 'AI & Agents', 'AB': 'AI & Agents',
             'DP': 'Data', 'PL': 'Data', 'SC': 'Security', 'GH': 'GitHub'}

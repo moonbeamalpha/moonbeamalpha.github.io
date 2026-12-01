@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synchronise the shared Azure Mastery social-follow component across static pages."""
+"""Synchronise the shared AuraCert Mastery social-follow component across static pages."""
 
 from __future__ import annotations
 

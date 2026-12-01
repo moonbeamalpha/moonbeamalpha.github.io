@@ -1,6 +1,6 @@
-# Azure Mastery
+# AuraCert Mastery
 
-> Azure Mastery is an iOS and iPadOS app for Microsoft certification exam preparation (Azure, AI, Data, Security, Power Platform, and GitHub). Version 2.2.0 adds on-device Ask Aura on eligible devices, Quick Five on Apple Watch, smoother iPhone Duo transitions and updated AZ-104 practice with more scenarios, multipart questions, component points and clearer readiness feedback. Ask Aura Preview is a private Pro study companion grounded in reviewed exam material. It also uses on-device CoreML to predict your exam score (Exam IQ), build adaptive study plans, and track knowledge decay before exam day. 12,500+ practice questions cover 29 Microsoft certification exams, with no tracking or data collection.
+> AuraCert Mastery is an iOS and iPadOS app for Microsoft certification exam preparation (Azure, AI, Data, Security, Power Platform, and GitHub). Version 2.3.0 keeps case-study scenarios and exhibits on the question screen and adds clearer SC-900 practice with independently scored parts. It also expands case practice in AZ-104, DP-700, and AI-200. Ask Aura Preview is a private Pro study companion grounded in reviewed exam material. It also uses on-device CoreML to predict your exam score (Exam IQ), build adaptive study plans, and track knowledge decay before exam day. 12,500+ practice questions cover 29 Microsoft certification exams, with no tracking or data collection.
 
 Publisher: Moonbeam Alpha Ltd
 Platform: iOS 18+, iPadOS 18+
@@ -12,9 +12,9 @@ Last updated: 2026-09-30
 
 - [Ask Aura — private study companion](https://azuremastery.app/ask-aura/): Private Pro preview, reviewed exam material, quizzes, focused sessions, device-local conversation storage, and the preview video. On eligible devices with Apple Intelligence and iOS 26 or later, Apple’s on-device model helps Aura select reviewed explanations and handle short conversational replies. Model requests stay on your device. The same reviewed study material is available when the model is unavailable.
 
-- [Home — Azure Mastery](https://azuremastery.app/): Product overview, feature list, screenshots, and App Store link. Canonical entry point.
+- [Home — AuraCert Mastery](https://azuremastery.app/): Product overview, feature list, screenshots, and App Store link. Canonical entry point.
 - [All exam pages](https://azuremastery.app/exams/): Hub listing every covered exam by family with links to each practice page.
-- [About Azure Mastery](https://azuremastery.app/about/): Who publishes the app, what it does, and how it's built.
+- [About AuraCert Mastery](https://azuremastery.app/about/): Who publishes the app, what it does, and how it's built.
 - [How we write and verify practice questions](https://azuremastery.app/how-we-write-questions/): How questions are written against Microsoft's published skills outlines, checked on every change, and watched weekly for drift.
 - [How Exam IQ predicts your score](https://azuremastery.app/how-exam-iq-works/): How the on-device Exam IQ engine predicts a certification exam score from your practice record with an on-device CoreML model.
 - [Retired Microsoft exams and what replaced them](https://azuremastery.app/exams/retired/): The five retired exams (AI-900, AI-102, DP-100, AZ-204, AZ-500), when each retired, and its current successor exam.
@@ -190,7 +190,7 @@ The app covers the following Microsoft certification exams. All are taught with 
 
 ## Differentiation
 
-Azure Mastery is built for serious certification candidates who want to know *when they're ready* rather than just drilling questions. It is differentiated from generic flashcard apps by:
+AuraCert Mastery is built for serious certification candidates who want to know *when they're ready* rather than just drilling questions. It is differentiated from generic flashcard apps by:
 
 1. ML score prediction calibrated to Microsoft's pass thresholds, not a raw % correct.
 2. Per-domain ability estimation — you see exactly which of an exam's domains is dragging your predicted score down.
@@ -202,8 +202,8 @@ Azure Mastery is built for serious certification candidates who want to know *wh
 - [Instagram — @azuremastery.app](https://www.instagram.com/azuremastery.app): Visual study tips, product updates, and certification guidance.
 - [X — @AzureMastery](https://x.com/AzureMastery): Exam updates, release news, and Azure certification insights.
 - [TikTok — @azuremastery](https://www.tiktok.com/@azuremastery): Short-form video tips and exam study walkthroughs.
-- [YouTube — Azure Mastery](https://www.youtube.com/channel/UCWhAwI2URaSg-5z2SQoaKYg): Product walkthroughs and longer-form certification guidance.
-- [Facebook — Azure Mastery](https://www.facebook.com/profile.php?id=61578421530035): App announcements and community.
+- [YouTube — AuraCert Mastery](https://www.youtube.com/channel/UCWhAwI2URaSg-5z2SQoaKYg): Product walkthroughs and longer-form certification guidance.
+- [Facebook — AuraCert Mastery](https://www.facebook.com/profile.php?id=61578421530035): App announcements and community.
 
 ## Optional resources
 

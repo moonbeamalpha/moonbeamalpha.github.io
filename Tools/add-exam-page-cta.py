@@ -111,7 +111,7 @@ def cta_copy(code: str, retired: bool) -> str:
     that doesn't contradict the retirement banner already on that page."""
     if retired and code in RETIRING_CODES:
         return (
-            f'<strong>Already have the {code} pack?</strong> Find it in Azure Mastery '
+            f'<strong>Already have the {code} pack?</strong> Find it in AuraCert Mastery '
             'and continue from your saved progress.'
         )
     if retired:
@@ -138,7 +138,7 @@ def rewrite_cta_hedge(text: str) -> tuple[str, bool]:
 
 def inline_cta_html(code: str, code_lower: str, suffix: str, retired: bool) -> str:
     return (
-        '  <aside class="exam-inline-cta" aria-label="Download Azure Mastery">\n'
+        '  <aside class="exam-inline-cta" aria-label="Download AuraCert Mastery">\n'
         f'    <p class="exam-inline-cta__text">{cta_copy(code, retired)}</p>\n'
         f'    <a class="exam-inline-cta__btn" href="{STORE_BASE}?ct=exam-{code_lower}-{suffix}&amp;pt=128558698&amp;mt=8" rel="noopener noreferrer">Download free</a>\n'
         '  </aside>\n'

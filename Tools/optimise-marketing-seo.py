@@ -39,44 +39,42 @@ DATA_FILE = ROOT / "data" / "exam-counts.json"
 SITEMAP = ROOT / "sitemap.xml"
 SEO_UPDATED = "2026-08-09"
 SEO_UPDATED_OVERRIDES = {
-    # Release catalogue search-index references (2026-10-05) touch every exam page. Keep sitemap
-    # lastmod and JSON-LD dateModified aligned (validate_exam_dateModified_vs_sitemap).
-    "AB-100": "2026-11-29",
-    "AB-410": "2026-11-29",
-    "AB-620": "2026-11-29",
-    "AB-650": "2026-11-29",
-    "AB-731": "2026-11-29",
-    "AB-900": "2026-11-29",
-    "AI-103": "2026-11-29",
-    "AI-200": "2026-11-29",
-    "AI-300": "2026-11-29",
-    "AI-500": "2026-11-29",
-    "AI-901": "2026-11-29",
-    "AZ-104": "2026-11-29",
-    "AZ-305": "2026-11-29",
-    "AZ-400": "2026-11-29",
-    "AZ-700": "2026-11-29",
-    "AZ-900": "2026-11-29",
-    "DP-300": "2026-11-29",
-    "DP-700": "2026-11-29",
-    "DP-750": "2026-11-29",
-    "DP-800": "2026-11-29",
-    "DP-900": "2026-11-29",
-    "GH-300": "2026-11-29",
-    "GH-900": "2026-11-29",
-    "PL-300": "2026-11-29",
-    "PL-900": "2026-11-29",
-    "SC-100": "2026-11-29",
-    "SC-200": "2026-11-29",
-    "SC-300": "2026-11-29",
-    "SC-500": "2026-11-29",
-    "SC-900": "2026-11-29",
-    # Reference pages receive the build 55 catalogue and search update too.
-    "AI-102": "2026-11-29",
-    "AI-900": "2026-11-29",
-    "AZ-204": "2026-11-29",
-    "AZ-500": "2026-11-29",
-    "DP-100": "2026-11-29",
+    # The AuraCert Mastery rebrand touched every exam page on 2026-12-01.
+    "AB-100": "2026-12-01",
+    "AB-410": "2026-12-01",
+    "AB-620": "2026-12-01",
+    "AB-650": "2026-12-01",
+    "AB-731": "2026-12-01",
+    "AB-900": "2026-12-01",
+    "AI-103": "2026-12-01",
+    "AI-200": "2026-12-01",
+    "AI-300": "2026-12-01",
+    "AI-500": "2026-12-01",
+    "AI-901": "2026-12-01",
+    "AZ-104": "2026-12-01",
+    "AZ-305": "2026-12-01",
+    "AZ-400": "2026-12-01",
+    "AZ-700": "2026-12-01",
+    "AZ-900": "2026-12-01",
+    "DP-300": "2026-12-01",
+    "DP-700": "2026-12-01",
+    "DP-750": "2026-12-01",
+    "DP-800": "2026-12-01",
+    "DP-900": "2026-12-01",
+    "GH-300": "2026-12-01",
+    "GH-900": "2026-12-01",
+    "PL-300": "2026-12-01",
+    "PL-900": "2026-12-01",
+    "SC-100": "2026-12-01",
+    "SC-200": "2026-12-01",
+    "SC-300": "2026-12-01",
+    "SC-500": "2026-12-01",
+    "SC-900": "2026-12-01",
+    "AI-102": "2026-12-01",
+    "AI-900": "2026-12-01",
+    "AZ-204": "2026-12-01",
+    "AZ-500": "2026-12-01",
+    "DP-100": "2026-12-01",
 }
 RETIRED_EXAMS = {
     "AI-900": {
@@ -641,7 +639,7 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
     retiring = RETIRING_EXAMS.get(code)
     if retired:
         replacement = retired["replacement"]
-        title = f"{code} Retired Exam & {replacement} Next Step | Azure Mastery"
+        title = f"{code} Retired Exam & {replacement} Next Step | AuraCert Mastery"
         description = (
             f"{code} retired on {retired['date']}. Review {count} practice questions and learn "
             f"about {replacement}, {retired['replacement_label']}."
@@ -653,7 +651,7 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
         h1 = f"{code} Retired Exam Practice &amp; Next Steps"
         feature_claim = f"{count} {code} reference practice questions mapped to the final Microsoft skills outline"
     elif retiring and not retiring.get("replacement"):
-        title = f"{code} Retirement & Practice Reference | Azure Mastery"
+        title = f"{code} Retirement & Practice Reference | AuraCert Mastery"
         description = (
             f"{code} retires {retiring['date']}. Check Microsoft exam scheduling and review "
             f"{count} reference practice questions available to existing pack owners."
@@ -663,7 +661,7 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
         feature_claim = f"{count} {code} reference practice questions mapped to the final Microsoft skills outline"
     elif retiring:
         replacement = retiring["replacement"]
-        title = f"{code} Retirement & {replacement} Next Step | Azure Mastery"
+        title = f"{code} Retirement & {replacement} Next Step | AuraCert Mastery"
         description = (
             f"{code} retires {retiring['date']}. Review {count} current practice questions or "
             f"move to {replacement}, {retiring['replacement_label']}."
@@ -746,8 +744,8 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
     # same as before this task.
     og_jpg = ROOT / "images" / "og" / f"{code.lower()}.jpg"
     if og_jpg.exists():
-        image_url = f"https://azuremastery.app/images/og/{code.lower()}.jpg"
-        alt = f"{code} — {html.escape(name, quote=False)} practice questions in Azure Mastery"
+        image_url = f"https://azuremastery.app/images/og-auracert/{code.lower()}.jpg"
+        alt = f"{code} — {html.escape(name, quote=False)} practice questions in AuraCert Mastery"
         text = replace_once(
             text, r'<meta property="og:image" content="[^"]*">',
             f'<meta property="og:image" content="{image_url}">', "OpenGraph image",
@@ -806,7 +804,7 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
     text = replace_once(
         text,
         r'("@type": "WebPage",.*?"name": ")[^"]*(",\s*"description": ")[^"]*(")',
-        lambda m: m.group(1) + title.replace(" | Azure Mastery", "") + m.group(2) + description + m.group(3),
+        lambda m: m.group(1) + title.replace(" | AuraCert Mastery", "") + m.group(2) + description + m.group(3),
         "WebPage name and description",
         flags=re.S,
     )
@@ -863,7 +861,7 @@ def update_page(text: str, code: str, count: int, questions: list[dict], name: s
 
     text = text.replace(
         "Everything runs <strong>on-device</strong>. Your answer history, your readiness gauge, your decay alerts — none of it leaves your iPhone or iPad. No account required to start, no tracking, no sync server. Privacy-first by design.",
-        "Everything essential runs <strong>on-device</strong>. Your answer history, readiness gauge, and coaching stay private. Optional sync uses your private iCloud account; there is no Azure Mastery account, tracking, or external processing server.",
+        "Everything essential runs <strong>on-device</strong>. Your answer history, readiness gauge, and coaching stay private. Optional sync uses your private iCloud account; there is no AuraCert Mastery account, tracking, or external processing server.",
     )
     text = text.replace(
         " — all without sending a single byte off your device.",

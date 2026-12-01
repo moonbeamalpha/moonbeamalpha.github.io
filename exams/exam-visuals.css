@@ -1356,7 +1356,7 @@ html[data-theme="light"] .is-wrong .qt__viz-checkbox::after {
 
 /* ── Exam code in the hero headline and the sticky nav ── */
 .am-cert-hero__lead-code { color: var(--amh-accent, var(--azure-cyan)); }
-/* .site-nav__brand's "Azure Mastery" text must never wrap: the context
+/* .site-nav__brand's "AuraCert Mastery" text must never wrap: the context
    chip added alongside it eats into the same flex row's width, and on a
    360-390px phone two-line brand text pushes the row's rendered height and
    can crowd the row toward horizontal overflow. */

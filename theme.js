@@ -1,4 +1,4 @@
-/* Azure Mastery theme toggle. Dark is the default; light is opt-in and
+/* AuraCert Mastery theme toggle. Dark is the default; light is opt-in and
    persisted under 'am-theme'. The inline head snippet applies a stored
    'light' choice before first paint; this script wires up the buttons
    and keeps the color-scheme / theme-color metas in sync (the iOS Smart

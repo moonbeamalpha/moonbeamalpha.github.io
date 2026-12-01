@@ -65,7 +65,7 @@ def benefit_markup(code: str, paragraphs: list[str]) -> str:
         (f"Practise staying focused through a full {html.escape(timed)}.", "Original questions follow the published domain weighting.", "Microsoft controls the live interface and exact question mix."),
         ("Every answer has a written explanation, with reasons for individual options where available.", "See why you missed an answer, how the options differ, and what to remember.", "On supported devices, optional AI can reword notes while checking them against the written explanations."),
         ("Aura suggests what to do after each session.", "Recaps show your progress and which topics to practise next."),
-        ("Practice, scoring, readiness, and coaching run on-device.", "You don't need an Azure Mastery account or a server to process your study data.", "Optional sync uses your private iCloud account."),
+        ("Practice, scoring, readiness, and coaching run on-device.", "You don't need an AuraCert Mastery account or a server to process your study data.", "Optional sync uses your private iCloud account."),
     )
     cards = []
     for heading, items in zip(HEADINGS, bullets):

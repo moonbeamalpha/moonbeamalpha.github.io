@@ -54,7 +54,7 @@ def validate_source_url(value: object, article_id: str) -> None:
         fail(f"{article_id}: sourceURL must be a string")
     parsed = urlsplit(value)
     if parsed.scheme != "https" or parsed.hostname not in ALLOWED_HOSTS:
-        fail(f"{article_id}: sourceURL must use HTTPS on an approved Azure Mastery host")
+        fail(f"{article_id}: sourceURL must use HTTPS on an approved AuraCert Mastery host")
     if parsed.username or parsed.password or parsed.port or parsed.query or parsed.fragment:
         fail(f"{article_id}: sourceURL cannot contain credentials, a port, query, or fragment")
     prefix = "/apps/AzureMastery/"

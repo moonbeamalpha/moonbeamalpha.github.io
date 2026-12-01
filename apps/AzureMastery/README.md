@@ -1,13 +1,13 @@
 # Privacy Policy
 
-**Azure Mastery**
+**AuraCert Mastery**
 **Effective Date: March 13, 2026**
 
-Azure Mastery ("the App") is developed and maintained by Azure Mastery ("we", "us", or "our"). This Privacy Policy describes how we handle your information when you use the App.
+AuraCert Mastery ("the App") is developed and maintained by AuraCert Mastery ("we", "us", or "our"). This Privacy Policy describes how we handle your information when you use the App.
 
 ## Our Core Commitment
 
-Azure Mastery is designed with privacy at its foundation. We do not collect, transmit, or sell your personal data. All of your study progress, preferences, and performance data stay on your device (and optionally in your private iCloud account).
+AuraCert Mastery is designed with privacy at its foundation. We do not collect, transmit, or sell your personal data. All of your study progress, preferences, and performance data stay on your device (and optionally in your private iCloud account).
 
 ## Information We Do NOT Collect
 
@@ -121,7 +121,7 @@ If you have questions about this Privacy Policy, contact us at:
 
 ## Apple App Store Privacy Details
 
-For the App Store privacy nutrition label, Azure Mastery declares:
+For the App Store privacy nutrition label, AuraCert Mastery declares:
 
 - **Data Not Collected**: The App does not collect any data.
 - **Data Not Linked to You**: No data is linked to your identity.

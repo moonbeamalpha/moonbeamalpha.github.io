@@ -3,7 +3,7 @@
    gh-900 (older layout generation, still inline). Per-page accent colours
    stay inline on each page as `.am-cert-hero { --amh-accent: ... }`. */
     /* ==============================================================
-       AZURE MASTERY — CERT PAGE TOKENS + TYPOGRAPHY
+       AURACERT MASTERY — CERT PAGE TOKENS + TYPOGRAPHY
        Subset of /apps/AzureMastery/index.html :root + display-* / body-*
        so the cert page matches the homepage visual without re-bundling
        the full 80KB design system.

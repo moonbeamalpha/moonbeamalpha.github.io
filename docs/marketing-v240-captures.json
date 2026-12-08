@@ -1,0 +1,98 @@
+{
+  "version": "2.4.0",
+  "build": "59",
+  "sourceCommit": "5bbe5cc4c9039f23a979172437c730c3564d4c99",
+  "device": "iPhone 17 Pro simulator with iOS 27.0",
+  "captureSetup": "The Debug simulator build uses the app\u2019s screenshot demo data with a seeded coverage change. In the Quick Quiz, the capture runner answers four bundled AZ-104 questions and earns one of two points on the multi-answer question. The app renders and scores the session.",
+  "processing": "WebP encoding only. No UI alteration.",
+  "captures": [
+    {
+      "screen": "forecast-overview",
+      "theme": "dark",
+      "sourceSHA256": "e10fcde8868e59dbf61ef044713b4f7bd541fc427a1ccdfe6ac1bffc723593ee",
+      "output": "images/cap-exam-iq-v240.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "d7375c5589c2cbb040a71ab68d80250bd10ffce56407cec9d87c1944a327796b"
+    },
+    {
+      "screen": "forecast-overview",
+      "theme": "light",
+      "sourceSHA256": "ececfcc7e8de15fbddbb59f7d11fb6b86cdd2d833c576be8f82b4ee2275be9e9",
+      "output": "images/cap-exam-iq-v240-light.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "1ceaee2f2517cafe769e10d5ebe4815278ad38b3382e0f421f4e0909f41647dd"
+    },
+    {
+      "screen": "forecast",
+      "theme": "dark",
+      "sourceSHA256": "1c8f0eda295044c9bc42e2bef891091e64980518ac8760e09c5584888c18cac9",
+      "output": "images/cap-forecast-explanation-v240.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "1bb65316f15f8c734dee8c4c0c7f6835684df85b1073a57b12c4f3deabc29565"
+    },
+    {
+      "screen": "forecast",
+      "theme": "light",
+      "sourceSHA256": "2bb2dfb17ceea5bd27e80eb42d904cf8df3ffd9673071731f86dec840778e3dd",
+      "output": "images/cap-forecast-explanation-v240-light.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "ab16b6c8722e266243dfd2ce227d2a43138d76618abe785b6c871c1705203f79"
+    },
+    {
+      "screen": "partial-answer",
+      "theme": "dark",
+      "sourceSHA256": "368e2a9c6801f4b0a6bbfbcc202edbab6b3f75d476459b5795bfab3085ab897b",
+      "output": "images/cap-partial-credit-answer-v240.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "4f67ee8c909836a07ec5a542b7bf510bf19ce4eaf9c9c390c47097e24482ff5b"
+    },
+    {
+      "screen": "partial-answer",
+      "theme": "light",
+      "sourceSHA256": "9e7b0dd82f3e792cf6f33763ab62648f4277139fd791436eb4275c5875096749",
+      "output": "images/cap-partial-credit-answer-v240-light.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "8bd13f26049549161daab796cf49c56f3615706996caed97119ecdaa98a25798"
+    },
+    {
+      "screen": "partial-results",
+      "theme": "dark",
+      "sourceSHA256": "3a045adb15d7d57be80facdef88a3a94e8afad9562701f1c8f5b086b09c08e72",
+      "output": "images/cap-partial-credit-results-v240.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "57cb30f6c952e38c2e39b97143ec9137e420025221d7ae22ae4531e19862e783"
+    },
+    {
+      "screen": "partial-results",
+      "theme": "light",
+      "sourceSHA256": "3d33aa9249a38aa8b015b677de2e5c5c81d723429d8f9853d378526c20e24265",
+      "output": "images/cap-partial-credit-results-v240-light.webp",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "outputSHA256": "4e59f1f3e2a17217c8fda57976dc81c1a298bcdcf66a608f1e7de3823e4cb2ce"
+    }
+  ]
+}

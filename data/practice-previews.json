@@ -277,7 +277,7 @@
       "optionRationales": {
         "A": "This is likewise on the documented exclusion list, so a separate approach is needed for the notice to reach its users.",
         "B": "Mail is among the supported applications, which covers one of the highest-volume generation surfaces.",
-        "C": "Presentation authoring is supported, so generated slide content carries the notice as expected.",
+        "C": "PowerPoint is one of the apps that supports the in-app Copilot disclaimer. This is a notice in the Copilot interface.",
         "D": "The notice does render here, so a compliance team can rely on it for document authoring.",
         "E": "This is named among the applications where the notice does not render, which matters for a commitment to display it everywhere."
       },
@@ -304,7 +304,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/microsoft-365/copilot/microsoft-365-ai-disclaimers",
-      "text": "In which two applications does the Copilot AI disclaimer NOT appear? Select two."
+      "text": "In which two applications does the Copilot AI disclaimer NOT appear?"
     }
   ],
   "AB-731": [
@@ -352,30 +352,30 @@
       "objectiveID": "ab731-value.identify-benefits-and-capabilities-of-generative-ai-solutions.09",
       "optionRationales": {
         "A": "Defender for SQL protects databases and does not surface Copilot interactions.",
-        "B": "DSPM for AI gives security visibility into Copilot prompts, responses, and data interactions.",
+        "B": "Purview DSPM surfaces AI-related data risks and activity supported by the organization's licenses, roles and settings.",
         "C": "ExpressRoute is a private-network service; it has no Copilot-usage view.",
-        "D": "Copilot Analytics in the M365 admin centre reports adoption and usage patterns."
+        "D": "The Copilot Usage Report provides adoption and use metrics in the Microsoft 365 admin center."
       },
       "options": [
         {
           "id": "A",
-          "text": "Microsoft Defender for SQL"
+          "text": "Microsoft Defender for SQL security alerts"
         },
         {
           "id": "B",
-          "text": "Purview DSPM for AI"
+          "text": "Microsoft Purview data risk assessments for AI"
         },
         {
           "id": "C",
-          "text": "Azure ExpressRoute"
+          "text": "Azure ExpressRoute private connectivity monitoring"
         },
         {
           "id": "D",
-          "text": "Copilot Analytics in the M365 admin centre"
+          "text": "Microsoft Copilot Usage Report"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/compliance/assurance/assurance-artificial-intelligence",
-      "text": "Which TWO Microsoft services give a leader the clearest visibility into how Microsoft 365 Copilot is being used and what data is touched? Select two answers."
+      "resourceURL": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot",
+      "text": "Which two tools help leaders review Copilot data risks and track usage across the organization?"
     }
   ],
   "AB-900": [
@@ -452,7 +452,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai",
-      "text": "Which three of the following are recognized as Microsoft's Responsible AI principles? Select three answers."
+      "text": "Which three of the following are recognized as Microsoft's Responsible AI principles?"
     }
   ],
   "AI-102": [
@@ -574,12 +574,12 @@
         "D"
       ],
       "id": "ai103-agentic-062",
-      "objectiveID": "ai103-genagentic.build-agents-by-using-foundry.01",
+      "objectiveID": "ai103-genagentic.build-generative-applications-by-using-foundry.05",
       "optionRationales": {
-        "A": "Paused is not a valid status in the Foundry Agent Service run lifecycle — runs progress from queued through in_progress to a terminal state; there is no pause-and-resume mechanism in the standard run model.",
-        "B": "Queued is a valid run/response status indicating the request has been received and is waiting to begin processing — it is the first state entered after a run is created.",
-        "C": "Restarting is not a valid status value — if a run fails, a new run must be created; the service does not have an automatic restart status that a run transitions through.",
-        "D": "Completed is a valid terminal status indicating the run finished successfully and the agent's response is ready to be retrieved from the thread or response output."
+        "A": "Paused is not a status returned by the background Responses API.",
+        "B": "Queued means the response request is waiting to be processed.",
+        "C": "Restarting is not a status returned by the background Responses API.",
+        "D": "Completed means processing finished successfully and the response can be read."
       },
       "options": [
         {
@@ -600,7 +600,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses",
-      "text": "Which TWO of the following are valid status values for a background response in the current Foundry runtime? (Select TWO)"
+      "text": "Your app uses the Foundry SDK to poll a background response. Which two status values can the app receive?"
     }
   ],
   "AI-200": [
@@ -677,7 +677,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/vector-search",
-      "text": "Which THREE similarity metrics are supported by Cosmos DB for NoSQL vector search? Choose THREE."
+      "text": "Which three similarity metrics are supported by Cosmos DB for NoSQL vector search?"
     }
   ],
   "AI-300": [
@@ -748,7 +748,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-monitor-model-performance",
-      "text": "Which TWO types of drift can Azure Machine Learning model monitoring detect? (Choose two.)"
+      "text": "Which two types of drift can Azure Machine Learning model monitoring detect?"
     }
   ],
   "AI-500": [
@@ -1164,41 +1164,36 @@
       "context": "",
       "correctAnswers": [
         "A",
-        "B"
+        "C"
       ],
-      "id": "az305-identity-015",
-      "objectiveID": "az305-identity.design-authentication-and-authorization-solutions.05",
+      "id": "az305-q062",
+      "objectiveID": "az305-continuity.design-solutions-for-backup-and-disaster-recovery.03",
       "optionRationales": {
-        "A": "A hardware key performs public key authentication bound to the origin, so a credential presented to a lookalike domain will not validate no matter how convincing the page is.",
-        "B": "The credential is bound to the device and to the relying party, and the biometric or PIN unlocks it locally, so there is no shared secret an attacker can relay.",
-        "C": "A texted code is a shared secret the user can read aloud or type into any page, which is exactly what real-time phishing proxies are built to capture.",
-        "D": "Voice approval conveys a secret or a prompt the user can be socially engineered into approving for an attacker's session rather than their own.",
-        "E": "An emailed passcode is a shared secret in transit, and it also inherits the security of the mailbox, which may itself be the account under attack."
+        "A": "Failover groups provide a geo-secondary and stable connection endpoints. Forced failover can lose unreplicated transactions, so the design must evaluate replication state and recovery objectives.",
+        "B": "Elastic pools share Azure SQL Database capacity; they are not a SQL Managed Instance feature or a cross-region recovery mechanism.",
+        "C": "With the stated geo-redundant backup storage, geo-restore can create a database on an available managed instance in another region using the latest replicated backups.",
+        "D": "Database-level active geo-replication is available for Azure SQL Database; SQL Managed Instance uses failover groups for this replication-based recovery design."
       },
       "options": [
         {
           "id": "A",
-          "text": "FIDO2 security keys"
+          "text": "Auto-failover groups"
         },
         {
           "id": "B",
-          "text": "Windows Hello for Business"
+          "text": "Elastic pools"
         },
         {
           "id": "C",
-          "text": "SMS one-time passcodes"
+          "text": "Geo-restore from geo-redundant backups"
         },
         {
           "id": "D",
-          "text": "Voice call approval"
-        },
-        {
-          "id": "E",
-          "text": "Email one-time passcodes"
+          "text": "Active geo-replication"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths",
-      "text": "An architect must design phishing-resistant authentication for administrators. Which two methods satisfy that requirement? Select two."
+      "resourceURL": "https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/business-continuity-high-availability-disaster-recover-hadr-overview",
+      "text": "A company is designing regional-outage recovery for Azure SQL Managed Instance with geo-redundant backup storage configured. Which two supported mechanisms provide cross-region recovery?"
     }
   ],
   "AZ-400": [
@@ -1239,44 +1234,43 @@
     {
       "context": "",
       "correctAnswers": [
-        "C",
         "D",
-        "B",
-        "E"
+        "A",
+        "C"
       ],
-      "id": "az400_pipe_q028",
-      "objectiveID": "az400-pipelines.design-and-implement-a-package-management-strategy.01",
+      "id": "az400-ex-017",
+      "objectiveID": "az400-pipelines.design-and-implement-pipelines.04",
       "optionRationales": {
-        "A": "Cargo crates for Rust are not a supported GitHub Packages registry type; supported ecosystems are npm, NuGet, Maven/Gradle, Docker, and RubyGems.",
-        "B": "GitHub Packages supports Maven (and Gradle), so Java artifacts can be published and resolved directly from the registry.",
-        "C": "GitHub Packages hosts an npm registry, letting teams publish and consume JavaScript packages scoped to their repository or organization.",
-        "D": "GitHub Packages provides a NuGet registry for publishing and restoring .NET packages, authenticated with a GitHub token.",
-        "E": "GitHub Packages hosts Docker and OCI container images through the GitHub Container Registry (ghcr.io)."
+        "A": "This is the GitHub Actions event for supported pull request activities.",
+        "B": "The valid event is named deployment. The literal deploy does not define that event.",
+        "C": "This event uses a recurring schedule expressed in the workflow.",
+        "D": "This event responds to repository pushes such as branch or tag updates.",
+        "E": "A workflow can implement rollback, but rollback itself is not a named event under on."
       },
       "options": [
         {
           "id": "A",
-          "text": "Cargo (Rust)"
+          "text": "pull_request"
         },
         {
           "id": "B",
-          "text": "Maven"
+          "text": "deploy"
         },
         {
           "id": "C",
-          "text": "Npm"
+          "text": "schedule"
         },
         {
           "id": "D",
-          "text": "NuGet"
+          "text": "push"
         },
         {
           "id": "E",
-          "text": "Docker/Container images"
+          "text": "rollback"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/devops/artifacts/start-using-azure-artifacts",
-      "text": "Which package types does GitHub Packages support as registries? (Select all that apply)"
+      "resourceURL": "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows",
+      "text": "Which three of these values are valid GitHub Actions event names under on?"
     }
   ],
   "AZ-500": [
@@ -1400,42 +1394,41 @@
       "context": "",
       "correctAnswers": [
         "A",
-        "B",
-        "C"
+        "B"
       ],
-      "id": "az700-115",
-      "objectiveID": "az700-connectivity.design-implement-and-manage-a-point-to-site-vpn-connection.02",
+      "id": "az700-323",
+      "objectiveID": "az700-security.implement-and-manage-network-security-groups.09",
       "optionRationales": {
-        "A": "`OpenVPN` is a supported P2S tunnel protocol that runs over TLS and works across Windows, macOS, Linux, iOS, and Android, making it the broadest cross-platform option for Azure VPN Gateway.",
-        "B": "`SSTP` is an SSL/TLS-based P2S protocol supported by Azure VPN Gateway; it traverses firewalls easily over TCP 443 but is limited to Windows clients.",
-        "C": "`IKEv2` is an IPsec-based P2S protocol supported by Azure VPN Gateway for Windows and macOS native clients and strongSwan on Linux when using certificate authentication.",
-        "D": "`L2TP` (typically L2TP/IPsec) is a legacy tunneling protocol that Azure VPN Gateway does not offer for point-to-site connections, so it cannot be selected here.",
-        "E": "`PPTP` is an obsolete protocol with known security weaknesses and is not implemented by Azure VPN Gateway for point-to-site clients."
+        "A": "`RDP` is tunneled by the Standard SKU native-client experience through the `az network bastion rdp` command, giving local mstsc access to Windows VMs without a public IP.",
+        "B": "`SSH` is supported via `az network bastion ssh`, letting the native client establish a tunnel to Linux VMs over the Bastion service securely.",
+        "C": "Browser access to Bastion uses an HTTPS-based portal experience. HTTP is not one of its documented native remote-management protocols.",
+        "D": "FTP is not a supported native Bastion protocol. File transfer supported through native RDP or SSH is a separate capability.",
+        "E": "`SMTP` is a mail-delivery protocol with no role in Bastion's remote-administration tunneling, so the native client cannot carry it."
       },
       "options": [
         {
           "id": "A",
-          "text": "`OpenVPN`"
+          "text": "`RDP`"
         },
         {
           "id": "B",
-          "text": "`SSTP`"
+          "text": "`SSH`"
         },
         {
           "id": "C",
-          "text": "`IKEv2`"
+          "text": "`HTTP`"
         },
         {
           "id": "D",
-          "text": "`L2TP`"
+          "text": "`FTP`"
         },
         {
           "id": "E",
-          "text": "`PPTP`"
+          "text": "`SMTP`"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about",
-      "text": "Which `THREE` protocols can be used for Azure point-to-site VPN connections? Select three."
+      "resourceURL": "https://learn.microsoft.com/en-us/azure/bastion/native-client",
+      "text": "Which two remote-management protocols does the Azure Bastion Standard native client support?"
     }
   ],
   "AZ-900": [
@@ -1476,42 +1469,42 @@
     {
       "context": "",
       "correctAnswers": [
-        "B",
-        "D"
+        "A",
+        "C"
       ],
-      "id": "az900-ex-020",
-      "objectiveID": "az900-services.describe-azure-storage-services.05",
+      "id": "az900-ex-049",
+      "objectiveID": "az900-governance.describe-features-and-tools-for-managing-and-deploying-azure-res.05",
       "optionRationales": {
-        "A": "Azure Advisor is a recommendations engine that analyzes resource configurations and surfaces guidance on cost, security, reliability, and performance; it has no file-transfer capability and cannot move data into a storage account.",
-        "B": "`AzCopy` is a command-line utility purpose-built to copy data to and from Azure Storage, making it ideal for scripted or high-throughput uploads from an on-premises server to Blob Storage.",
-        "C": "Azure Service Health reports on Azure platform incidents, planned maintenance, and health advisories affecting your subscription; it is a status and notification service, not a data-movement tool.",
-        "D": "Azure Storage Explorer is a graphical client that lets you browse storage accounts and drag-and-drop files into Blob containers, giving a user-friendly way to upload data from a local machine.",
-        "E": "Azure Policy evaluates and enforces governance rules so resources stay compliant with organizational standards; it audits and restricts configurations rather than transferring any files to storage."
+        "A": "The Azure portal is a web-based graphical console that translates your clicks into authenticated calls to Azure Resource Manager, making it a primary way to deploy and manage resources.",
+        "B": "Microsoft Word is a word-processing application for creating documents; it has no connection to Resource Manager and cannot issue management requests against Azure resources.",
+        "C": "Azure CLI is a cross-platform command-line tool that sends commands to Azure Resource Manager from a terminal or script, letting you create and manage resources programmatically.",
+        "D": "Microsoft Excel is a spreadsheet application for data and calculations; it provides no integration with Resource Manager and cannot perform Azure resource operations.",
+        "E": "Windows File Explorer browses the local file system on a desktop machine and has no Resource Manager interface, so it cannot be used to manage Azure resources."
       },
       "options": [
         {
           "id": "A",
-          "text": "Azure Advisor"
+          "text": "Azure portal"
         },
         {
           "id": "B",
-          "text": "`AzCopy`"
+          "text": "Microsoft Word"
         },
         {
           "id": "C",
-          "text": "Azure Service Health"
+          "text": "Azure CLI"
         },
         {
           "id": "D",
-          "text": "Azure Storage Explorer"
+          "text": "Microsoft Excel"
         },
         {
           "id": "E",
-          "text": "Azure Policy"
+          "text": "Windows File Explorer"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10",
-      "text": "Which two tools can be used to copy files from an on-premises server to Azure Blob Storage? Select two."
+      "resourceURL": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+      "text": "Which two are ways to interact with Azure Resource Manager to manage Azure resources?"
     }
   ],
   "DP-100": [
@@ -1594,10 +1587,10 @@
       "id": "dp300-monitoring-067",
       "objectiveID": "dp300-monitoring.monitor-and-optimize-query-performance.02",
       "optionRationales": {
-        "A": "The Buffer IO wait category aggregates page-read waits like PAGEIOLATCH; CPU-scheduler waits such as `SOS_SCHEDULER_YIELD` fall under the CPU category.",
+        "A": "Buffer IO groups waits for data pages to be read into memory.",
         "B": "Query Store buckets waits into categories; SOS_SCHEDULER_YIELD falls under the CPU category.",
-        "C": "The Lock category aggregates lock-blocking waits (LCK_*); `SOS_SCHEDULER_YIELD` is a CPU-scheduler wait and belongs to the CPU category.",
-        "D": "The Preemptive category covers waits when SQL Server calls out to external code; `SOS_SCHEDULER_YIELD` is cooperative CPU scheduling and falls under the CPU category."
+        "C": "Lock waits occur when a request cannot acquire a lock it needs.",
+        "D": "Preemptive waits cover operations outside normal cooperative SQL Server scheduling."
       },
       "options": [
         {
@@ -1617,44 +1610,44 @@
           "text": "Preemptive"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store",
-      "text": "Which Query Store wait category aggregates CPU waits such as `SOS_SCHEDULER_YIELD`?"
+      "resourceURL": "https://learn.microsoft.com/en-us/sql/relational-databases/system-catalog-views/sys-query-store-wait-stats-transact-sql",
+      "text": "Which Query Store wait category includes `SOS_SCHEDULER_YIELD`?"
     },
     {
       "context": "",
       "correctAnswers": [
+        "A",
         "D",
-        "B",
         "C"
       ],
-      "id": "dp300-monitoring-018",
-      "objectiveID": "dp300-monitoring.monitor-and-optimize-query-performance.01",
+      "id": "dp300-automation-051",
+      "objectiveID": "dp300-automation.create-and-manage-sql-server-agent-jobs.01",
       "optionRationales": {
-        "A": "`ADHOC_ONLY` is not a defined value for `QUERY_CAPTURE_MODE`; the valid modes are `ALL`, `AUTO`, `CUSTOM`, and `NONE`, so this setting cannot be applied.",
-        "B": "`AUTO` is the default Query Store capture mode on Azure SQL Database, skipping insignificant or ad hoc queries based on execution count, CPU, and duration to focus capture on each query that materially affects workload performance.",
-        "C": "`CUSTOM` lets you tune capture policy thresholds such as execution count and total compile/execution time through `QUERY_CAPTURE_POLICY` settings for fine-grained control.",
-        "D": "`ALL` captures every query that executes against the database, giving the most complete Query Store coverage at the cost of higher capture overhead."
+        "A": "A daily frequency is a built-in SQL Agent schedule type and can be combined with a sub-day interval (every N hours or minutes), which is why recurring maintenance jobs commonly run on a daily cadence.",
+        "B": "SQL Server Agent does not schedule in milliseconds. Its seconds-based interval is at least ten seconds.",
+        "C": "Monthly schedules support both a fixed day number and relative patterns such as the last weekday, making them the standard choice for month-end reporting or archival jobs.",
+        "D": "Weekly schedules let you pick specific days of the week (for example Saturday only), a native frequency type used for weekly full backups and integrity checks."
       },
       "options": [
         {
           "id": "A",
-          "text": "`ADHOC_ONLY`"
+          "text": "Daily"
         },
         {
           "id": "B",
-          "text": "`AUTO`"
+          "text": "Per-millisecond"
         },
         {
           "id": "C",
-          "text": "`CUSTOM`"
+          "text": "Monthly"
         },
         {
           "id": "D",
-          "text": "`ALL`"
+          "text": "Weekly"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/best-practice-with-the-query-store",
-      "text": "Which capture modes are valid for Query Store `QUERY_CAPTURE_MODE`? (Choose three.)"
+      "resourceURL": "https://learn.microsoft.com/en-us/sql/ssms/agent/create-a-schedule",
+      "text": "Which three recurrence frequencies does SQL Server Agent support?"
     }
   ],
   "DP-700": [
@@ -1730,7 +1723,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/fabric/data-factory/copy-activity-performance-and-scalability-guide",
-      "text": "Which two Copy activity settings directly control the compute and parallelism available to a single Fabric pipeline copy run? (Select two.)"
+      "text": "Which two Copy activity settings directly control the compute and parallelism available to a single Fabric pipeline copy run?"
     }
   ],
   "DP-750": [
@@ -1883,7 +1876,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/sql/t-sql/functions/vector-search-transact-sql?view=sql-server-ver17",
-      "text": "Which two objects must exist to run an efficient approximate nearest-neighbor query with VECTOR_SEARCH? (Select two.)"
+      "text": "Which two objects must exist to run an efficient approximate nearest-neighbor query with VECTOR_SEARCH?"
     }
   ],
   "DP-900": [
@@ -1930,7 +1923,7 @@
       "id": "dp900-coredata-038",
       "objectiveID": "dp900-coredata.identify-options-for-data-storage.01",
       "optionRationales": {
-        "A": "Avro serializes each record as a contiguous binary row with its schema, which suits write-heavy streaming and row retrieval but is not a columnar layout.",
+        "A": "Avro stores binary records by row and keeps the schema in the file header.",
         "B": "A `CSV` file stores values row by row as plain text, so reading one field still requires scanning every record; it is a row-based format, not columnar.",
         "C": "`ORC` (Optimized Row Columnar) lays data out by column with built-in indexes and compression, delivering the efficient column pruning that analytical workloads need.",
         "D": "Parquet physically groups values by column, allowing analytical queries to read only the needed columns and apply column-level compression for faster scans."
@@ -1954,7 +1947,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/",
-      "text": "Which TWO of the following file formats use columnar storage? Select TWO."
+      "text": "Which two of the following file formats use columnar storage?"
     }
   ],
   "GH-300": [
@@ -2079,7 +2072,7 @@
       "objectiveID": "pl300-model.create-model-calculations-by-using-dax.04",
       "optionRationales": {
         "A": "`AVERAGE` returns the arithmetic mean of a column, a classic measure of central tendency that summarizes where values cluster.",
-        "B": "`MEDIAN` returns the middle value of the sorted set, describing the center of the distribution and resisting the influence of outliers.",
+        "B": "MEDIAN identifies the center of the ordered values. With an even number of values, it averages the middle two.",
         "C": "`COUNTROWS` counts the number of rows in a table; a frequency count says nothing about where the values center.",
         "D": "`MAX` returns the largest value in a column, an extreme of the distribution rather than its center.",
         "E": "`STDEV.P` quantifies how far values spread around the mean, making it a measure of dispersion, not central tendency."
@@ -2107,7 +2100,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/dax/statistical-functions-dax",
-      "text": "Which two DAX functions return a measure of central tendency? Select two answers."
+      "text": "Which two DAX functions return a measure of central tendency?"
     }
   ],
   "PL-900": [
@@ -2255,7 +2248,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/well-architected/",
-      "text": "Which TWO pillars are part of the Azure Well-Architected Framework? (Choose 2)"
+      "text": "Which TWO pillars are part of the Azure Well-Architected Framework?"
     }
   ],
   "SC-200": [
@@ -2404,7 +2397,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
-      "text": "Which TWO conditions are part of a Conditional Access policy? (Choose 2)"
+      "text": "Which TWO conditions are part of a Conditional Access policy?"
     }
   ],
   "SC-500": [
@@ -2475,7 +2468,7 @@
         }
       ],
       "resourceURL": "https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept",
-      "text": "Which two Recovery Services vault operations are mandatory Resource Guard protections when MUA is configured? (Choose two.)"
+      "text": "Which two Recovery Services vault operations are mandatory Resource Guard protections when MUA is configured?"
     }
   ],
   "SC-900": [
@@ -2517,41 +2510,41 @@
       "context": "",
       "correctAnswers": [
         "B",
-        "D"
+        "C"
       ],
-      "id": "sc900-concepts-019",
-      "objectiveID": "sc900-concepts.define-identity-concepts.05",
+      "id": "sc900-concepts-037",
+      "objectiveID": "sc900-concepts.describe-security-and-compliance-concepts.02",
       "optionRationales": {
-        "A": "LDAP is the legacy directory-access protocol used to query and modify on-premises Active Directory. It is not one of the modern token-based authentication protocols Microsoft Entra ID uses for cloud sign-in.",
-        "B": "OAuth 2.0 is the industry-standard authorization protocol Microsoft Entra ID uses to issue access tokens that let an application call a protected resource on a user's behalf. It is a core part of modern authentication in Entra ID.",
-        "C": "Kerberos is the ticket-based authentication protocol used by on-premises Active Directory Domain Services. It is a legacy domain protocol, not the cloud authentication mechanism Entra ID relies on.",
-        "D": "OpenID Connect is built on top of OAuth 2.0 and adds an authentication layer, returning an ID token that proves the user's identity. Microsoft Entra ID uses it together with OAuth 2.0 for modern authentication.",
-        "E": "NTLM is the legacy Windows challenge-response protocol used by older on-premises systems. It is not used for Microsoft Entra ID cloud sign-in, which relies on modern token-based protocols."
+        "A": "Least privilege limits access to the permissions needed; it is a Zero Trust principle rather than a named defense-in-depth layer.",
+        "B": "Perimeter is a named layer and includes boundary controls such as DDoS protection and perimeter filtering.",
+        "C": "Application is a named layer and includes practices such as secure development and input validation.",
+        "D": "Verify explicitly is a Zero Trust principle about access verification, rather than a named defense-in-depth layer.",
+        "E": "Hashing produces a digest that can help detect changes to data. It is an integrity mechanism used within a security design, rather than a named defense-in-depth layer."
       },
       "options": [
         {
           "id": "A",
-          "text": "`LDAP`"
+          "text": "Least privilege"
         },
         {
           "id": "B",
-          "text": "OAuth 2.0"
+          "text": "Perimeter"
         },
         {
           "id": "C",
-          "text": "Kerberos"
+          "text": "Application"
         },
         {
           "id": "D",
-          "text": "OpenID Connect"
+          "text": "Verify explicitly"
         },
         {
           "id": "E",
-          "text": "`NTLM`"
+          "text": "Hashing"
         }
       ],
-      "resourceURL": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
-      "text": "Which TWO protocols are used by Microsoft Entra ID for modern authentication? (Choose TWO.)"
+      "resourceURL": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/3-describe-defense-depth",
+      "text": "Which two are named layers in the conceptual defense-in-depth model?"
     }
   ]
 }

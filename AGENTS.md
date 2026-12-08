@@ -6,14 +6,14 @@ anyone driving them.
 **Pushing `main` publishes immediately.** GitHub Pages serves this branch. Do not
 merge or push to `main` without the owner asking for it.
 
-## Approved-release count baseline — 30 November 2026
+## Approved-release count baseline — 8 December 2026
 
-Chris requested the marketing-site update for the published **v2.2.0 build 55**:
-12,592 exam-scoped questions, 12,500+ label, 29 current exams and 29 paths.
-Apple’s public UK and US storefronts report version 2.2.0. The signed build 55
-archive’s catalogue, all 35 banks, and bundled Ask Aura help match app source
-revision `d65dac0a798852d809a257d67db4b10a3a9d9de8` byte-for-byte. See
-`docs/marketing-v220-build55-archive-parity.json`.
+Chris requested the marketing-site update for the published **v2.4.0 build 59**:
+12,763 exam-scoped questions, 12,700+ label, 29 current exams and 29 paths.
+Apple’s UK and US storefronts show version 2.4.0 and App Store Connect reports
+build 59 as READY_FOR_SALE. The website reads the catalogue, scorecards,
+and practice questions from app source revision
+`5bbe5cc4c9039f23a979172437c730c3564d4c99`.
 
 Keep this baseline until a later app release is approved and Chris authorizes
 its count update. Do not refresh publication counts from newer app main exports

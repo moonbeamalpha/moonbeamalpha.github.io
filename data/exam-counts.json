@@ -1,85 +1,85 @@
 {
   "bank_totals": {
     "AB-100": 456,
-    "AB-410": 446,
+    "AB-410": 449,
     "AB-620": 455,
     "AB-650": 510,
-    "AB-731": 356,
-    "AB-900": 395,
+    "AB-731": 360,
+    "AB-900": 405,
     "AI-102": 334,
     "AI-103": 573,
-    "AI-200": 540,
+    "AI-200": 552,
     "AI-300": 425,
     "AI-500": 455,
     "AI-900": 340,
-    "AI-901": 604,
+    "AI-901": 619,
     "AZ-104": 762,
     "AZ-204": 405,
-    "AZ-305": 468,
-    "AZ-400": 556,
+    "AZ-305": 470,
+    "AZ-400": 559,
     "AZ-500": 346,
-    "AZ-700": 699,
-    "AZ-900": 473,
+    "AZ-700": 704,
+    "AZ-900": 478,
     "DP-100": 350,
-    "DP-300": 458,
-    "DP-700": 407,
-    "DP-750": 472,
-    "DP-800": 444,
+    "DP-300": 474,
+    "DP-700": 417,
+    "DP-750": 490,
+    "DP-800": 468,
     "DP-900": 380,
     "GH-300": 367,
     "GH-900": 370,
     "PL-300": 450,
-    "PL-900": 376,
-    "SC-100": 478,
-    "SC-200": 399,
-    "SC-300": 469,
-    "SC-500": 534,
-    "SC-900": 409
+    "PL-900": 394,
+    "SC-100": 480,
+    "SC-200": 406,
+    "SC-300": 480,
+    "SC-500": 539,
+    "SC-900": 418
   },
   "cert_path_count": 29,
   "domain_counts": {
     "AB-100": {
-      "ab100-deploy": 188,
-      "ab100-design": 130,
-      "ab100-plan": 125
+      "ab100-deploy": 193,
+      "ab100-design": 129,
+      "ab100-plan": 121
     },
     "AB-410": {
-      "ab410-apps": 138,
-      "ab410-foundation": 123,
-      "ab410-logic": 183
+      "ab410-apps": 139,
+      "ab410-foundation": 124,
+      "ab410-logic": 184
     },
     "AB-620": {
-      "ab620-integrate": 170,
+      "ab620-integrate": 169,
       "ab620-manage": 82,
-      "ab620-plan": 135
+      "ab620-plan": 134
     },
     "AB-650": {
-      "ab650-aiservices": 196,
-      "ab650-govern": 207,
-      "ab650-tenant": 103
+      "ab650-aiservices": 198,
+      "ab650-govern": 206,
+      "ab650-tenant": 102
     },
     "AB-731": {
-      "ab731-microsoft": 131,
-      "ab731-strategy": 78,
-      "ab731-value": 126
+      "ab731-microsoft": 132,
+      "ab731-strategy": 79,
+      "ab731-value": 128
     },
     "AB-900": {
-      "ab900-admin": 91,
-      "ab900-core": 117,
-      "ab900-protect": 135
+      "ab900-admin": 94,
+      "ab900-core": 121,
+      "ab900-protect": 138
     },
     "AI-103": {
-      "ai103-extraction": 64,
-      "ai103-genagentic": 189,
-      "ai103-plan": 150,
-      "ai103-textspeech": 74,
+      "ai103-extraction": 65,
+      "ai103-genagentic": 191,
+      "ai103-plan": 149,
+      "ai103-textspeech": 72,
       "ai103-vision": 80
     },
     "AI-200": {
-      "ai200-compute": 68,
-      "ai200-data": 98,
-      "ai200-integration": 69,
-      "ai200-operations": 67
+      "ai200-compute": 71,
+      "ai200-data": 101,
+      "ai200-integration": 72,
+      "ai200-operations": 70
     },
     "AI-300": {
       "ai300-genaiops": 88,
@@ -95,8 +95,8 @@
       "ai500-secure": 106
     },
     "AI-901": {
-      "ai901-concepts": 252,
-      "ai901-implement": 320
+      "ai901-concepts": 260,
+      "ai901-implement": 327
     },
     "AZ-104": {
       "az104-compute": 131,
@@ -108,43 +108,43 @@
     "AZ-305": {
       "az305-continuity": 85,
       "az305-identity": 117,
-      "az305-infra": 157,
-      "az305-storage": 100
+      "az305-infra": 160,
+      "az305-storage": 99
     },
     "AZ-700": {
-      "az700-access": 75,
+      "az700-access": 78,
       "az700-connectivity": 166,
-      "az700-core": 187,
+      "az700-core": 189,
       "az700-delivery": 125,
       "az700-security": 136
     },
     "AZ-900": {
-      "az900-concepts": 118,
-      "az900-governance": 136,
-      "az900-services": 170
+      "az900-concepts": 119,
+      "az900-governance": 138,
+      "az900-services": 172
     },
     "DP-300": {
-      "dp300-automation": 74,
-      "dp300-hadr": 92,
-      "dp300-monitoring": 97,
-      "dp300-platform": 82,
-      "dp300-security": 103
+      "dp300-automation": 76,
+      "dp300-hadr": 95,
+      "dp300-monitoring": 100,
+      "dp300-platform": 87,
+      "dp300-security": 106
     },
     "DP-700": {
-      "dp700-implement": 113,
-      "dp700-ingest": 119,
-      "dp700-monitor": 120
+      "dp700-implement": 115,
+      "dp700-ingest": 121,
+      "dp700-monitor": 125
     },
     "DP-750": {
-      "dp750-environment": 83,
-      "dp750-governance": 82,
-      "dp750-pipelines": 154,
-      "dp750-process": 140
+      "dp750-environment": 86,
+      "dp750-governance": 85,
+      "dp750-pipelines": 160,
+      "dp750-process": 146
     },
     "DP-800": {
-      "dp800-ai": 110,
-      "dp800-design": 136,
-      "dp800-secure": 161
+      "dp800-ai": 114,
+      "dp800-design": 151,
+      "dp800-secure": 166
     },
     "DP-900": {
       "dp900-analytics": 109,
@@ -176,78 +176,78 @@
       "pl300-visualize": 127
     },
     "PL-900": {
-      "pl900-agents": 80,
-      "pl900-business": 30,
-      "pl900-environment": 84,
-      "pl900-powerapps": 80,
-      "pl900-powerautomate": 74
+      "pl900-agents": 85,
+      "pl900-business": 31,
+      "pl900-environment": 89,
+      "pl900-powerapps": 83,
+      "pl900-powerautomate": 77
     },
     "SC-100": {
       "sc100-appsdata": 107,
-      "sc100-bp": 98,
+      "sc100-bp": 99,
       "sc100-infra": 126,
-      "sc100-secops": 141
+      "sc100-secops": 142
     },
     "SC-200": {
-      "sc200-hunt": 84,
-      "sc200-incident": 139,
-      "sc200-ops": 170
+      "sc200-hunt": 87,
+      "sc200-incident": 140,
+      "sc200-ops": 173
     },
     "SC-300": {
-      "sc300-access": 128,
-      "sc300-governance": 108,
-      "sc300-identities": 106,
-      "sc300-workload": 107
+      "sc300-access": 129,
+      "sc300-governance": 112,
+      "sc300-identities": 109,
+      "sc300-workload": 110
     },
     "SC-500": {
-      "sc500-compute": 123,
+      "sc500-compute": 125,
       "sc500-datanet": 127,
-      "sc500-identity": 123,
-      "sc500-posture": 119
+      "sc500-identity": 124,
+      "sc500-posture": 120
     },
     "SC-900": {
-      "sc900-compliance": 84,
+      "sc900-compliance": 87,
       "sc900-concepts": 51,
-      "sc900-entra": 108,
-      "sc900-security": 150
+      "sc900-entra": 111,
+      "sc900-security": 153
     }
   },
   "exams": {
     "AB-100": 443,
-    "AB-410": 444,
-    "AB-620": 387,
+    "AB-410": 447,
+    "AB-620": 385,
     "AB-650": 506,
-    "AB-731": 335,
-    "AB-900": 343,
+    "AB-731": 339,
+    "AB-900": 353,
     "AI-102": 334,
     "AI-103": 557,
-    "AI-200": 302,
+    "AI-200": 314,
     "AI-300": 382,
     "AI-500": 452,
     "AI-900": 340,
-    "AI-901": 572,
+    "AI-901": 587,
     "AZ-104": 574,
     "AZ-204": 405,
-    "AZ-305": 459,
-    "AZ-400": 556,
+    "AZ-305": 461,
+    "AZ-400": 559,
     "AZ-500": 346,
-    "AZ-700": 689,
-    "AZ-900": 424,
+    "AZ-700": 694,
+    "AZ-900": 429,
     "DP-100": 350,
-    "DP-300": 448,
-    "DP-700": 352,
-    "DP-750": 459,
-    "DP-800": 407,
+    "DP-300": 464,
+    "DP-700": 361,
+    "DP-750": 477,
+    "DP-800": 431,
     "DP-900": 366,
     "GH-300": 356,
     "GH-900": 350,
     "PL-300": 438,
-    "PL-900": 348,
-    "SC-100": 472,
-    "SC-200": 393,
-    "SC-300": 449,
-    "SC-500": 492,
-    "SC-900": 393
+    "PL-900": 365,
+    "SC-100": 474,
+    "SC-200": 400,
+    "SC-300": 460,
+    "SC-500": 496,
+    "SC-900": 402
   },
   "names": {
     "AB-100": "Agentic AI Business Solutions Architect",
@@ -304,7 +304,7 @@
   },
   "totals": {
     "examCount": 29,
-    "questionCount": 12592,
-    "questionCountLabel": "12,500+"
+    "questionCount": 12763,
+    "questionCountLabel": "12,700+"
   }
 }

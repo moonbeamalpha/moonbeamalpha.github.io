@@ -16,7 +16,7 @@ FEATURES = {
     'features': 'AuraCert Mastery study features',
     'exam-simulator': 'Exam simulator and certification paths',
     'devices': 'AuraCert Mastery on iPhone, iPad, Mac and Apple Watch',
-    'release-230': 'What is new in AuraCert Mastery 2.3.0',
+    'release-240': 'What is new in AuraCert Mastery 2.4.0',
     'iphone-duo': 'AuraCert Mastery on iPhone Duo — side-by-side panes and tabletop flashcards',
     'screenshots': 'AuraCert Mastery screenshots',
     'faq': 'AuraCert Mastery frequently asked questions',

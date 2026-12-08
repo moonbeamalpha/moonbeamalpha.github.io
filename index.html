@@ -40,7 +40,7 @@
   <!-- Hero phone screenshots are CSS backgrounds (theme-swappable), so the
        preload scanner can't discover them — preload the LCP candidates here. -->
   <link rel="preload" as="image" href="/images/cap-home-dashboard-v210.webp" media="(min-width: 1200px)">
-  <link rel="preload" as="image" href="/images/cap-exam-iq-v210.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/images/cap-exam-iq-v240.webp" fetchpriority="high">
   <link rel="preload" as="image" href="/images/cap-practice-question-v210.webp" media="(min-width: 1200px)">
 
   <!-- Open Graph -->
@@ -78,7 +78,9 @@
     "description": "AuraCert Mastery 2.4.0 adds partial credit and explains Exam IQ forecast changes. Explore 12,700+ practice questions across 29 Microsoft exams.",
     "image": "https://azuremastery.app/images/auracert-mastery.webp",
     "screenshot": [
-      "https://azuremastery.app/images/cap-exam-iq-v210.webp",
+      "https://azuremastery.app/images/cap-exam-iq-v240.webp",
+      "https://azuremastery.app/images/cap-forecast-explanation-v240.webp",
+      "https://azuremastery.app/images/cap-partial-credit-results-v240.webp",
       "https://azuremastery.app/images/cap-ask-aura-response-v210.webp",
       "https://azuremastery.app/images/cap-home-dashboard-v210.webp",
       "https://azuremastery.app/images/cap-study-plan-v210.webp"
@@ -521,8 +523,14 @@
   <link rel="stylesheet" href="/home.min.css?v=2f597468d9d4">
   <link rel="stylesheet" href="/social-follow.css?v=1eb2212bb94b" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="/social-follow.css?v=1eb2212bb94b"></noscript>
+  <style>
+    .release-capture { max-width: 296px; margin: 20px auto 0; }
+    .release-capture img { display: block; width: 100%; height: auto; border: 1px solid var(--border-strong); border-radius: 22px; }
+    .release-capture figcaption { display: flex; justify-content: center; gap: 18px; }
+    .release-capture figcaption a { display: inline-flex; align-items: center; min-height: 44px; }
+  </style>
   <noscript><style>
-    [data-theme-bg-dark="/images/cap-exam-iq-v210.webp"] { background-image: url('/images/cap-exam-iq-v210.webp'); }
+    [data-theme-bg-dark="/images/cap-exam-iq-v240.webp"] { background-image: url('/images/cap-exam-iq-v240.webp'); }
     [data-theme-bg-dark="/images/cap-macos.webp"] { background-image: url('/images/cap-macos.webp'); }
     [data-theme-bg-dark="/images/cap-ipad-today-v210.webp"] { background-image: url('/images/cap-ipad-today-v210.webp'); }
     [data-theme-bg-dark="/images/cap-ipad-insights-v210.webp"] { background-image: url('/images/cap-ipad-insights-v210.webp'); }
@@ -538,7 +546,7 @@
   <script src="/video-overview.js?v=dbf45cc3d7a9" defer></script>
 <!-- search-assets:start -->
 <link rel="stylesheet" href="/search.css?v=54f0851d7812">
-<script src="/search.js?v=7701f03b83e7" data-search-index="/data/search-index.json?v=6f91348f12cd" defer></script>
+<script src="/search.js?v=7701f03b83e7" data-search-index="/data/search-index.json?v=4a07e2c08513" defer></script>
 <!-- search-assets:end -->
 <!-- conversion-assets:start -->
 <link rel="stylesheet" href="/conversion.css?v=a840787b06e4">
@@ -615,7 +623,7 @@
             <div class="hero-ipad-frame"><div class="hero-ipad-screen themed-screenshot" role="img" aria-label="AuraCert Mastery on iPad showing a practice question and answer review" style="--screenshot-dark:url('images/cap-ipad-answer-review-v210.webp');--screenshot-light:url('images/cap-ipad-answer-review-v210-light.webp');"></div></div>
           </div>
           <div class="phone-wrap phone-angle-center hero-device--phone" id="device-center">
-            <div class="phone-frame"><div class="phone-screen themed-screenshot" role="img" aria-label="Exam IQ showing a readiness estimate and a score trend in AuraCert Mastery" style="--screenshot-dark:url('images/cap-exam-iq-v210.webp');--screenshot-light:url('images/cap-exam-iq-v210-light.webp');"></div></div>
+            <div class="phone-frame"><div class="phone-screen themed-screenshot" role="img" aria-label="Exam IQ showing a readiness estimate and a score trend in AuraCert Mastery" style="--screenshot-dark:url('images/cap-exam-iq-v240.webp');--screenshot-light:url('images/cap-exam-iq-v240-light.webp');"></div></div>
           </div>
           <div class="hero-device hero-device--watch">
             <div class="watch-frame"><div class="watch-screen" role="img" aria-label="Apple Watch companion showing study progress, due reviews and pass confidence"></div></div>
@@ -629,7 +637,7 @@
 <div class="conversion-heading"><p class="label-eyebrow">Inside AuraCert Mastery</p><h2 class="display-small" id="features-title">Practise. Understand. Choose your next step.</h2><p>Practice questions, recall and readiness coaching work together to guide your revision.</p></div>
 <div class="study-loop-grid" id="screenshots">
 <article class="study-step"><div class="study-step__copy"><h3><span class="study-step__number">1</span> Practise a decision.</h3><p>Work through original questions and scenarios at your own pace. Start with 50+ free questions per exam.</p><a href="#try-a-question">Try a short sample →</a></div><a class="study-step__image" href="/images/cap-practice-question-v210-light.webp" aria-label="Open the full practice-question screenshot"><div class="conversion-screen themed-screenshot" role="img" aria-label="An Azure storage practice question in the AuraCert Mastery app" style="--screenshot-dark:url('/images/cap-practice-question-v210.webp');--screenshot-light:url('/images/cap-practice-question-v210-light.webp');"></div></a></article>
-<article class="study-step" id="exam-simulator"><div class="study-step__copy"><h3><span class="study-step__number">2</span> Understand your result.</h3><p>See which topics need another pass. Written explanations help you compare the options. Pro adds a coach that explains the trap behind each miss, plus your full answer history.</p><a href="#pricing">Compare free and Pro →</a></div><a class="study-step__image" href="/images/cap-answer-review-v210-light.webp" aria-label="Open the full answer-review screenshot"><div class="conversion-screen themed-screenshot" role="img" aria-label="Answer review showing the selected answer and its written explanation" style="--screenshot-dark:url('/images/cap-answer-review-v210.webp');--screenshot-light:url('/images/cap-answer-review-v210-light.webp');"></div></a></article>
+<article class="study-step" id="exam-simulator"><div class="study-step__copy"><h3><span class="study-step__number">2</span> Understand your result.</h3><p>See which topics need another pass. Written explanations help you compare the options. Pro adds a coach that explains the trap behind each miss, plus your full answer history.</p><a href="#pricing">Compare free and Pro →</a></div><a class="study-step__image" href="/images/cap-partial-credit-answer-v240-light.webp" aria-label="Open the full partial-credit answer screenshot"><div class="conversion-screen themed-screenshot" role="img" aria-label="An AZ-104 multi-answer question showing partial credit of one out of two points" style="--screenshot-dark:url('/images/cap-partial-credit-answer-v240.webp');--screenshot-light:url('/images/cap-partial-credit-answer-v240-light.webp');"></div></a></article>
 <article class="study-step" id="exam-iq"><div class="study-step__copy"><h3><span class="study-step__number">3</span> Focus your next session.</h3><p>See your predicted score against the pass mark and the topic that would lift it most. Due reviews bring back what you are starting to forget. Pro shows the full breakdown.</p><a href="/how-exam-iq-works/">How the score works →</a></div><a class="study-step__image" href="/images/cap-home-dashboard-v210-light.webp" aria-label="Open the full Today dashboard screenshot"><div class="conversion-screen themed-screenshot" role="img" aria-label="Today dashboard showing a focused next session and Exam IQ readiness" style="--screenshot-dark:url('/images/cap-home-dashboard-v210.webp');--screenshot-light:url('/images/cap-home-dashboard-v210-light.webp');"></div></a></article>
 </div>
 <div class="study-tools" id="study-tools">
@@ -1042,8 +1050,18 @@
       <p>Earn points for each correct choice in multi-answer practice and see what changed your Exam IQ forecast. Aura also reacts to your Daily Five answers and follows your Reduce Motion setting.</p>
     </div>
     <div class="duo-features">
-      <article class="duo-feature"><h3>Get credit for what you know</h3><p>Choose one of two correct answers and earn one of the two available points. Scores from earlier sessions keep their original marks.</p></article>
-      <article class="duo-feature"><h3>See why your forecast moved</h3><p>Today, session results and Insights show how far your Exam IQ forecast moved and the main reason it changed. <a href="/how-exam-iq-works/">See how Exam IQ works</a>.</p></article>
+      <article class="duo-feature"><h3>Get credit for what you know</h3><p>Choose one of two correct answers and earn one of the two available points. Scores from earlier sessions keep their original marks.</p>
+      <figure class="release-capture">
+        <img src="/images/cap-partial-credit-results-v240.webp" data-theme-src-light="/images/cap-partial-credit-results-v240-light.webp" width="1206" height="2622" alt="AZ-104 quiz results showing four of five points and three of four questions fully correct" loading="lazy" decoding="async">
+        <figcaption><a href="/images/cap-partial-credit-results-v240.webp" aria-label="Open partial-credit results screenshot in dark mode">Dark</a><a href="/images/cap-partial-credit-results-v240-light.webp" aria-label="Open partial-credit results screenshot in light mode">Light</a></figcaption>
+      </figure>
+      </article>
+      <article class="duo-feature"><h3>See why your forecast moved</h3><p>Today, session results and Insights show how far your Exam IQ forecast moved and the main reason it changed. <a href="/how-exam-iq-works/">See how Exam IQ works</a>.</p>
+      <figure class="release-capture">
+        <img src="/images/cap-forecast-explanation-v240.webp" data-theme-src-light="/images/cap-forecast-explanation-v240-light.webp" width="1206" height="2622" alt="Exam IQ explains that the forecast changed after answers covered more distinct questions" loading="lazy" decoding="async">
+        <figcaption><a href="/images/cap-forecast-explanation-v240.webp" aria-label="Open Exam IQ forecast explanation screenshot in dark mode">Dark</a><a href="/images/cap-forecast-explanation-v240-light.webp" aria-label="Open Exam IQ forecast explanation screenshot in light mode">Light</a></figcaption>
+      </figure>
+      </article>
       <article class="duo-feature"><h3>Practise more applied AZ-104 scenarios</h3><p>Work through more scenarios in daily practice and keep every review that’s due. This release also updates questions for AZ-305, AZ-900, DP-900, SC-100 and SC-900.</p></article>
       <article class="duo-feature"><h3>Ask Aura why, then try it yourself</h3><p>Ask “Why?” to see the reviewed reasoning for each option. Lessons include worked examples and a prompt to try the idea later. <a href="/ask-aura/">Explore Ask Aura Preview</a>.</p></article>
     </div>

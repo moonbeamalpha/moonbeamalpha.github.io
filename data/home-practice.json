@@ -2,7 +2,7 @@
   "AZ-104": [
     {
       "id": "q136",
-      "text": "What instance-count target results from this one scale-out action?",
+      "text": "If the recorded scale-out succeeds, what capacity should this action bring the scale set to?",
       "options": [
         {
           "id": "A",
@@ -25,13 +25,13 @@
         "B"
       ],
       "optionRationales": {
-        "A": "A target of 5 means no increase, despite the stated eligible condition and unblocked action.",
-        "B": "Twenty percent of 5 is 1, so the single action requests a target of 6 below the configured maximum 10.",
-        "C": "The maximum is a limit, not an instruction to jump to 10; the computed 20 percent increase produces 6.",
-        "D": "A target of 7 would add 2; the requested 20 percent of 5 adds 1 for this exact action."
+        "A": "Five records the capacity at the start of the action, before the additional instance is provisioned.",
+        "B": "The recorded request sets the scale set target to six for this action.",
+        "C": "Ten is the upper limit the profile can allow. The recorded request sets a lower target.",
+        "D": "This action requests one more instance than the starting capacity of five, for a target of six."
       },
-      "explanation": "The scale-out action adds 20% of the current 5 instances: 0.20 × 5 = 1. The requested target is therefore 6, within the profile maximum 10. This calculation describes one eligible action, not the number of immediately running or application-ready VMs. Later rule evaluations, allocation failures and startup time are separate considerations. Leaving 5 ignores the met condition, jumping to 10 treats the maximum as the action, and 7 adds the wrong number.",
-      "resourceURL": "https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-autoscale-overview",
+      "explanation": "This action orders a new capacity of six. The current capacity of five is the starting point. The maximum of ten is a limit the profile can permit later. A target in an autoscale record describes the requested capacity. Provisioning and application readiness can take longer.",
+      "resourceURL": "https://learn.microsoft.com/en-us/azure/azure-monitor/autoscale/autoscale-diagnostics",
       "objectiveID": "az104-compute.create-and-configure-virtual-machines.07"
     },
     {
@@ -93,12 +93,12 @@
         "B"
       ],
       "optionRationales": {
-        "A": "The peak belongs to Maximum aggregation rather than the configured Average across the five samples.",
-        "B": "The computed average equals the threshold, and equality does not satisfy the stated strict comparison.",
-        "C": "A greater-than comparison excludes equality; GreaterThanOrEqual would be a different condition.",
-        "D": "Native platform CPU metric evaluation does not require those samples to be ingested into a log workspace."
+        "A": "Maximum uses the peak of 100%. This metric alert uses the reported Average instead.",
+        "B": "The reported average equals the threshold. The rule requires it to be higher.",
+        "C": "A strict greater-than comparison requires a value above 90%. Equality leaves the condition unmet.",
+        "D": "Native platform CPU metrics can be used directly in a metric alert."
       },
-      "explanation": "The samples sum to 450 and average to 90 percent. The configured comparison is strictly greater than 90, so the condition is not met for this window. A Maximum aggregation would use the peak instead, but it is not the configured aggregation. A platform metric alert can evaluate the native CPU metric without first routing it to Log Analytics. This calculation does not assert the resolution timing of a previously fired alert or instantaneous email delivery.",
+      "explanation": "The rule uses Average, and the displayed average is 90%. A strictly greater-than comparison requires more than 90%, so this condition is not met. The peak is 100%, which would matter for a Maximum rule. The platform metric does not need to be sent to Log Analytics before this evaluation.",
       "resourceURL": "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-metric",
       "objectiveID": "az104-monitoring.monitor-resources-in-azure.04"
     }

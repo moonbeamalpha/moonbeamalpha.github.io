@@ -93,7 +93,7 @@
         "description": "557 AI-103 practice questions for Developing AI Apps and Agents on Azure. Study Microsoft Foundry, RAG, agents, and Python on iPhone and iPad.",
         "inLanguage": "en-GB",
         "datePublished": "2026-05-09",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-08",
         "isPartOf": {
           "@type": "WebSite",
           "name": "AuraCert Mastery",
@@ -342,7 +342,7 @@
   <link rel="stylesheet" href="/section-nav.css?v=00d690856755">
 <!-- search-assets:start -->
 <link rel="stylesheet" href="/search.css?v=54f0851d7812">
-<script src="/search.js?v=7701f03b83e7" data-search-index="/data/search-index.json?v=36e197e9513a" defer></script>
+<script src="/search.js?v=7701f03b83e7" data-search-index="/data/search-index.json?v=6f91348f12cd" defer></script>
 <!-- search-assets:end -->
 <!-- conversion-assets:start -->
 <link rel="stylesheet" href="/conversion.css?v=a840787b06e4">
@@ -505,18 +505,18 @@
         <details class="qt__more"><summary>Explore more question formats</summary><div class="qt__more-grid">
         <article class="qt">
           <div class="qt__viz" data-quiz="1" data-exam-code="AI-103" data-question-id="ai103-agentic-062">
-            <p class="qt__viz-q">Which TWO of the following are valid status values for a background response in the current Foundry runtime? (Select TWO)</p>
+            <p class="qt__viz-q">Your app uses the Foundry SDK to poll a background response. Which two status values can the app receive?</p>
             <ul class="qt__viz-options">
-              <li><span class="qt__viz-checkbox"></span><span class="qt__option-text">Paused</span><span class="qt__rationale" hidden>Paused is not a valid status in the Foundry Agent Service run lifecycle — runs progress from queued through in_progress to a terminal state; there is no pause-and-resume mechanism in the standard run model.</span></li>
-              <li class="is-selected"><span class="qt__viz-checkbox"></span><span class="qt__option-text">Queued</span><span class="qt__rationale" hidden>Queued is a valid run/response status indicating the request has been received and is waiting to begin processing — it is the first state entered after a run is created.</span></li>
-              <li><span class="qt__viz-checkbox"></span><span class="qt__option-text">Restarting</span><span class="qt__rationale" hidden>Restarting is not a valid status value — if a run fails, a new run must be created; the service does not have an automatic restart status that a run transitions through.</span></li>
-              <li class="is-selected"><span class="qt__viz-checkbox"></span><span class="qt__option-text">Completed</span><span class="qt__rationale" hidden>Completed is a valid terminal status indicating the run finished successfully and the agent's response is ready to be retrieved from the thread or response output.</span></li>
+              <li><span class="qt__viz-checkbox"></span><span class="qt__option-text">Paused</span><span class="qt__rationale" hidden>Paused is not a status returned by the background Responses API.</span></li>
+              <li class="is-selected"><span class="qt__viz-checkbox"></span><span class="qt__option-text">Queued</span><span class="qt__rationale" hidden>Queued means the response request is waiting to be processed.</span></li>
+              <li><span class="qt__viz-checkbox"></span><span class="qt__option-text">Restarting</span><span class="qt__rationale" hidden>Restarting is not a status returned by the background Responses API.</span></li>
+              <li class="is-selected"><span class="qt__viz-checkbox"></span><span class="qt__option-text">Completed</span><span class="qt__rationale" hidden>Completed means processing finished successfully and the response can be read.</span></li>
             </ul>
           </div>
-          <noscript><details class="qt__answer-fallback"><summary>Read the answer and explanation</summary><p><strong>Queued, Completed</strong> — In the Foundry Agent Service run lifecycle (and its equivalent in the Responses API), a background response or run can enter the statuses: queued (waiting to be processed), in_progress (actively being executed), completed (successful terminal state), failed (error terminal state), cancelled, or expired. 'Paused' and 'Restarting' are not valid status values in this lifecycle.</p></details></noscript>
+          <noscript><details class="qt__answer-fallback"><summary>Read the answer and explanation</summary><p><strong>Queued, Completed</strong> — A background response can be queued before processing and completed after successful processing. While work continues, its status can be in_progress. Paused and restarting are not response statuses. Use the response ID for each poll so the app checks the same request.</p></details></noscript>
           <h3>Multi-select</h3>
-          <p>An original AI-103 multi-select question. Select all the correct options to earn the mark.</p>
-          <span class="qt__hint">All-or-nothing</span>
+          <p>An original AI-103 multi-select question. In the app, each correct choice earns one point.</p>
+          <span class="qt__hint">Partial credit in the app</span>
         </article>
 
         <article class="qt">
@@ -537,7 +537,7 @@
 
         <article class="qt">
           <div class="qt__viz" aria-hidden="true">
-            <p class="qt__viz-q">In the Microsoft Foundry portal, select the TWO settings that configure content filtering for a deployed model.</p>
+            <p class="qt__viz-q">The app must block configured terms in generated replies. Which two settings implement the policy?</p>
             <div class="qt__viz-hotspot">
               <span class="qt__viz-hotspot-mock-row qt__viz-hotspot-mock-row--1"></span>
               <span class="qt__viz-hotspot-mock-row qt__viz-hotspot-mock-row--2"></span>
@@ -556,7 +556,7 @@
           <div class="qt__viz" aria-hidden="true">
             <div class="qt__viz-case">
               <div class="qt__viz-case-scenario">
-                <strong>Contoso Insurance — Governing a multimodal claims agent</strong> Contoso Insurance is building a Foundry agent that receives claim forms, photographs, and voice notes. It extracts claim details, retrieves policy wording, and can…
+                <strong>Contoso Insurance — Governing a multimodal claims agent</strong> Contoso Insurance is building a claims agent. It accepts forms, photographs and voice notes, finds the relevant policy wording, and can prepare a payment request.
               </div>
               <ul class="qt__viz-case-questions">
                 <li><span class="qt__viz-case-num">1</span>Which agent design best satisfies the payment-control requirement?</li>
@@ -649,7 +649,7 @@
       <div class="domains">
         <article class="domain">
           <h3>Plan and manage an Azure AI solution<span class="domain__weight">Published weight 25–30%</span></h3>
-          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-plan">150</span> exam-scoped practice questions in the app</p>
+          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-plan">149</span> exam-scoped practice questions in the app</p>
           <details class="domain__details">
             <summary>Explore Plan topics</summary>
             <div class="domain__body">
@@ -669,7 +669,7 @@
         </article>
         <article class="domain">
           <h3>Implement generative AI and agentic solutions<span class="domain__weight">Published weight 30–35%</span></h3>
-          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-genagentic">189</span> exam-scoped practice questions in the app</p>
+          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-genagentic">191</span> exam-scoped practice questions in the app</p>
           <details class="domain__details">
             <summary>Explore Gen &amp; Agents topics</summary>
             <div class="domain__body">
@@ -707,7 +707,7 @@
         </article>
         <article class="domain">
           <h3>Implement text analysis solutions<span class="domain__weight">Published weight 10–15%</span></h3>
-          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-textspeech">74</span> exam-scoped practice questions in the app</p>
+          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-textspeech">72</span> exam-scoped practice questions in the app</p>
           <details class="domain__details">
             <summary>Explore Text topics</summary>
             <div class="domain__body">
@@ -725,7 +725,7 @@
         </article>
         <article class="domain">
           <h3>Implement information extraction solutions<span class="domain__weight">Published weight 10–15%</span></h3>
-          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-extraction">64</span> exam-scoped practice questions in the app</p>
+          <p class="domain__inventory"><span class="domain__count" data-domain="ai103-extraction">65</span> exam-scoped practice questions in the app</p>
           <details class="domain__details">
             <summary>Explore Extraction topics</summary>
             <div class="domain__body">
